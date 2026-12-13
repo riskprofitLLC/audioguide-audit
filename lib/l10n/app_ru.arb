@@ -1,0 +1,2782 @@
+{
+  "@@locale": "ru",
+  "navHome": "Главная",
+  "@navHome": {
+    "description": "Пункт капсули навигации «Главная» — переход на главную страницу"
+  },
+  "navMap": "Карта",
+  "@navMap": {
+    "description": "Пункт капсули навигации «Карта»"
+  },
+  "navFavorites": "Избранное",
+  "@navFavorites": {
+    "description": "Пункт капсули навигации «Избранное»"
+  },
+  "navSearch": "Поиск",
+  "@navSearch": {
+    "description": "Пункт капсули навигации «Поиск» — открывает дерево каталога с фокусом на поиске"
+  },
+  "navSettings": "Настройки",
+  "@navSettings": {
+    "description": "Пункт капсули навигации «Настройки» — открывает шторку настроек"
+  },
+  "back": "Назад",
+  "@back": {
+    "description": "Кнопка возврата «Назад»"
+  },
+  "close": "Закрыть",
+  "@close": {
+    "description": "Кнопка «Закрыть» в шапках шторок и диалогов"
+  },
+  "retry": "Повторить",
+  "@retry": {
+    "description": "Кнопка повтора после ошибки загрузки"
+  },
+  "skipSentence": "Пропустить",
+  "@skipSentence": {
+    "description": "Действие в снекбаре ошибки аудио — пропустить предложение"
+  },
+  "homeButton": "На главную",
+  "@homeButton": {
+    "description": "Кнопка «На главную» на страницах деталей POI и маршрута"
+  },
+  "share": "Поделиться",
+  "@share": {
+    "description": "Кнопка «Поделиться» — отправить ссылку на объект"
+  },
+  "favoriteAdd": "В избранное",
+  "@favoriteAdd": {
+    "description": "Действие звезды — добавить объект в избранное"
+  },
+  "favoriteRemove": "Убрать из избранного",
+  "@favoriteRemove": {
+    "description": "Действие звезды — убрать объект из избранного"
+  },
+  "expand": "Развернуть",
+  "@expand": {
+    "description": "Кнопка раскрытия статьи POI"
+  },
+  "collapse": "Свернуть",
+  "@collapse": {
+    "description": "Кнопка сворачивания раскрытой статьи POI"
+  },
+  "treeNavigation": "Навигация по проекту",
+  "@treeNavigation": {
+    "description": "Кнопка дерева каталога — навигация по проекту"
+  },
+  "loadErrorTitle": "Не удалось загрузить данные",
+  "@loadErrorTitle": {
+    "description": "Заголовок ошибки загрузки данных локации"
+  },
+  "loadErrorDescription": "Проверьте пакет локации и попробуйте ещё раз",
+  "@loadErrorDescription": {
+    "description": "Пояснение к ошибке загрузки данных локации"
+  },
+  "notFoundTitle": "Объект не найден",
+  "@notFoundTitle": {
+    "description": "Заголовок состояния «объект не найден»"
+  },
+  "notFoundDescription": "Возможно, он был удалён из офлайн-пакета",
+  "@notFoundDescription": {
+    "description": "Пояснение к состоянию «объект не найден»"
+  },
+  "pageNotFound": "Страница не найдена",
+  "@pageNotFound": {
+    "description": "Заголовок ошибки неизвестного маршрута (битый URL)"
+  },
+  "pageNotFoundDescription": "Возможно, ссылка устарела",
+  "@pageNotFoundDescription": {
+    "description": "Пояснение к ошибке неизвестного маршрута"
+  },
+  "hikingForbiddenTitle": "Пешие маршруты запрещены",
+  "@hikingForbiddenTitle": {
+    "description": "Баннер запрета пеших маршрутов — заголовок (охраняемая зона)"
+  },
+  "hikingForbiddenBody": "Остров является охраняемой исторической зоной. Осмотр только с воды.",
+  "@hikingForbiddenBody": {
+    "description": "Баннер запрета пеших маршрутов — текст из manifest.trailNotice"
+  },
+  "poiPoint": "Точка {number}",
+  "@poiPoint": {
+    "description": "Подпись номера точки; {number} — номер POI из poi.json",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "trailBadge": "МАРШРУТ",
+  "@trailBadge": {
+    "description": "Бейдж маршрута на карточке и странице маршрута"
+  },
+  "placesCount": "{count, plural, =1{место} few{места} other{мест}}",
+  "@placesCount": {
+    "description": "Склонение числа точек маршрута; {count} — количество (plural)",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trailCardSemantics": "Маршрут {title}, {distance}, {places}",
+  "@trailCardSemantics": {
+    "description": "Семантика карточки маршрута для скринридера; {title}, {distance}, {places}",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "distance": {
+        "type": "String"
+      },
+      "places": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Настройки",
+  "@settingsTitle": {
+    "description": "Заголовок шторки настроек"
+  },
+  "languageTitle": "Язык",
+  "@languageTitle": {
+    "description": "Раздел выбора языка интерфейса в настройках"
+  },
+  "languageSemantics": "Язык интерфейса приложения",
+  "@languageSemantics": {
+    "description": "Семантика переключателя языка интерфейса"
+  },
+  "languageRu": "Русский",
+  "@languageRu": {
+    "description": "Пункт русского языка"
+  },
+  "languageEn": "English",
+  "@languageEn": {
+    "description": "Пункт английского языка в настройках (эндоним, не переводится)"
+  },
+  "languageTr": "Türkçe",
+  "languageDe": "Deutsch",
+  "@languageDe": {
+    "description": "Пункт немецкого языка в настройках (эндоним, не переводится)"
+  },
+  "@languageTr": {
+    "description": "Пункт турецкого языка в настройках (эндоним, не переводится)"
+  },
+  "languageModeSemantics": "Язык: {label}",
+  "@languageModeSemantics": {
+    "description": "Семантика выбранного пункта языка; {label} — подпись пункта",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackNoticeTitle": "Загрузка языка",
+  "@langPackNoticeTitle": {
+    "description": "Плашка загрузки языкового пака — заголовок"
+  },
+  "langPackNoticeMessage": "{language}: текст и аудио докачиваются…",
+  "@langPackNoticeMessage": {
+    "description": "Плашка загрузки пака; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackErrorTitle": "Не удалось загрузить язык",
+  "@langPackErrorTitle": {
+    "description": "Плашка ошибки загрузки пака — заголовок"
+  },
+  "langPackErrorMessage": "{language}: проверьте соединение и попробуйте ещё раз",
+  "@langPackErrorMessage": {
+    "description": "Ошибка загрузки пака; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackOfflineMessage": "{language}: нет сети — pack скачается, когда появится соединение",
+  "@langPackOfflineMessage": {
+    "description": "Пак не скачан: нет сети; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackStaleMessage": "{language}: пак обновлён на сервере — нажмите «Обновить»",
+  "@langPackStaleMessage": {
+    "description": "Пак устарел (обновлён на сервере); {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "autoGuideTitle": "Автогид",
+  "@autoGuideTitle": {
+    "description": "Раздел «Автогид» в настройках"
+  },
+  "autoGuideSemantics": "Автогид. Запускать аудиогид при входе в радиус достопримечательности",
+  "@autoGuideSemantics": {
+    "description": "Семантика переключателя автогида"
+  },
+  "autoGuideDesc": "Что делать при входе в радиус точки: «Предлагать» не перебивает начатый вручную рассказ, а тихо предлагает соседний",
+  "@autoGuideDesc": {
+    "description": "Пояснение к режимам автогида в настройках"
+  },
+  "autoGuideAlways": "Всегда",
+  "@autoGuideAlways": {
+    "description": "Режим автогида «Всегда» — запускать рассказ сразу"
+  },
+  "autoGuideAlwaysHint": "запускать рассказ сразу",
+  "@autoGuideAlwaysHint": {
+    "description": "Подсказка режима автогида «Всегда»"
+  },
+  "autoGuideSuggest": "Предлагать",
+  "@autoGuideSuggest": {
+    "description": "Режим автогида «Предлагать» — не перебивать играющий трек"
+  },
+  "autoGuideSuggestHint": "не перебивать играющий трек",
+  "@autoGuideSuggestHint": {
+    "description": "Подсказка режима автогида «Предлагать»"
+  },
+  "autoGuideOff": "Выключен",
+  "@autoGuideOff": {
+    "description": "Режим автогида «Выключен» — не запускать ничего"
+  },
+  "autoGuideOffHint": "не запускать ничего",
+  "@autoGuideOffHint": {
+    "description": "Подсказка режима автогида «Выключен»"
+  },
+  "autoGuideModeSemantics": "Автогид: {label}",
+  "@autoGuideModeSemantics": {
+    "description": "Семантика выбранного режима автогида; {label} — подпись режима",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "themeTitle": "Тема",
+  "@themeTitle": {
+    "description": "Раздел «Тема» в настройках"
+  },
+  "themeSemantics": "Тема оформления приложения",
+  "@themeSemantics": {
+    "description": "Семантика переключателя темы оформления"
+  },
+  "themeDesc": "«Системная» повторяет настройку телефона; «Тёмная» — тёмное оформление приложения (карта всегда светлая)",
+  "@themeDesc": {
+    "description": "Пояснение к темам в настройках (карта всегда светлая)"
+  },
+  "themeLight": "Светлая",
+  "@themeLight": {
+    "description": "Тема «Светлая» в настройках"
+  },
+  "themeLightHint": "светлый «атлас»",
+  "@themeLightHint": {
+    "description": "Подсказка светлой темы"
+  },
+  "themeSystem": "Системная",
+  "@themeSystem": {
+    "description": "Тема «Системная» в настройках"
+  },
+  "themeSystemHint": "как в настройках телефона",
+  "@themeSystemHint": {
+    "description": "Подсказка системной темы"
+  },
+  "themeDark": "Тёмная",
+  "@themeDark": {
+    "description": "Тема «Тёмная» в настройках"
+  },
+  "themeDarkHint": "сумеречный атлас",
+  "@themeDarkHint": {
+    "description": "Подсказка тёмной темы"
+  },
+  "themeModeSemantics": "Тема: {label}",
+  "@themeModeSemantics": {
+    "description": "Семантика выбранной темы; {label} — подпись темы",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "favoritesSectionTitle": "Избранное",
+  "@favoritesSectionTitle": {
+    "description": "Заголовок секции «Избранное» на главной"
+  },
+  "clearFavorites": "Очистить избранное",
+  "@clearFavorites": {
+    "description": "Кнопка очистки избранного в шторке настроек"
+  },
+  "clearFavoritesTitle": "Очистить избранное?",
+  "@clearFavoritesTitle": {
+    "description": "Заголовок диалога подтверждения очистки избранного"
+  },
+  "clearFavoritesContent": "Все избранные точки и маршруты будут удалены.",
+  "@clearFavoritesContent": {
+    "description": "Текст диалога подтверждения очистки избранного"
+  },
+  "cancel": "Отмена",
+  "@cancel": {
+    "description": "Кнопка «Отмена» в диалогах подтверждения"
+  },
+  "clear": "Очистить",
+  "@clear": {
+    "description": "Кнопка «Очистить» в диалогах подтверждения"
+  },
+  "recentsTitle": "Недавние",
+  "@recentsTitle": {
+    "description": "Заголовок блока недавних объектов в дереве каталога"
+  },
+  "recentsDesc": "Список последних открытых точек и маршрутов в шторке поиска",
+  "@recentsDesc": {
+    "description": "Пояснение к блоку недавних объектов"
+  },
+  "clearRecents": "Очистить недавние",
+  "@clearRecents": {
+    "description": "Кнопка очистки списка недавних объектов"
+  },
+  "aboutAppTitle": "О приложении",
+  "@aboutAppTitle": {
+    "description": "Карточка «О приложении» в шторке настроек — заголовок"
+  },
+  "aboutAppDesc": "Island Guide — офлайн-гид по островам и побережьям Турции.",
+  "@aboutAppDesc": {
+    "description": "Карточка «О приложении» — описание приложения"
+  },
+  "mapDataLicense": "Данные карты © участники OpenStreetMap (лицензия ODbL).",
+  "@mapDataLicense": {
+    "description": "Строка лицензии картографических данных (OSM, ODbL)"
+  },
+  "voiceWeather": "Озвучка — синтез речи ru-RU. Прогноз погоды — Open-Meteo (CC BY 4.0), нужен интернет.",
+  "@voiceWeather": {
+    "description": "Строка об озвучке и источнике прогноза погоды в «О приложении»"
+  },
+  "appVersion": "Версия приложения — {version}",
+  "@appVersion": {
+    "description": "Строка версии приложения; {version} — номер из AppConstants",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "favoritesPageTitle": "Избранное",
+  "@favoritesPageTitle": {
+    "description": "Заголовок страницы «Избранное»"
+  },
+  "favoritesEmptyTitle": "Пока ничего не добавлено",
+  "@favoritesEmptyTitle": {
+    "description": "Пустое избранное — заголовок"
+  },
+  "favoritesEmptyDesc": "Нажмите на звездочку на карточке POI или маршрута, чтобы добавить в избранное",
+  "@favoritesEmptyDesc": {
+    "description": "Пустое избранное — пояснение, как добавить объект"
+  },
+  "goToMap": "Перейти к карте",
+  "@goToMap": {
+    "description": "Кнопка пустого избранного — переход на карту"
+  },
+  "goToTrails": "К маршрутам",
+  "@goToTrails": {
+    "description": "Кнопка пустого избранного — переход к маршрутам"
+  },
+  "favoritesHint": "Всё, что вы отметили звёздочкой на карточках. Убрать — звёздочка в строке ниже.",
+  "@favoritesHint": {
+    "description": "Пояснение под секциями избранного (как убрать объект)"
+  },
+  "favoritesPoisSection": "Достопримечательности",
+  "@favoritesPoisSection": {
+    "description": "Секция избранных достопримечательностей"
+  },
+  "favoritesTrailsSection": "Маршруты",
+  "@favoritesTrailsSection": {
+    "description": "Секция избранных маршрутов"
+  },
+  "favoritesLoadPoisError": "Не удалось загрузить достопримечательности",
+  "@favoritesLoadPoisError": {
+    "description": "Ошибка загрузки избранных достопримечательностей"
+  },
+  "favoritesLoadTrailsError": "Не удалось загрузить маршруты",
+  "@favoritesLoadTrailsError": {
+    "description": "Ошибка загрузки избранных маршрутов"
+  },
+  "removedFromFavorites": "Удалено из избранного",
+  "@removedFromFavorites": {
+    "description": "Снекбар «Отменить» после удаления объекта из избранного"
+  },
+  "undo": "Отменить",
+  "@undo": {
+    "description": "Действие «Отменить» в снекбаре"
+  },
+  "offlineStatusNative": "Работает без сети · карта и аудио на устройстве",
+  "@offlineStatusNative": {
+    "description": "Офлайн-строка главной на устройствах (web её не показывает)"
+  },
+  "trailsSection": "Маршруты",
+  "@trailsSection": {
+    "description": "Заголовок секции маршрутов на главной"
+  },
+  "offRouteSection": "Вне маршрута",
+  "@offRouteSection": {
+    "description": "Заголовок секции «Вне маршрута» на главной"
+  },
+  "noFavOnTrail": "На маршруте пока не отмечено достопримечательностей",
+  "@noFavOnTrail": {
+    "description": "Пустая секция маршрута при звёзд-фильтре «только избранное»"
+  },
+  "noFavOnTrailFiltered": "В избранном нет достопримечательностей этого маршрута",
+  "@noFavOnTrailFiltered": {
+    "description": "Пустая секция: в избранном нет точек этого маршрута"
+  },
+  "noFavorites": "В избранном нет достопримечательностей",
+  "@noFavorites": {
+    "description": "В избранном нет достопримечательностей — пустое состояние"
+  },
+  "loadTrailsError": "Не удалось загрузить маршруты",
+  "@loadTrailsError": {
+    "description": "Ошибка загрузки маршрутов локации"
+  },
+  "initErrorTitle": "Ошибка инициализации",
+  "@initErrorTitle": {
+    "description": "Баннер ошибки инициализации на главной — заголовок"
+  },
+  "initErrorMessage": "Не удалось открыть базу данных контента. Проверьте свободное место и перезапустите приложение.",
+  "@initErrorMessage": {
+    "description": "Баннер ошибки инициализации — текст (база данных контента)"
+  },
+  "details": "Подробнее",
+  "@details": {
+    "description": "Ссылка «Подробнее» в банере и шторках объектов"
+  },
+  "inDevelopmentTitle": "В разработке",
+  "@inDevelopmentTitle": {
+    "description": "Плашка «В разработке» для локации-заглушки — заголовок"
+  },
+  "inDevelopmentMessage": "Остров находится в разработке, будем признательны за помощь в поиске фото / видео материалов",
+  "@inDevelopmentMessage": {
+    "description": "Плашка «В разработке» — просьба о фото и видео материалах"
+  },
+  "onWater": "на воде",
+  "@onWater": {
+    "description": "Тип перемещения маршрута — на воде (Кекова)"
+  },
+  "onFoot": "пешком",
+  "@onFoot": {
+    "description": "Тип перемещения маршрута — пешком"
+  },
+  "listenedOf": "прослушано {listened} из {total}",
+  "@listenedOf": {
+    "description": "Прогресс прослушивания; {listened} и {total} — числа",
+    "placeholders": {
+      "listened": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "continueLabel": "Продолжить",
+  "@continueLabel": {
+    "description": "Кнопка «Продолжить» карточки продолжения на главной"
+  },
+  "pause": "Пауза",
+  "playVideo": "Смотреть видео",
+  "@playVideo": {
+    "description": "Кнопка воспроизведения видео в галерее"
+  },
+  "pauseVideo": "Пауза видео",
+  "@pauseVideo": {
+    "description": "Кнопка паузы видео в галерее"
+  },
+  "@pause": {
+    "description": "Кнопка паузы плеера"
+  },
+  "continueListening": "Продолжить прослушивание",
+  "@continueListening": {
+    "description": "Кнопка возобновления прослушивания после паузы"
+  },
+  "playError": "Не удалось воспроизвести аудио",
+  "@playError": {
+    "description": "Снекбар ошибки запуска воспроизведения"
+  },
+  "showOnlyFavorites": "Показать только избранные",
+  "@showOnlyFavorites": {
+    "description": "Тултип звёзд-фильтра: показать только избранное"
+  },
+  "showAllPois": "Показать все достопримечательности локации",
+  "@showAllPois": {
+    "description": "Тултип звёзд-фильтра: показать все точки локации"
+  },
+  "regionsUnavailableTitle": "Регионы недоступны",
+  "@regionsUnavailableTitle": {
+    "description": "Каталог регионов не загрузился — заголовок"
+  },
+  "regionsUnavailableDesc": "Каталог не загрузился — переключение региона временно недоступно.",
+  "@regionsUnavailableDesc": {
+    "description": "Каталог регионов не загрузился — пояснение"
+  },
+  "locationsUnavailableTitle": "Локации недоступны",
+  "@locationsUnavailableTitle": {
+    "description": "Заголовок пустого состояния ленты локаций"
+  },
+  "locationsUnavailableDesc": "Каталог не загрузился — переключение локации временно недоступно.",
+  "@locationsUnavailableDesc": {
+    "description": "Описание пустого состояния ленты локаций"
+  },
+  "audioDuration": "аудио {duration}",
+  "@audioDuration": {
+    "description": "Длительность аудио в подзаголовке плитки точки",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "poiCat_anchor": "Якорная стоянка",
+  "@poiCat_anchor": {
+    "description": "Категория POI «Якорная стоянка» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_aquarium": "Аквариум",
+  "@poiCat_aquarium": {
+    "description": "Категория POI «Аквариум» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_bay": "Бухта",
+  "@poiCat_bay": {
+    "description": "Категория POI «Бухта» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_beach": "Пляж",
+  "@poiCat_beach": {
+    "description": "Категория POI «Пляж» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_book": "Библиотека",
+  "@poiCat_book": {
+    "description": "Категория POI «Библиотека» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cape": "Мыс",
+  "@poiCat_cape": {
+    "description": "Категория POI «Мыс» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cathedral": "Собор",
+  "@poiCat_cathedral": {
+    "description": "Категория POI «Собор» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cave": "Пещера",
+  "@poiCat_cave": {
+    "description": "Категория POI «Пещера» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_church": "Церковь",
+  "@poiCat_church": {
+    "description": "Категория POI «Церковь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cistern": "Цистерна",
+  "@poiCat_cistern": {
+    "description": "Категория POI «Цистерна» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_city": "Город",
+  "@poiCat_city": {
+    "description": "Категория POI «Город» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_entrance": "Вход",
+  "@poiCat_entrance": {
+    "description": "Категория POI «Вход» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_fort": "Крепость",
+  "@poiCat_fort": {
+    "description": "Категория POI «Крепость» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_gallery": "Галерея",
+  "@poiCat_gallery": {
+    "description": "Категория POI «Галерея» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_island": "Остров",
+  "@poiCat_island": {
+    "description": "Категория POI «Остров» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_lake": "Озеро",
+  "@poiCat_lake": {
+    "description": "Категория POI «Озеро» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_lighthouse": "Маяк",
+  "@poiCat_lighthouse": {
+    "description": "Категория POI «Маяк» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_monastery": "Монастырь",
+  "@poiCat_monastery": {
+    "description": "Категория POI «Монастырь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_monument": "Памятник",
+  "@poiCat_monument": {
+    "description": "Категория POI «Памятник» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_mosque": "Мечеть",
+  "@poiCat_mosque": {
+    "description": "Категория POI «Мечеть» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_museum": "Музей",
+  "@poiCat_museum": {
+    "description": "Категория POI «Музей» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_necropolis": "Некрополь",
+  "@poiCat_necropolis": {
+    "description": "Категория POI «Некрополь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_park": "Парк",
+  "@poiCat_park": {
+    "description": "Категория POI «Парк» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_peak": "Вершина",
+  "@poiCat_peak": {
+    "description": "Категория POI «Вершина» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_railway": "Железная дорога",
+  "@poiCat_railway": {
+    "description": "Категория POI «Железная дорога» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_ruins": "Руины",
+  "@poiCat_ruins": {
+    "description": "Категория POI «Руины» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_shrine": "Святилище",
+  "@poiCat_shrine": {
+    "description": "Категория POI «Святилище» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_ski": "Горнолыжный курорт",
+  "@poiCat_ski": {
+    "description": "Категория POI «Горнолыжный курорт» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_square": "Площадь",
+  "@poiCat_square": {
+    "description": "Категория POI «Площадь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_street": "Улица",
+  "@poiCat_street": {
+    "description": "Категория POI «Улица» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_tomb": "Гробница",
+  "@poiCat_tomb": {
+    "description": "Категория POI «Гробница» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_tower": "Башня",
+  "@poiCat_tower": {
+    "description": "Категория POI «Башня» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_university": "Университет",
+  "@poiCat_university": {
+    "description": "Категория POI «Университет» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_valley": "Долина",
+  "@poiCat_valley": {
+    "description": "Категория POI «Долина» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_viewpoint": "Смотровая",
+  "@poiCat_viewpoint": {
+    "description": "Категория POI «Смотровая» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_village": "Деревня",
+  "@poiCat_village": {
+    "description": "Категория POI «Деревня» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_water": "Источник",
+  "@poiCat_water": {
+    "description": "Категория POI «Источник» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_default": "Место",
+  "@poiCat_default": {
+    "description": "Категория POI «Место» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "readingMinutes": "чтение ~{minutes} мин",
+  "@readingMinutes": {
+    "description": "Время чтения статьи в мета-строке точки",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "poiNoAudio": "Для этого места нет аудио",
+  "@poiNoAudio": {
+    "description": "Тихая подпись на странице точки без аудио"
+  },
+  "photosLater": "фото появятся позже",
+  "@photosLater": {
+    "description": "Заглушка галереи, когда фото точки ещё не добавлены"
+  },
+  "poiTitleMissing": "Название недоступно",
+  "@poiTitleMissing": {
+    "description": "Подпись вместо названия POI, когда записи content_meta.title в БД нет"
+  },
+  "catalogNameMissing": "Название недоступно",
+  "@catalogNameMissing": {
+    "description": "Подпись вместо названия локации/маршрута без записи имени в БД"
+  },
+  "poiArticleUnavailable": "Статья недоступна",
+  "@poiArticleUnavailable": {
+    "description": "Заголовок ошибки загрузки статьи точки из БД (нет сети и кеша)"
+  },
+  "poiArticleUnavailableHint": "Текст этого места живёт в базе данных. Проверьте соединение и повторите — мы загрузим статью заново.",
+  "@poiArticleUnavailableHint": {
+    "description": "Пояснение к ошибке статьи: текст живёт в БД — проверь соединение и повтори"
+  },
+  "poiFallbackTitle": "Достопримечательность",
+  "@poiFallbackTitle": {
+    "description": "Запасное название POI, если названия нет в БД"
+  },
+  "trailFallbackTitle": "Маршрут",
+  "@trailFallbackTitle": {
+    "description": "Запасное название маршрута, если названия нет в БД"
+  },
+  "trailPointsSection": "Точки маршрута",
+  "@trailPointsSection": {
+    "description": "Заголовок секции точек маршрута на странице маршрута"
+  },
+  "allCategories": "Все",
+  "@allCategories": {
+    "description": "Чип фильтра категорий карты «Все»"
+  },
+  "otherCategoriesPin": "Прочие категории — булавка",
+  "@otherCategoriesPin": {
+    "description": "Пункт легенды для прочих категорий — образец булавки-фолбэка"
+  },
+  "listen": "Слушать",
+  "@listen": {
+    "description": "Кнопка запуска аудио точки («Слушать») в ряду действий и шторках карты"
+  },
+  "listenAgain": "Слушать снова",
+  "@listenAgain": {
+    "description": "Кнопка повторного запуска аудио уже прослушанной точки"
+  },
+  "weatherAtPlace": "Погода в этом месте",
+  "@weatherAtPlace": {
+    "description": "Заголовок шторки погоды по координатам самой точки"
+  },
+  "weather": "Погода",
+  "@weather": {
+    "description": "Кнопка погоды в ряду действий POI и чип погоды на карте"
+  },
+  "qrCodePoi": "QR-код точки",
+  "@qrCodePoi": {
+    "description": "Подпись QR-кода страницы точки внутри шторки QR"
+  },
+  "qrCode": "QR-код",
+  "@qrCode": {
+    "description": "Подпись QR-кода; кнопка ряда действий POI открывает шторку с кодом страницы"
+  },
+  "audioGuide": "Аудиогид",
+  "@audioGuide": {
+    "description": "Подпись аудиогида в мини-плеере и плеере страницы POI"
+  },
+  "searchHint": "Поиск: место, маршрут, локация…",
+  "@searchHint": {
+    "description": "Подсказка в строке поиска дерева навигации"
+  },
+  "clearSearch": "Очистить поиск",
+  "@clearSearch": {
+    "description": "Кнопка очистки строки поиска в дереве навигации"
+  },
+  "searchNothingFound": "Ничего не найдено",
+  "@searchNothingFound": {
+    "description": "Пустой результат поиска в дереве навигации"
+  },
+  "searchNothingFoundDesc": "По запросу «{query}» совпадений нет",
+  "@searchNothingFoundDesc": {
+    "description": "Пустой результат поиска",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchFilterPlaces": "Места",
+  "@searchFilterPlaces": {
+    "description": "Чип фильтра поиска «Места»"
+  },
+  "searchFilterTrails": "Маршруты",
+  "@searchFilterTrails": {
+    "description": "Чип фильтра поиска «Маршруты»"
+  },
+  "searchFilterLocations": "Локации",
+  "@searchFilterLocations": {
+    "description": "Чип фильтра поиска «Локации»"
+  },
+  "searchFilterSemantics": "Фильтр: {label}",
+  "@searchFilterSemantics": {
+    "description": "Семантика чипа фильтра поиска",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "searchNoMatchesInSection": "В этом разделе совпадений нет",
+  "@searchNoMatchesInSection": {
+    "description": "Сообщение о пустой выдаче внутри выбранного фильтра поиска"
+  },
+  "geoNoPermission": "Включить геолокацию",
+  "@geoNoPermission": {
+    "description": "Плашка статуса геолокации «нет разрешения»; тап запрашивает доступ"
+  },
+  "geoOpenSettings": "Открыть настройки",
+  "@geoOpenSettings": {
+    "description": "Действие плашки или снекбара — открыть настройки устройства/браузера"
+  },
+  "geoEnableService": "Включить службу",
+  "@geoEnableService": {
+    "description": "Действие плашки при выключенной службе геолокации — открыть настройки службы"
+  },
+  "geoReducedAccuracy": "Точная геолокация выключена",
+  "@geoReducedAccuracy": {
+    "description": "Плашка статуса «точная геолокация выключена»"
+  },
+  "geoSearching": "Ищем сигнал GPS…",
+  "@geoSearching": {
+    "description": "Плашка статуса «Ищем сигнал GPS…» до первого фикса"
+  },
+  "geoSignalLost": "Сигнал GPS потерян",
+  "@geoSignalLost": {
+    "description": "Плашка статуса «Сигнал GPS потерян» после 30 с без фиксов"
+  },
+  "geoLowAccuracy": "Ждём точный сигнал GPS…",
+  "@geoLowAccuracy": {
+    "description": "Плашка статуса при грубой точности GPS дольше 20 с"
+  },
+  "geoAccuracyMeters": "Точность ±{meters} м",
+  "@geoAccuracyMeters": {
+    "description": "Точность GPS в плашке статуса",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
+  },
+  "geoSemNoPermission": "Геолокация выключена. Нажмите, чтобы разрешить доступ",
+  "@geoSemNoPermission": {
+    "description": "Семантика плашки noPermission для скринридера"
+  },
+  "geoSemDeniedForever": "Доступ к геолокации запрещён. Нажмите, чтобы открыть настройки",
+  "@geoSemDeniedForever": {
+    "description": "Семантика плашки deniedForever — доступ к геолокации запрещён"
+  },
+  "geoSemServiceOff": "Служба геолокации отключена. Нажмите, чтобы открыть настройки",
+  "@geoSemServiceOff": {
+    "description": "Семантика плашки serviceOff — служба геолокации выключена"
+  },
+  "geoSemReducedAccuracy": "Приблизительная геолокация: точность около километра. Нажмите, чтобы открыть настройки",
+  "@geoSemReducedAccuracy": {
+    "description": "Семантика плашки reducedAccuracy — приблизительная геолокация"
+  },
+  "geoSemSearching": "Ищем сигнал GPS. Нажмите, чтобы определить позицию ещё раз",
+  "@geoSemSearching": {
+    "description": "Семантика плашки searchingSignal — идёт поиск сигнала GPS"
+  },
+  "geoSemSignalLost": "Сигнал GPS потерян. Нажмите, чтобы определить позицию ещё раз",
+  "@geoSemSignalLost": {
+    "description": "Семантика плашки signalLost — сигнал GPS потерян"
+  },
+  "geoSemLowAccuracy": "Точность GPS низкая, автогид ждёт точного сигнала. Нажмите, чтобы узнать подробности",
+  "@geoSemLowAccuracy": {
+    "description": "Семантика плашки lowAccuracy — автогид ждёт точного сигнала"
+  },
+  "geoSemAccuracyMeters": "Точность плюс-минус {meters} метров — автогид ждёт точного сигнала. Нажмите, чтобы узнать подробности",
+  "@geoSemAccuracyMeters": {
+    "description": "Семантика точности GPS",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
+  },
+  "allPhotos": "Все фото",
+  "@allPhotos": {
+    "description": "Плитка «Все фото» в карусели галереи — открывает сетку кадров"
+  },
+  "allPhotosSemantics": "{count, plural, one{Все фото ({count} кадр)} few{Все фото ({count} кадра)} other{Все фото ({count} кадров)}}",
+  "@allPhotosSemantics": {
+    "description": "Семантика плитки «Все фото» со склонением числа кадров"
+  },
+  "allPhotosTitle": "Все фото ({count})",
+  "@allPhotosTitle": {
+    "description": "Заголовок сетки всех фото точки"
+  },
+  "ascentM": "подъём +{ascent} м",
+  "@ascentM": {
+    "description": "Подъём маршрута в метрах в шторке и на странице маршрута"
+  },
+  "audioGuideAppName": "Аудиогид Island Guide",
+  "@audioGuideAppName": {
+    "description": "Название приложения в уведомлении фонового плеера"
+  },
+  "audioLoading": "Загрузка аудио…",
+  "@audioLoading": {
+    "description": "Статус загрузки аудио в плеере"
+  },
+  "audioPlaybackNotification": "Воспроизведение экскурсии",
+  "@audioPlaybackNotification": {
+    "description": "Подпись трека в уведомлении и на заблокированном экране"
+  },
+  "autoguideHelpAccuracy": "Автогид включает рассказ, когда точность GPS лучше 100 метров — так он уверен, что вы действительно у точки. Сейчас она ±{meters} м.",
+  "@autoguideHelpAccuracy": {
+    "description": "Абзац шторки «Почему молчит автогид» про точность GPS; {meters} — фактическая точность"
+  },
+  "autoguideHelpCircle": "На карте круг вокруг точки «Вы здесь» — это зона неуверенности: чем он меньше, тем точнее сигнал. Точка тускнеет, когда фикс устарел",
+  "@autoguideHelpCircle": {
+    "description": "Абзац шторки автогида про круг точности вокруг маркера «Вы здесь»"
+  },
+  "autoguideHelpGpsRough": "Автогид включает рассказ, когда точность GPS лучше 100 метров — так он уверен, что вы действительно у точки. Сейчас сигнал грубый.",
+  "@autoguideHelpGpsRough": {
+    "description": "Абзац шторки автогида — сигнал грубый, порог точности не достигнут"
+  },
+  "autoguideHelpManual": "Слушать рассказы вручную можно всегда: тапните по точке на карте или откройте её с главной страницы.",
+  "@autoguideHelpManual": {
+    "description": "Абзац шторки автогида — рассказы можно включить вручную в любой момент"
+  },
+  "autoguideHelpOutdoors": "Выйдите под открытое небо — в помещении и у высоких скал сигнал путается по отражениям",
+  "@autoguideHelpOutdoors": {
+    "description": "Совет шторки автогида — выйти под открытое небо для лучшего сигнала"
+  },
+  "autoguideHelpTitle": "Почему молчит автогид",
+  "@autoguideHelpTitle": {
+    "description": "Заголовок шторки «Почему молчит автогид»"
+  },
+  "autoguideHelpWait": "Пара минут на месте помогает телефону поймать спутники — не бегайте по кругу",
+  "@autoguideHelpWait": {
+    "description": "Совет шторки автогида — постоять на месте для поимки спутников"
+  },
+  "cameraDenied": "Нет доступа к камере. Выдайте разрешение в настройках устройства и откройте сканер снова.",
+  "@cameraDenied": {
+    "description": "Ошибка сканера QR — нет доступа к камере"
+  },
+  "cameraUnavailable": "Камера недоступна на этом устройстве.",
+  "@cameraUnavailable": {
+    "description": "Ошибка сканера QR — камеры нет на устройстве"
+  },
+  "catalogLoadFailed": "Не удалось загрузить каталог",
+  "@catalogLoadFailed": {
+    "description": "Пустое состояние ленты регионов — каталог не загрузился"
+  },
+  "closeViewer": "Закрыть просмотр",
+  "@closeViewer": {
+    "description": "Кнопка закрытия полноэкранного просмотра фото"
+  },
+  "contentNotAdded": "Контент ещё не добавлен",
+  "@contentNotAdded": {
+    "description": "Пустое состояние галереи — контент ещё не добавлен"
+  },
+  "coordsCopied": "Координаты скопированы",
+  "@coordsCopied": {
+    "description": "Снекбар после копирования координат точки"
+  },
+  "coordsTitle": "Координаты точки",
+  "@coordsTitle": {
+    "description": "Подпись координат в карточке «Подробнее» на странице POI"
+  },
+  "copy": "Скопировать",
+  "@copy": {
+    "description": "Кнопка копирования координат точки"
+  },
+  "countryFallback": "ТУРЦИЯ",
+  "@countryFallback": {
+    "description": "Страна по умолчанию, если манифест региона её не назвал"
+  },
+  "countryRussia": "РОССИЯ",
+  "@countryRussia": {
+    "description": "N18 аудита #3: страна из манифеста контента (значение «Россия»), локализованное имя"
+  },
+  "countryTurkey": "ТУРЦИЯ",
+  "@countryTurkey": {
+    "description": "N18 аудита #3: страна из манифеста контента (значение «Турция»), локализованное имя"
+  },
+  "cpE": "В",
+  "@cpE": {
+    "description": "Румб компаса «восток» (сокращение) на кнопке поворота карты"
+  },
+  "cpN": "С",
+  "@cpN": {
+    "description": "Румб компаса «север» (сокращение)"
+  },
+  "cpNE": "СВ",
+  "@cpNE": {
+    "description": "Румб компаса «северо-восток» (сокращение)"
+  },
+  "cpNW": "СЗ",
+  "@cpNW": {
+    "description": "Румб компаса «северо-запад» (сокращение)"
+  },
+  "cpS": "Ю",
+  "@cpS": {
+    "description": "Румб компаса «юг» (сокращение)"
+  },
+  "cpSE": "ЮВ",
+  "@cpSE": {
+    "description": "Румб компаса «юго-восток» (сокращение)"
+  },
+  "cpSW": "ЮЗ",
+  "@cpSW": {
+    "description": "Румб компаса «юго-запад» (сокращение)"
+  },
+  "cpW": "З",
+  "@cpW": {
+    "description": "Румб компаса «запад» (сокращение)"
+  },
+  "difficultyEasy": "лёгкий",
+  "@difficultyEasy": {
+    "description": "Бейдж сложности маршрута «лёгкий»"
+  },
+  "difficultyHard": "требует подготовки",
+  "@difficultyHard": {
+    "description": "Бейдж сложности маршрута «требует подготовки»"
+  },
+  "difficultyMedium": "средний",
+  "@difficultyMedium": {
+    "description": "Бейдж сложности маршрута «средний»"
+  },
+  "distanceUnknown": "Длина неизвестна",
+  "@distanceUnknown": {
+    "description": "Подпись длины маршрута, когда трек не посчитан"
+  },
+  "elevationFinish": "Финиш · {ele} м",
+  "@elevationFinish": {
+    "description": "Метка финиша на профиле высоты; {ele} — высота в метрах"
+  },
+  "elevationProfile": "Профиль высоты",
+  "@elevationProfile": {
+    "description": "Заголовок карточки профиля высоты маршрута"
+  },
+  "elevationRange": "{min}–{max} м · подъём +{ascent} м · спуск −{descent} м",
+  "@elevationRange": {
+    "description": "Сводка профиля: мин–макс, подъём и спуск в метрах"
+  },
+  "elevationStart": "Старт · {ele} м",
+  "@elevationStart": {
+    "description": "Метка старта на профиле высоты; {ele} — высота в метрах"
+  },
+  "elevationSummary": "Профиль высоты: от {min} до {max} метров, подъём {ascent} метров, спуск {descent} метров, маршрут {difficulty}",
+  "@elevationSummary": {
+    "description": "Семантика карточки профиля высоты для скринридера"
+  },
+  "forecastPrecipSuffix": ", осадки {prob}%",
+  "@forecastPrecipSuffix": {
+    "description": "Хвост строки прогноза — вероятность осадков в процентах"
+  },
+  "forecastSemantics": "{label}: {condition}, от {min} до {max} градусов, ветер до {wind} метров в секунду",
+  "@forecastSemantics": {
+    "description": "Семантика строки прогноза погоды для скринридера"
+  },
+  "forecastSemanticsGusts": ", порывы до {gusts}",
+  "@forecastSemanticsGusts": {
+    "description": "Дополнение семантики прогноза — порывы ветра"
+  },
+  "forecastSemanticsSunrise": ", восход {time}",
+  "@forecastSemanticsSunrise": {
+    "description": "Дополнение семантики прогноза — время восхода"
+  },
+  "forecastSemanticsSunset": ", закат {time}",
+  "@forecastSemanticsSunset": {
+    "description": "Дополнение семантики прогноза — время заката"
+  },
+  "framesCount": "{count, plural, one{{count} кадр} few{{count} кадра} other{{count} кадров}}",
+  "@framesCount": {
+    "description": "Склонение числа кадров в галереях и шторках фото"
+  },
+  "geoCheckFailed": "Не удалось проверить разрешение на геолокацию",
+  "@geoCheckFailed": {
+    "description": "Плашка/снекбар — не удалось проверить разрешение на геолокацию"
+  },
+  "geoDeniedForeverBody": "Приложению запрещён доступ к местоположению (это отдельное разрешение — GPS телефона тут ни при чём). Разрешите его в настройках — и вернитесь в приложение",
+  "@geoDeniedForeverBody": {
+    "description": "Пояснение плашки deniedForever: доступ запрещён в настройках, GPS телефона ни при чём"
+  },
+  "geoNoAccess": "Нет доступа к геолокации",
+  "@geoNoAccess": {
+    "description": "Короткая плашка «нет доступа к геолокации»"
+  },
+  "geoReducedAccuracyBody": "Выдана только приблизительная геолокация (точность до пару километров): автогид с ней не работает. Включите «Точную геолокацию» в настройках приложения",
+  "@geoReducedAccuracyBody": {
+    "description": "Пояснение плашки reducedAccuracy: выдана только приблизительная геолокация"
+  },
+  "geoServiceOffBody": "Служба геолокации на устройстве отключена",
+  "@geoServiceOffBody": {
+    "description": "Пояснение плашки serviceOff: служба геолокации отключена на устройстве"
+  },
+  "geoSignalFound": "Сигнал GPS найден",
+  "@geoSignalFound": {
+    "description": "Анонс скринридеру — сигнал GPS найден"
+  },
+  "goToPoint": "Перейти к точке",
+  "@goToPoint": {
+    "description": "Кнопка «Перейти к точке» из шторки «Сейчас играет»"
+  },
+  "gpsCourseUpTooltip": "Карта повёрнута по курсу (нажмите — возврат к северу)",
+  "@gpsCourseUpTooltip": {
+    "description": "Подсказка кнопки GPS в режиме «карта повёрнута по курсу»"
+  },
+  "gpsFollowingAccuracy": "Слежение за местоположением (точность ±{meters} м)",
+  "@gpsFollowingAccuracy": {
+    "description": "Подсказка кнопки GPS в режиме слежения; {meters} — точность"
+  },
+  "gpsFollowingTooltip": "Слежение за местоположением (нажмите — поворот по курсу)",
+  "@gpsFollowingTooltip": {
+    "description": "Подсказка кнопки GPS в режиме «следую за мной»"
+  },
+  "gpsLocatingTooltip": "Идёт поиск позиции (нажмите — отменить)",
+  "@gpsLocatingTooltip": {
+    "description": "Подсказка кнопки GPS во время поиска позиции"
+  },
+  "gpsMyLocation": "Моё местоположение",
+  "@gpsMyLocation": {
+    "description": "Пункт легенды — маркер пользователя «Вы здесь»"
+  },
+  "gpsSlow": "GPS отвечает слишком долго — возможно, вы в помещении. Попробуйте под открытым небом",
+  "@gpsSlow": {
+    "description": "Снекбар — GPS отвечает слишком долго"
+  },
+  "hide": "Скрыть",
+  "@hide": {
+    "description": "Кнопка «Скрыть» — свернуть панель или подсказку"
+  },
+  "hideCategories": "Скрыть категории",
+  "@hideCategories": {
+    "description": "Кнопка сворачивания ленты чипов категорий на карте"
+  },
+  "hideCoords": "Скрыть координаты",
+  "@hideCoords": {
+    "description": "Кнопка сворачивания блока координат на странице POI"
+  },
+  "hideSuggestion": "Скрыть предложение",
+  "@hideSuggestion": {
+    "description": "Кнопка закрытия пилюли «Рядом: … Слушать?»"
+  },
+  "kilometers": "{value} км",
+  "@kilometers": {
+    "description": "Формат дистанции в километрах с неразрывным пробелом"
+  },
+  "legend": "Легенда",
+  "@legend": {
+    "description": "Кнопка легенды карты (нижний левый угол)"
+  },
+  "legendCategories": "Категории точек:",
+  "@legendCategories": {
+    "description": "Пункт легенды — заголовок блока категорий точек"
+  },
+  "legendCluster": "Кластер точек (с числом)",
+  "@legendCluster": {
+    "description": "Пункт легенды — кластер точек с числом"
+  },
+  "legendFavorite": "Избранное / выделение",
+  "@legendFavorite": {
+    "description": "Пункт легенды — избранное и выделение на карте"
+  },
+  "legendListened": "Прослушанная точка (приглушена)",
+  "@legendListened": {
+    "description": "Пункт легенды — прослушанная точка приглушена"
+  },
+  "legendPoi": "Достопримечательность",
+  "@legendPoi": {
+    "description": "Пункт легенды — обычная достопримечательность"
+  },
+  "legendPulse": "Выделенная точка (пульс)",
+  "@legendPulse": {
+    "description": "Пункт легенды — выделенная точка с пульсом"
+  },
+  "legendSignalLost": "Сигнал потерян (30+ с) — плашка на карте, точка на месте",
+  "@legendSignalLost": {
+    "description": "Пункт легенды — маркер при потерянном сигнале GPS"
+  },
+  "legendTrail": "Маршрут",
+  "@legendTrail": {
+    "description": "Пункт легенды — активный маршрут"
+  },
+  "legendTrailMuted": "Неактивный маршрут",
+  "@legendTrailMuted": {
+    "description": "Пункт легенды — неактивный (приглушённый) маршрут"
+  },
+  "legendYouFresh": "Вы здесь — свежий фикс (круг — точность GPS)",
+  "@legendYouFresh": {
+    "description": "Пункт легенды — свежий фикс «Вы здесь», круг точности"
+  },
+  "legendYouStale": "Фикс устарел (20+ с) — точка тускнеет",
+  "@legendYouStale": {
+    "description": "Пункт легенды — устаревший фикс, точка тускнеет"
+  },
+  "listenQuestion": "Слушать?",
+  "@listenQuestion": {
+    "description": "Пилюля автогида «Рядом: … Слушать?» — вопрос"
+  },
+  "listenTitle": "Слушать: {title}",
+  "@listenTitle": {
+    "description": "Заголовок пилюли автогида с названием точки; {title} — название из БД"
+  },
+  "listenedSuffix": "прослушано",
+  "@listenedSuffix": {
+    "description": "Суффикс «прослушано» в чипе аудио на странице POI"
+  },
+  "locateFailed": "Не удалось определить текущую позицию. Проверьте сигнал GPS",
+  "@locateFailed": {
+    "description": "Снекбар — не удалось определить текущую позицию"
+  },
+  "locationContentLoadFailed": "Не удалось загрузить контент локации",
+  "@locationContentLoadFailed": {
+    "description": "Пустое состояние — контент локации не загрузился"
+  },
+  "mapBackToNorth": "Вернуть карту к северу",
+  "@mapBackToNorth": {
+    "description": "Действие возврата карты к северу"
+  },
+  "mapCourseUp": "Карта повёрнута по курсу",
+  "@mapCourseUp": {
+    "description": "Статус — карта повёрнута по курсу пользователя"
+  },
+  "mapLegendTitle": "Легенда карты",
+  "@mapLegendTitle": {
+    "description": "Заголовок шторки легенды карты"
+  },
+  "mapLoadFailed": "Не удалось загрузить карту",
+  "@mapLoadFailed": {
+    "description": "Пустое состояние карты — не удалось загрузить"
+  },
+  "mapLoading": "Загружаем карту…",
+  "@mapLoading": {
+    "description": "Статус загрузки карты"
+  },
+  "mapNorthUp": "Карта возвращена к северу",
+  "@mapNorthUp": {
+    "description": "Анонс скринридеру — карта возвращена к северу"
+  },
+  "mapNorthUpTooltip": "Север вверху",
+  "@mapNorthUpTooltip": {
+    "description": "Подсказка компаса карты «Север вверху»"
+  },
+  "mapStyleBuildFailed": "Что-то пошло не так при сборке стиля",
+  "@mapStyleBuildFailed": {
+    "description": "Ошибка сборки стиля карты"
+  },
+  "mapStyleTimeout": "Стиль нового региона не загрузился вовремя",
+  "@mapStyleTimeout": {
+    "description": "Ошибка — стиль нового региона не загрузился вовремя"
+  },
+  "meters": "{value} м",
+  "@meters": {
+    "description": "Формат дистанции в метрах с неразрывным пробелом"
+  },
+  "nearby": "Рядом",
+  "@nearby": {
+    "description": "Пилюля автогида «Рядом» над картой"
+  },
+  "nearbySemantics": "Рядом: {title}. Нажмите, чтобы слушать",
+  "@nearbySemantics": {
+    "description": "Семантика пилюли автогида для скринридера; {title} — название точки"
+  },
+  "nextPhoto": "Следующее фото",
+  "@nextPhoto": {
+    "description": "Кнопка «Следующее фото» в полноэкранном просмотре"
+  },
+  "noMapDesc": "Локация работает и без карты: точки, маршруты и аудио доступны",
+  "@noMapDesc": {
+    "description": "Пояснение заглушки — локация работает и без векторной карты"
+  },
+  "noMapTitle": "Офлайн-карта ещё не загружена",
+  "@noMapTitle": {
+    "description": "Заголовок заглушки локации без офлайн-карты"
+  },
+  "nowPlaying": "Сейчас играет",
+  "@nowPlaying": {
+    "description": "Заголовок шторки «Сейчас играет»"
+  },
+  "onWaterBadge": "ПО ВОДЕ",
+  "@onWaterBadge": {
+    "description": "Бейдж маршрута «ПО ВОДЕ» (transport: boat в манифесте)"
+  },
+  "onboardingAllow": "Разрешить",
+  "@onboardingAllow": {
+    "description": "Кнопка онбординга «Разрешить» — запрос геолокации"
+  },
+  "onboardingBody0": "Аудиогид сам заиграет, когда вы подойдёте к достопримечательности. Наденьте наушники — и руки останутся свободны. Всё работает офлайн: карта и аудио уже на устройстве.",
+  "@onboardingBody0": {
+    "description": "Текст первого экрана онбординга — автогид и офлайн"
+  },
+  "onboardingBody1": "Мы не следим за вами: GPS работает, только пока открыта карта, и помогает показывать, где вы и что рядом. Разрешение можно выдать сейчас — или позже, прямо с карты.",
+  "@onboardingBody1": {
+    "description": "Текст второго экрана онбординга — зачем геолокация"
+  },
+  "onboardingDone": "Готово",
+  "@onboardingDone": {
+    "description": "Кнопка завершения онбординга «Готово»"
+  },
+  "onboardingNext": "Далее",
+  "@onboardingNext": {
+    "description": "Кнопка «Далее» на экранах онбординга"
+  },
+  "onboardingNotNow": "Не сейчас",
+  "@onboardingNotNow": {
+    "description": "Кнопка «Не сейчас» — отказ от геолокации на онбординге"
+  },
+  "onboardingSkip": "Пропустить",
+  "@onboardingSkip": {
+    "description": "Кнопка «Пропустить» онбординга"
+  },
+  "onboardingTitle0": "Слушайте рассказы по пути",
+  "@onboardingTitle0": {
+    "description": "Заголовок первого экрана онбординга"
+  },
+  "onboardingTitle1": "Геолокация нужна только на карте",
+  "@onboardingTitle1": {
+    "description": "Заголовок второго экрана онбординга"
+  },
+  "open": "Открыть",
+  "@open": {
+    "description": "Действие «Открыть» в результатах поиска и оглавлении админки"
+  },
+  "openLocation": "Открыть локацию {name}",
+  "@openLocation": {
+    "description": "Семантика перехода к локации; {name} — название локации"
+  },
+  "openTrail": "Открыть маршрут «{name}»",
+  "@openTrail": {
+    "description": "Семантика перехода к маршруту; {name} — название маршрута"
+  },
+  "osmAttribution": "© участники OpenStreetMap",
+  "@osmAttribution": {
+    "description": "Атрибуция © OpenStreetMap на карте (требование лицензии)"
+  },
+  "photoCounter": "Фото {index} из {total}",
+  "@photoCounter": {
+    "description": "Счётчик «Фото N из M» в карусели и полноэкранном просмотре"
+  },
+  "photoFailed": "Фотография недоступна",
+  "@photoFailed": {
+    "description": "Заглушка кадра — фотография недоступна"
+  },
+  "photoUnavailable": "Фото временно недоступно",
+  "@photoUnavailable": {
+    "description": "Заглушка кадра — фото временно недоступно"
+  },
+  "photosNotAdded": "Фото пока не добавлены",
+  "@photosNotAdded": {
+    "description": "Пустое состояние галереи — фото пока не добавлены"
+  },
+  "playbackSpeedSemantics": "Скорость воспроизведения: {speed}",
+  "@playbackSpeedSemantics": {
+    "description": "Семантика чипа скорости плеера; {speed} — текущая скорость"
+  },
+  "poiCategories": "Категории точек",
+  "@poiCategories": {
+    "description": "Заголовок блока категорий в легенде и фильтре карты"
+  },
+  "positionOf": "{position} из {duration}",
+  "@positionOf": {
+    "description": "Позиция и длительность трека в плеере: «{position} из {duration}»"
+  },
+  "preparing": "Готовим…",
+  "@preparing": {
+    "description": "Статус подготовки аудио к воспроизведению"
+  },
+  "prevPhoto": "Предыдущее фото",
+  "@prevPhoto": {
+    "description": "Кнопка «Предыдущее фото» в полноэкранном просмотре"
+  },
+  "qrCodeSemantics": "QR-код точки {title}",
+  "@qrCodeSemantics": {
+    "description": "Семантика QR-кода точки; {title} — название точки"
+  },
+  "qrHint": "Покажите этот код другому телефону — откроется страница точки, как после сканирования",
+  "@qrHint": {
+    "description": "Пояснение в шторке QR — показать код другому телефону"
+  },
+  "qrShareFailed": "Не удалось переслать QR-код",
+  "@qrShareFailed": {
+    "description": "Снекбар — не удалось переслать QR-код"
+  },
+  "quizCorrect": "Верно!",
+  "@quizCorrect": {
+    "description": "Реакция квиза на верный ответ"
+  },
+  "quizRetry": "Ответить снова",
+  "@quizRetry": {
+    "description": "Кнопка «Ответить снова» в карточке квиза"
+  },
+  "quizTitle": "Проверьте себя",
+  "@quizTitle": {
+    "description": "Заголовок карточки квиза в конце статьи"
+  },
+  "quizWrong": "Не совсем",
+  "@quizWrong": {
+    "description": "Реакция квиза на неверный ответ"
+  },
+  "refresh": "Обновить",
+  "@refresh": {
+    "description": "Кнопка «Обновить» в шторке погоды и ошибках загрузки"
+  },
+  "regionCaria": "Кария",
+  "@regionCaria": {
+    "description": "Название региона «Кария» в ленте регионов и дереве"
+  },
+  "regionFethiye": "Залив Фетхие",
+  "@regionFethiye": {
+    "description": "Название региона «Залив Фетхие»"
+  },
+  "regionKilikia": "Киликия",
+  "@regionKilikia": {
+    "description": "Название региона «Киликия»"
+  },
+  "regionLykia": "Ликия",
+  "@regionLykia": {
+    "description": "Название региона «Ликия»"
+  },
+  "regionPamphylia": "Памфилия",
+  "@regionPamphylia": {
+    "description": "Название региона «Памфилия»"
+  },
+  "scanHint": "Наведите камеру на QR-код на стикере точки — откроется её страница",
+  "@scanHint": {
+    "description": "Подсказка на экране сканера QR"
+  },
+  "scanQrTitle": "Сканировать QR точки",
+  "@scanQrTitle": {
+    "description": "Заголовок экрана сканера QR"
+  },
+  "scanQrTooltip": "Сканировать QR точки",
+  "@scanQrTooltip": {
+    "description": "Подсказка кнопки сканера QR на карте"
+  },
+  "scannerBroken": "Сканер не работает",
+  "@scannerBroken": {
+    "description": "Ошибка — сканер QR не работает"
+  },
+  "seaMediterranean": "Средиземное море",
+  "@seaMediterranean": {
+    "description": "Море региона в eyebrow-строке над картой на главной"
+  },
+  "seekFailed": "Не удалось перемотать аудио",
+  "@seekFailed": {
+    "description": "Снекбар — не удалось перемотать аудио"
+  },
+  "shareQrCode": "Поделиться кодом",
+  "@shareQrCode": {
+    "description": "Кнопка «Поделиться кодом» в шторке QR"
+  },
+  "skipBack": "Назад 10 секунд",
+  "@skipBack": {
+    "description": "Кнопка плеера «Назад 10 секунд»"
+  },
+  "skipForward": "Вперёд 10 секунд",
+  "@skipForward": {
+    "description": "Кнопка плеера «Вперёд 10 секунд»"
+  },
+  "splashTagline": "Офлайн-гид по побережью",
+  "@splashTagline": {
+    "description": "Слоган на сплэше под названием приложения"
+  },
+  "stop": "Остановить",
+  "@stop": {
+    "description": "Кнопка «Остановить» в шторке «Сейчас играет»"
+  },
+  "stopAudioGuide": "Остановить аудиогид",
+  "@stopAudioGuide": {
+    "description": "Кнопка остановки аудиогида в настройках и плеере"
+  },
+  "timeHours": "{hours} ч",
+  "@timeHours": {
+    "description": "Длительность в часах: «{hours} ч»"
+  },
+  "timeHoursMinutes": "{hours} ч {rest} мин",
+  "@timeHoursMinutes": {
+    "description": "Длительность в часах и минутах: «{hours} ч {rest} мин»"
+  },
+  "timeMinutes": "{minutes} мин",
+  "@timeMinutes": {
+    "description": "Длительность в минутах: «{minutes} мин»"
+  },
+  "toDescription": "К описанию",
+  "@toDescription": {
+    "description": "Пилюля «К описанию» при подсветке точки на карте"
+  },
+  "today": "сегодня",
+  "@today": {
+    "description": "Ссылка на сегодняшний день в прогнозе погоды («сегодня»)"
+  },
+  "tomorrow": "завтра",
+  "@tomorrow": {
+    "description": "Ссылка на завтрашний день в прогнозе погоды («завтра»)"
+  },
+  "trackSemantics": "Дорожка аудиогида",
+  "@trackSemantics": {
+    "description": "Семантика дорожки прогресса плеера"
+  },
+  "trackingOff": "Слежение выключено",
+  "@trackingOff": {
+    "description": "Анонс скринридеру — слежение за местоположением выключено"
+  },
+  "trackingOn": "Слежение включено",
+  "@trackingOn": {
+    "description": "Анонс скринридеру — слежение за местоположением включено"
+  },
+  "trailNotFound": "Маршрут не найден",
+  "@trailNotFound": {
+    "description": "Пустое состояние — маршрут не найден"
+  },
+  "trailPhotosLater": "Фото маршрута появятся позже",
+  "@trailPhotosLater": {
+    "description": "Заглушка галереи маршрута — фото появятся позже"
+  },
+  "uvExtreme": "экстремальный",
+  "@uvExtreme": {
+    "description": "Уровень УФ-индекса «экстремальный» в прогнозе"
+  },
+  "uvHigh": "высокий",
+  "@uvHigh": {
+    "description": "Уровень УФ-индекса «высокий»"
+  },
+  "uvLow": "низкий",
+  "@uvLow": {
+    "description": "Уровень УФ-индекса «низкий»"
+  },
+  "uvModerate": "умеренный",
+  "@uvModerate": {
+    "description": "Уровень УФ-индекса «умеренный»"
+  },
+  "uvVeryHigh": "очень высокий",
+  "@uvVeryHigh": {
+    "description": "Уровень УФ-индекса «очень высокий»"
+  },
+  "videoUnavailable": "Видео временно недоступно",
+  "@videoUnavailable": {
+    "description": "Заглушка видео-слайда в галерее"
+  },
+  "weatherClear": "ясно",
+  "@weatherClear": {
+    "description": "Условие погоды «ясно» (код WMO) в прогнозе и чипе"
+  },
+  "weatherCloudCover": "Облачность",
+  "@weatherCloudCover": {
+    "description": "Подпись облачности в процентах в шторке погоды"
+  },
+  "weatherCloudy": "облачно",
+  "@weatherCloudy": {
+    "description": "Условие погоды «облачно»"
+  },
+  "weatherCoastTitle": "Погода на побережье",
+  "@weatherCoastTitle": {
+    "description": "Заголовок морской секции шторки погоды"
+  },
+  "weatherFeelsLike": "ощущается {temp}°",
+  "@weatherFeelsLike": {
+    "description": "Ощущаемая температура в подзаголовке шторки погоды"
+  },
+  "weatherFewClouds": "малооблачно",
+  "@weatherFewClouds": {
+    "description": "Условие погоды «малооблачно»"
+  },
+  "weatherFog": "туман",
+  "@weatherFog": {
+    "description": "Условие погоды «туман»"
+  },
+  "weatherGusts": "Порывы",
+  "@weatherGusts": {
+    "description": "Подпись порывов ветра в строке прогноза"
+  },
+  "weatherHpa": "{value} гПа",
+  "@weatherHpa": {
+    "description": "Единица давления — гектопаскали"
+  },
+  "weatherHumidity": "влажность {humidity}%",
+  "@weatherHumidity": {
+    "description": "Влажность воздуха в подзаголовке шторки погоды"
+  },
+  "weatherLoading": "Загружаем погоду…",
+  "@weatherLoading": {
+    "description": "Статус загрузки прогноза погоды"
+  },
+  "weatherM": "{value} м",
+  "@weatherM": {
+    "description": "Единица высоты волны — метры"
+  },
+  "weatherMm": "{value} мм",
+  "@weatherMm": {
+    "description": "Единица осадков — миллиметры"
+  },
+  "weatherMs": "{speed} м/с",
+  "@weatherMs": {
+    "description": "Единица скорости ветра — метры в секунду"
+  },
+  "weatherOvercast": "пасмурно",
+  "@weatherOvercast": {
+    "description": "Условие погоды «пасмурно»"
+  },
+  "weatherPartlyCloudy": "переменная облачность",
+  "@weatherPartlyCloudy": {
+    "description": "Условие погоды «переменная облачность»"
+  },
+  "weatherPrecipitation": "Осадки",
+  "@weatherPrecipitation": {
+    "description": "Подпись осадков в шторке погоды"
+  },
+  "weatherPressure": "Давление",
+  "@weatherPressure": {
+    "description": "Подпись атмосферного давления в шторке погоды"
+  },
+  "weatherRain": "дождь",
+  "@weatherRain": {
+    "description": "Условие погоды «дождь»"
+  },
+  "weatherSea": "МОРЕ",
+  "@weatherSea": {
+    "description": "Заголовок секции моря в шторке погоды"
+  },
+  "weatherSec": "{value} с",
+  "@weatherSec": {
+    "description": "Единица периода волны — секунды"
+  },
+  "weatherSnow": "снег",
+  "@weatherSnow": {
+    "description": "Условие погоды «снег»"
+  },
+  "weatherSource": "Данные — Open-Meteo, нужны интернет; без сети прогноз не показывается.",
+  "@weatherSource": {
+    "description": "Сноска об источнике данных погоды (Open-Meteo, нужен интернет)"
+  },
+  "weatherStorm": "гроза",
+  "@weatherStorm": {
+    "description": "Условие погоды «гроза»"
+  },
+  "weatherSummary": "Погода: {temp} градусов, ветер {wind} метров в секунду",
+  "@weatherSummary": {
+    "description": "Семантика чипа погоды на карте для скринридера"
+  },
+  "weatherSummaryWave": ", волна {wave} метра",
+  "@weatherSummaryWave": {
+    "description": "Дополнение семантики чипа погоды — высота волны"
+  },
+  "weatherSwell": "Зыбь",
+  "@weatherSwell": {
+    "description": "Подпись зыби в морской секции шторки погоды"
+  },
+  "weatherUnavailable": "Погода недоступна",
+  "@weatherUnavailable": {
+    "description": "Пустое состояние шторки погоды — данные недоступны"
+  },
+  "weatherUnavailableDesc": "Нужен интернет — данные приходят с сервиса Open-Meteo.",
+  "@weatherUnavailableDesc": {
+    "description": "Пояснение к недоступной погоде — нужен интернет"
+  },
+  "weatherUvIndex": "УФ-индекс",
+  "@weatherUvIndex": {
+    "description": "Подпись УФ-индекса в прогнозе"
+  },
+  "weatherWater": "Вода",
+  "@weatherWater": {
+    "description": "Подпись температуры воды в морской секции"
+  },
+  "weatherWave": "Волна",
+  "@weatherWave": {
+    "description": "Подпись высоты волны в морской секции"
+  },
+  "weatherWavePeriod": "Период волны",
+  "@weatherWavePeriod": {
+    "description": "Подпись периода волны в морской секции"
+  },
+  "weatherWind": "Ветер",
+  "@weatherWind": {
+    "description": "Подпись ветра в строке прогноза и чипе погоды"
+  },
+  "weatherWindValue": "{speed} м/с · {dir}",
+  "@weatherWindValue": {
+    "description": "Скорость и румб ветра в строке прогноза: «{speed} м/с · {dir}»"
+  },
+  "weatherWindWave": "Ветровая волна",
+  "@weatherWindWave": {
+    "description": "Подпись ветровой волны в морской секции"
+  },
+  "webHelpAsk": "Спросить разрешение",
+  "@webHelpAsk": {
+    "description": "Кнопка веб-шторки геолокации — спросить разрешение у браузера"
+  },
+  "webHelpChrome": "Chrome на Android: значок замка слева от адреса → «Разрешения» → «Геоположение» → «Разрешить» (после двух отказов Chrome сам больше не спрашивает)",
+  "@webHelpChrome": {
+    "description": "Шаги веб-шторки: как выдать геолокацию в Chrome на Android"
+  },
+  "webHelpDenied": "GPS на телефоне может быть включён — это другое. Браузер запретил доступ к местоположению именно этому сайту и повторно спрашивать уже не может: разрешение меняется только вручную:",
+  "@webHelpDenied": {
+    "description": "Абзац веб-шторки: браузер запретил доступ к сайту, GPS телефона ни при чём"
+  },
+  "webHelpInsecure": "Страница открыта по обычному http (адрес с IP-числом, не localhost). Браузеры отдают геолокацию только по https — разрешение тут ни при чём: откройте сайт по https-адресу.",
+  "@webHelpInsecure": {
+    "description": "Абзац веб-шторки: страница по http — браузер не отдаёт геолокацию"
+  },
+  "webHelpPromptPending": "Браузер ещё не дал разрешение — запрос мог просто проскочить мимо. Нажмите «Спросить разрешение» и подтвердите запрос браузера (появится снизу экрана):",
+  "@webHelpPromptPending": {
+    "description": "Абзац веб-шторки: запрос разрешения мог проскочить мимо"
+  },
+  "webHelpRecheck": "Проверить снова",
+  "@webHelpRecheck": {
+    "description": "Кнопка веб-шторки «Проверить снова» после правки разрешения"
+  },
+  "webHelpReload": "После изменения разрешите браузеру спросить снова — страницу придётся обновить",
+  "@webHelpReload": {
+    "description": "Абзац веб-шторки: после изменения разрешения страницу надо обновить"
+  },
+  "webHelpSafari": "Safari на iPhone: кнопка «aA» в адресной строке → «Настройки веб-сайта» → «Геоположение» → «Разрешить»",
+  "@webHelpSafari": {
+    "description": "Шаги веб-шторки: как выдать геолокацию в Safari на iPhone"
+  },
+  "webHelpServiceOff": "Если служба геолокации выключена на самом телефоне — включите её в шторке быстрых настроек или в настройках системы.",
+  "@webHelpServiceOff": {
+    "description": "Абзац веб-шторки: включить службу геолокации на телефоне"
+  },
+  "webHelpTitle": "Как включить геолокацию",
+  "@webHelpTitle": {
+    "description": "Заголовок веб-шторки помощи по геолокации"
+  },
+  "weekdayFri": "пт",
+  "@weekdayFri": {
+    "description": "Сокращение дня недели «пятница» в прогнозе погоды"
+  },
+  "weekdayMon": "пн",
+  "@weekdayMon": {
+    "description": "Сокращение дня недели «понедельник»"
+  },
+  "weekdaySat": "сб",
+  "@weekdaySat": {
+    "description": "Сокращение дня недели «суббота»"
+  },
+  "weekdaySun": "вс",
+  "@weekdaySun": {
+    "description": "Сокращение дня недели «воскресенье»"
+  },
+  "weekdayThu": "чт",
+  "@weekdayThu": {
+    "description": "Сокращение дня недели «четверг»"
+  },
+  "weekdayTue": "вт",
+  "@weekdayTue": {
+    "description": "Сокращение дня недели «вторник»"
+  },
+  "weekdayWed": "ср",
+  "@weekdayWed": {
+    "description": "Сокращение дня недели «среда» в прогнозе погоды"
+  },
+  "windE": "восточный",
+  "@windE": {
+    "description": "Румб ветра «восточный» в прогнозе погоды"
+  },
+  "windN": "северный",
+  "@windN": {
+    "description": "Румб ветра «северный»"
+  },
+  "windNE": "северо-восточный",
+  "@windNE": {
+    "description": "Румб ветра «северо-восточный»"
+  },
+  "windNW": "северо-западный",
+  "@windNW": {
+    "description": "Румб ветра «северо-западный»"
+  },
+  "windS": "южный",
+  "@windS": {
+    "description": "Румб ветра «южный»"
+  },
+  "windSE": "юго-восточный",
+  "@windSE": {
+    "description": "Румб ветра «юго-восточный»"
+  },
+  "windSW": "юго-западный",
+  "@windSW": {
+    "description": "Румб ветра «юго-западный»"
+  },
+  "windW": "западный",
+  "@windW": {
+    "description": "Румб ветра «западный»"
+  },
+  "zoomIn": "Приблизить",
+  "@zoomIn": {
+    "description": "Кнопка зум-пилюли карты «Приблизить»"
+  },
+  "zoomOut": "Отдалить",
+  "@zoomOut": {
+    "description": "Кнопка зум-пилюли карты «Отдалить»"
+  },
+  "placesCountLabel": "{count, plural, =1{{count} место} few{{count} места} other{{count} мест}}",
+  "@placesCountLabel": {
+    "description": "Склонение числа мест с числом; используется в итогах плана дня и подборок"
+  },
+  "audioGuideLower": "аудиогид",
+  "@audioGuideLower": {
+    "description": "Слово «аудиогид» в нижнем регистре для подписей внутри предложений"
+  },
+  "adminLoginTitle": "Администрирование",
+  "@adminLoginTitle": {
+    "description": "Админка: заголовок экрана входа по паролю"
+  },
+  "adminLoginHint": "Введите пароль администратора",
+  "@adminLoginHint": {
+    "description": "Админка: подсказка в поле пароля на экране входа"
+  },
+  "adminLoginPasswordLabel": "Пароль",
+  "@adminLoginPasswordLabel": {
+    "description": "Админка: подпись поля пароля"
+  },
+  "adminLoginSubmit": "Войти",
+  "@adminLoginSubmit": {
+    "description": "Админка: кнопка входа на экране пароля"
+  },
+  "adminLoginWrongPassword": "Неверный пароль",
+  "adminLoginUnavailable": "Сервер недоступен. Попробуйте позже.",
+  "@adminLoginUnavailable": {
+    "description": "Админка: ошибка недоступности сервера при входе"
+  },
+  "@adminLoginWrongPassword": {
+    "description": "Админка: ошибка неверного пароля"
+  },
+  "adminIndexLoadError": "Индекс не загрузился",
+  "@adminIndexLoadError": {
+    "description": "Админка: ошибка загрузки индекса точек"
+  },
+  "adminIndexEmpty": "В индексе нет точек",
+  "@adminIndexEmpty": {
+    "description": "Админка: в индексе нет ни одной точки"
+  },
+  "adminOpenNavTooltip": "Открыть меню навигации",
+  "@adminOpenNavTooltip": {
+    "description": "Админка: кнопка открытия меню навигации (оглавления)"
+  },
+  "adminPoiPropertiesTooltip": "Свойства точки",
+  "@adminPoiPropertiesTooltip": {
+    "description": "Админка: кнопка свойств точки в оглавлении"
+  },
+  "adminReloadButton": "Обновить с сервера",
+  "@adminReloadButton": {
+    "description": "Админка: кнопка «Обновить с сервера» в шапке редактора"
+  },
+  "adminModeText": "Текст",
+  "@adminModeText": {
+    "description": "Админка: режим редактора «Текст» — правит только статью"
+  },
+  "adminModeQuiz": "Квиз",
+  "@adminModeQuiz": {
+    "description": "Админка: режим редактора «Квиз» — правит только квиз"
+  },
+  "adminModePreview": "Просмотр",
+  "@adminModePreview": {
+    "description": "Админка: режим редактора «Просмотр» — итоговая страница читателя"
+  },
+  "adminModeDiff": "Дифф",
+  "@adminModeDiff": {
+    "description": "Админка: режим редактора «Дифф» — было/стало по абзацам"
+  },
+  "adminSourceDraft": "Черновик",
+  "@adminSourceDraft": {
+    "description": "Админка: источник «Черновик» (ветка правок content-edits)"
+  },
+  "adminSourceDeploy": "Деплой",
+  "@adminSourceDeploy": {
+    "description": "Админка: источник «Деплой» (ветка main, только просмотр)"
+  },
+  "adminSourceDb": "база данных",
+  "@adminSourceDb": {
+    "description": "Админ-панель: источник текста точки"
+  },
+  "adminSourceLabelPrefix": "Источник: {label}",
+  "@adminSourceLabelPrefix": {
+    "description": "Админка: плашка источника текста точки; {label} — черновик/деплой/бандл",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "adminPendingQueueTooltip": "Очередь изменений",
+  "@adminPendingQueueTooltip": {
+    "description": "Админка: кнопка очереди правок с бейджем-счётчиком"
+  },
+  "adminChangesTitle": "Изменения",
+  "@adminChangesTitle": {
+    "description": "Админка: заголовок шторки очереди правок"
+  },
+  "adminQueueEmpty": "Очередь пуста. Переименуй регион или локацию в оглавлении — правка встанет сюда и опубликуется кнопкой «Сохранить».",
+  "@adminQueueEmpty": {
+    "description": "Админка: пустая очередь правок — как попасть в очередь"
+  },
+  "adminRemoveFromQueueTooltip": "Убрать из очереди",
+  "@adminRemoveFromQueueTooltip": {
+    "description": "Админка: убрать правку из очереди"
+  },
+  "adminDeployBannerTitle": "Версия деплоя · только просмотр",
+  "@adminDeployBannerTitle": {
+    "description": "Админка: баннер режима «Деплой» — только просмотр"
+  },
+  "adminDeployBannerBody": "Показан опубликованный текст ветки main. Правки и сохранение недоступны — переключитесь на «Черновик».",
+  "@adminDeployBannerBody": {
+    "description": "Админка: пояснение баннера деплоя — правки недоступны"
+  },
+  "adminSaveBlockedTooltip": "Версия деплоя — только просмотр",
+  "@adminSaveBlockedTooltip": {
+    "description": "Админка: подсказка заблокированного сохранения в режиме деплоя"
+  },
+  "adminSaveBlockedButton": "Сохранение недоступно",
+  "@adminSaveBlockedButton": {
+    "description": "Админка: неактивная кнопка «Сохранение недоступно» в деплое"
+  },
+  "adminSaveButton": "Сохранить",
+  "@adminSaveButton": {
+    "description": "Админка: кнопка сохранения правки точки"
+  },
+  "adminLoadErrorTitle": "Ошибка загрузки",
+  "@adminLoadErrorTitle": {
+    "description": "Админка: заголовок ошибки загрузки текста точки"
+  },
+  "adminSaveError": "Не удалось сохранить: {error}",
+  "@adminSaveError": {
+    "description": "Админка: ошибка сохранения; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminReloadError": "Не удалось обновить текст: {error}",
+  "@adminReloadError": {
+    "description": "Админка: ошибка обновления текста с сервера; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminReloadSuccess": "Текст обновлён с сервера",
+  "@adminReloadSuccess": {
+    "description": "Админка: текст успешно обновлён с сервера"
+  },
+  "adminReloadDiscarded": "Локальный черновик точки отброшен, показана версия сервера",
+  "@adminReloadDiscarded": {
+    "description": "Админка: черновик браузера отброшен, показана версия сервера"
+  },
+  "adminDraftRestored": "Восстановлен несохранённый черновик этой точки",
+  "@adminDraftRestored": {
+    "description": "Админка: восстановлен несохранённый черновик точки"
+  },
+  "adminStyleRed": "Красный",
+  "@adminStyleRed": {
+    "description": "Админка: кнопка красного выделения ударной гласной"
+  },
+  "adminStyleBlue": "Синий",
+  "@adminStyleBlue": {
+    "description": "Админка: кнопка синего выделения ударной гласной"
+  },
+  "adminStyleReset": "Сбросить",
+  "@adminStyleReset": {
+    "description": "Админка: кнопка сброса оформления выделения"
+  },
+  "adminStyleRedTooltip": "Красный текст",
+  "@adminStyleRedTooltip": {
+    "description": "Админка: подсказка кнопки красного выделения"
+  },
+  "adminStyleBlueTooltip": "Синий",
+  "@adminStyleBlueTooltip": {
+    "description": "Админка: подсказка кнопки синего выделения"
+  },
+  "adminStyleResetTooltip": "Сбросить оформление",
+  "@adminStyleResetTooltip": {
+    "description": "Админка: подсказка кнопки сброса оформления"
+  },
+  "adminUndoTooltip": "Отменить (Ctrl+Z)",
+  "@adminUndoTooltip": {
+    "description": "Админка: кнопка отмены действия (Ctrl+Z)"
+  },
+  "adminRedoTooltip": "Вернуть (Ctrl+Shift+Z)",
+  "@adminRedoTooltip": {
+    "description": "Админка: кнопка возврата действия (Ctrl+Shift+Z)"
+  },
+  "adminAudioTooltip": "Аудио предложений",
+  "@adminAudioTooltip": {
+    "description": "Админка: кнопка панели аудио предложений"
+  },
+  "adminExclusionsTooltip": "Исключить выделенные предложения из турецкого языка",
+  "@adminExclusionsTooltip": {
+    "description": "Админка: кнопка исключения предложений из tr-TR"
+  },
+  "adminExclusionsAdded": "Исключено из TR: {count}",
+  "@adminExclusionsAdded": {
+    "description": "Админка: сколько предложений исключено из tr-TR",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminExclusionsRemoved": "Возвращено в TR: {count}",
+  "@adminExclusionsRemoved": {
+    "description": "Админка: сколько предложений возвращено в tr-TR",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminExclusionsSelectFirst": "Выделите предложения для исключения",
+  "@adminExclusionsSelectFirst": {
+    "description": "Админка: подсказка при пустом выделении"
+  },
+  "adminExclusionsUnavailable": "БД исключений недоступна",
+  "@adminExclusionsUnavailable": {
+    "description": "Админка: прокси не настроен"
+  },
+  "adminExclusionsFailed": "Не удалось сохранить исключение",
+  "@adminExclusionsFailed": {
+    "description": "Админка: ошибка записи исключения"
+  },
+  "adminExclusionsCount": "Исключено из TR: {count}",
+  "@adminExclusionsCount": {
+    "description": "Админка: счётчик исключённых предложений",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressRedError": "Ударение — только одна гласная буква",
+  "@adminStressRedError": {
+    "description": "Админка: отказ — красным только одна русская гласная"
+  },
+  "adminStressBlueError": "Синим — только одна гласная буква",
+  "@adminStressBlueError": {
+    "description": "Админка: отказ — синим только одна русская гласная"
+  },
+  "adminStressUnmatchedTitle": "Ударение не найдено в тексте",
+  "@adminStressUnmatchedTitle": {
+    "description": "Админка: заголовок диалога несопоставленных мест выделений"
+  },
+  "adminStressUnmatchedBody": "{count, plural, =1{Одно ударение не сопоставилось с текстом} few{Несколько ударений не сопоставились с текстом} other{Ударения не сопоставились с текстом}}: слово переписали (например, «ё» стало «е»), поменяли дефис или перенос. Ударения пока сохранены — удалить их?",
+  "@adminStressUnmatchedBody": {
+    "description": "Админка: пояснение диалога несопоставленных мест; {count} — число мест",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressUnmatchedItem": "«{word}» — предложение {sentence}",
+  "@adminStressUnmatchedItem": {
+    "description": "Админка: строка списка места; {word} — слово, {sentence} — номер предложения",
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "sentence": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressUnmatchedKeep": "Оставить ударения",
+  "@adminStressUnmatchedKeep": {
+    "description": "Админка: действие «Оставить ударения» в диалоге несопоставленных"
+  },
+  "adminStressUnmatchedDelete": "Удалить",
+  "@adminStressUnmatchedDelete": {
+    "description": "Админка: действие «Удалить» несопоставленные места"
+  },
+  "adminStressUnmatchedCancel": "Отмена",
+  "@adminStressUnmatchedCancel": {
+    "description": "Админка: действие «Отмена» — сохранение не происходит"
+  },
+  "adminDiscardTitle": "Несохранённые изменения",
+  "@adminDiscardTitle": {
+    "description": "Админка: заголовок диалога несохранённых изменений"
+  },
+  "adminDiscardBody": "Текст правлен, но не сохранён. Сохранить перед уходом?",
+  "@adminDiscardBody": {
+    "description": "Админка: вопрос диалога — сохранить правку перед уходом"
+  },
+  "adminDiscardButton": "Отбросить",
+  "@adminDiscardButton": {
+    "description": "Админка: действие «Отбросить» несохранённые изменения"
+  },
+  "adminStayButton": "Остаться",
+  "@adminStayButton": {
+    "description": "Админка: действие «Остаться» в редакторе"
+  },
+  "adminTitleFieldLabel": "Название точки",
+  "@adminTitleFieldLabel": {
+    "description": "Админка: подпись поля названия точки"
+  },
+  "adminTextFieldHint": "Текст точки (markdown)",
+  "@adminTextFieldHint": {
+    "description": "Админка: подсказка поля текста статьи (markdown)"
+  },
+  "adminAudioSheetTitle": "Аудио предложений",
+  "@adminAudioSheetTitle": {
+    "description": "Админка: заголовок шторки аудио предложений"
+  },
+  "adminQuizCorrect": "Верный ответ",
+  "@adminQuizCorrect": {
+    "description": "Админка: отметка верного варианта в редакторе квиза"
+  },
+  "adminQuizOptionLabel": "Вариант {n}",
+  "@adminQuizOptionLabel": {
+    "description": "Админка: подпись варианта ответа; {n} — номер варианта",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adminQuizRemoveOptionTooltip": "Удалить вариант",
+  "@adminQuizRemoveOptionTooltip": {
+    "description": "Админка: удалить вариант ответа квиза"
+  },
+  "adminQuizQuestionLabel": "Вопрос",
+  "@adminQuizQuestionLabel": {
+    "description": "Админка: подпись поля вопроса квиза"
+  },
+  "adminQuizOptionsHeader": "Варианты ответа (отметьте верный)",
+  "@adminQuizOptionsHeader": {
+    "description": "Админка: заголовок списка вариантов квиза"
+  },
+  "adminQuizAddOption": "Добавить вариант",
+  "@adminQuizAddOption": {
+    "description": "Админка: добавить вариант ответа квиза"
+  },
+  "adminQuizExplanationLabel": "Пояснение после ответа",
+  "@adminQuizExplanationLabel": {
+    "description": "Админка: подпись поля пояснения после ответа"
+  },
+  "adminQuizHint": "Квиз показывается читателю карточкой «Проверьте себя» в конце статьи. Пустой вопрос или меньше двух заполненных вариантов — квиз не сохранится.",
+  "@adminQuizHint": {
+    "description": "Админка: подсказка редактора квиза — когда квиз сохранится"
+  },
+  "adminDiffOldNotLoaded": "Старая версия ещё не загружена",
+  "@adminDiffOldNotLoaded": {
+    "description": "Админка: режим «Дифф» — старая версия ещё не загружена"
+  },
+  "adminDiffNoChanges": "Нет изменений",
+  "@adminDiffNoChanges": {
+    "description": "Админка: режим «Дифф» — изменений нет"
+  },
+  "adminOutlineSearchHint": "Поиск по всем текстам",
+  "@adminOutlineSearchHint": {
+    "description": "Админка: подсказка поиска в оглавлении"
+  },
+  "adminOutlineIndexError": "Индекс не загрузился: {error}",
+  "@adminOutlineIndexError": {
+    "description": "Админка: ошибка загрузки индекса оглавления; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminOutlineNothingFound": "Ничего не найдено",
+  "@adminOutlineNothingFound": {
+    "description": "Админка: пустой результат поиска по оглавлению"
+  },
+  "adminOutlineMethods": "Методы озвучки",
+  "@adminOutlineMethods": {
+    "description": "Админка: пункт оглавления «Методы озвучки»"
+  },
+  "adminOutlineAddLocationTooltip": "Добавить локацию",
+  "@adminOutlineAddLocationTooltip": {
+    "description": "Админка: добавить локацию в регион"
+  },
+  "adminOutlineAddPoiTooltip": "Добавить точку",
+  "@adminOutlineAddPoiTooltip": {
+    "description": "Админка: добавить точку в локацию"
+  },
+  "adminOutlineDeleteLocationTooltip": "Удалить локацию",
+  "@adminOutlineDeleteLocationTooltip": {
+    "description": "Админка: удалить локацию"
+  },
+  "adminOutlineRenameTooltip": "Переименовать",
+  "@adminOutlineRenameTooltip": {
+    "description": "Админка: переименовать локацию или регион"
+  },
+  "adminOutlineQueueTooltip": "В очередь на сохранение",
+  "@adminOutlineQueueTooltip": {
+    "description": "Админка: поставить переименование в очередь на сохранение"
+  },
+  "adminOutlineCancelTooltip": "Отмена",
+  "@adminOutlineCancelTooltip": {
+    "description": "Админка: отмена редактирования названия в оглавлении"
+  },
+  "adminOutlineQueuedSnack": "Название поставлено в очередь — сохрани кнопкой «Сохранить»",
+  "@adminOutlineQueuedSnack": {
+    "description": "Админка: правка встала в очередь — сохранить кнопкой «Сохранить»"
+  },
+  "adminOutlineQueueError": "Не удалось подготовить правку: {error}",
+  "@adminOutlineQueueError": {
+    "description": "Админка: не удалось подготовить правку; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminOutlineQueueError2": "Не удалось поставить правку: {error}",
+  "@adminOutlineQueueError2": {
+    "description": "Админка: не удалось поставить правку в очередь; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminMethodsTitle": "Методы озвучки предложений",
+  "@adminMethodsTitle": {
+    "description": "Админка: заголовок страницы методов озвучки предложений"
+  },
+  "adminMethodsBackTooltip": "Назад в редактор",
+  "@adminMethodsBackTooltip": {
+    "description": "Админка: возврат из методов озвучки в редактор"
+  },
+  "adminMethodsDbError": "БД недоступна",
+  "@adminMethodsDbError": {
+    "description": "Админка: на странице методов озвучки БД недоступна"
+  },
+  "adminMethodsLocationFilter": "Локация",
+  "@adminMethodsLocationFilter": {
+    "description": "Админка: фильтр по локации на странице методов озвучки"
+  },
+  "adminMethodsMethodFilter": "Метод",
+  "@adminMethodsMethodFilter": {
+    "description": "Админка: фильтр по методу озвучки"
+  },
+  "adminMethodsAll": "Все",
+  "@adminMethodsAll": {
+    "description": "Админка: значение фильтра «Все» на странице методов озвучки"
+  },
+  "adminMethodsCount": "Показано {shown} из {total}",
+  "@adminMethodsCount": {
+    "description": "Админка: счётчик показанных предложений; {shown}, {total}",
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "adminHighlightedHint": "Выдели слово и нажми «Красный» или «Синий» — оно появится здесь и попадёт в коммит",
+  "@adminHighlightedHint": {
+    "description": "Админка: подсказка панели выделенных слов"
+  },
+  "adminHighlightedRed": "КРАСНЫЕ",
+  "@adminHighlightedRed": {
+    "description": "Админка: заголовок строки красных выделений в панели"
+  },
+  "adminHighlightedBlue": "СИНИЕ",
+  "@adminHighlightedBlue": {
+    "description": "Админка: заголовок строки синих выделений в панели"
+  },
+  "adminAudioError": "Не удалось воспроизвести {file}.mp3",
+  "@adminAudioError": {
+    "description": "Админка: не удалось воспроизвести файл; {file} — номер предложения",
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioHeader": "АУДИО",
+  "@adminAudioHeader": {
+    "description": "Админка: заголовок блока аудио в редакторе"
+  },
+  "adminAudioHeaderCount": "АУДИО · {count} {files}",
+  "@adminAudioHeaderCount": {
+    "description": "Админка: заголовок блока аудио со счётчиком; {count}, {files}",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioFiles": "{count, plural, =1{файл} few{файла} other{файлов}}",
+  "@adminAudioFiles": {
+    "description": "Админка: склонение числа файлов озвучки",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminAudioEmpty": "Для этой точки нет посегментной озвучки — прослушать нечего. Файлы предложений появятся после генерации аудио.",
+  "@adminAudioEmpty": {
+    "description": "Админка: у точки нет посегментной озвучки"
+  },
+  "adminAudioPause": "Пауза",
+  "@adminAudioPause": {
+    "description": "Админка: кнопка паузы в панели аудио предложений"
+  },
+  "adminAudioListen": "Слушать предложение {n}",
+  "@adminAudioListen": {
+    "description": "Админка: прослушать предложение; {n} — номер предложения",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioStubRow": "{stub} — предложение {n}",
+  "@adminAudioStubRow": {
+    "description": "Админка: строка сверки аудио с текстом; {stub} — вердикт, {n} — номер",
+    "placeholders": {
+      "stub": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioStubNone": "Нет озвучки",
+  "@adminAudioStubNone": {
+    "description": "Админка: вердикт сверки — озвучки нет"
+  },
+  "adminAudioStubMismatch": "Озвучка не соответствует тексту",
+  "@adminAudioStubMismatch": {
+    "description": "Админка: вердикт сверки — озвучка не соответствует тексту"
+  },
+  "adminAudioStubNumbersMismatch": "Соответствие не проверено: номера файлов расходятся с текстом",
+  "@adminAudioStubNumbersMismatch": {
+    "description": "Админка: вердикт сверки — номера файлов расходятся с текстом"
+  },
+  "adminAudioStubUnchecked": "Соответствие не проверено",
+  "@adminAudioStubUnchecked": {
+    "description": "Админка: вердикт сверки — соответствие не проверено"
+  },
+  "adminCrudError": "Ошибка: {error}",
+  "@adminCrudError": {
+    "description": "Админка: общая ошибка диалога CRUD; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudNewLocationTitle": "Новая локация в «{region}»",
+  "@adminCrudNewLocationTitle": {
+    "description": "Админка: заголовок диалога новой локации; {region} — регион",
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudNameLabel": "Название",
+  "@adminCrudNameLabel": {
+    "description": "Админка: подпись поля названия в диалогах CRUD"
+  },
+  "adminCrudCancel": "Отмена",
+  "@adminCrudCancel": {
+    "description": "Админка: кнопка «Отмена» в диалогах CRUD"
+  },
+  "adminCrudCreate": "Создать",
+  "@adminCrudCreate": {
+    "description": "Админка: кнопка «Создать» в диалогах CRUD"
+  },
+  "adminCrudNameRequired": "Название не задано",
+  "@adminCrudNameRequired": {
+    "description": "Админка: название не задано в диалоге CRUD"
+  },
+  "adminCrudCreatingLocation": "Создаю локацию…",
+  "@adminCrudCreatingLocation": {
+    "description": "Админка: статус создания локации"
+  },
+  "adminCrudLocationCreated": "Локация {locationId} создана в ветке правок. После мержа в main добавь ассеты пакета в pubspec.yaml и перевыпусти приложение",
+  "@adminCrudLocationCreated": {
+    "description": "Админка: локация создана в ветке правок; {locationId}",
+    "placeholders": {
+      "locationId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeleteLocationTitle": "Удалить локацию «{name}»?",
+  "@adminCrudDeleteLocationTitle": {
+    "description": "Админка: вопрос об удалении локации; {name} — название",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeleteLocationBody": "Будет удалён весь пакет content/{region}/{location}/ (тексты, аудио, фото) и запись в каталоге. Действие нельзя отменить после мержа ветки правок.",
+  "@adminCrudDeleteLocationBody": {
+    "description": "Админка: что удалится вместе с локацией",
+    "placeholders": {
+      "region": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDelete": "Удалить",
+  "@adminCrudDelete": {
+    "description": "Админка: кнопка «Удалить» в диалогах CRUD"
+  },
+  "adminCrudDeletingLocation": "Удаляю локацию…",
+  "@adminCrudDeletingLocation": {
+    "description": "Админка: статус удаления локации"
+  },
+  "adminCrudLocationDeleted": "Локация {locationId} удалена в ветке правок — появится в приложении после мержа и перевыпуска",
+  "@adminCrudLocationDeleted": {
+    "description": "Админка: локация удалена в ветке правок; {locationId}",
+    "placeholders": {
+      "locationId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudCategoryLabel": "Категория",
+  "@adminCrudCategoryLabel": {
+    "description": "Админка: подпись поля категории точки"
+  },
+  "adminCrudLatLabel": "Широта",
+  "@adminCrudLatLabel": {
+    "description": "Админка: подпись поля широты точки"
+  },
+  "adminCrudLngLabel": "Долгота",
+  "@adminCrudLngLabel": {
+    "description": "Админка: подпись поля долготы точки"
+  },
+  "adminCrudRadiusLabel": "Радиус, м (пусто — 100)",
+  "@adminCrudRadiusLabel": {
+    "description": "Админка: подпись поля радиуса точки (пусто — 100 м)"
+  },
+  "adminCrudNumberLabel": "Номер на маршруте (пусто — нет)",
+  "@adminCrudNumberLabel": {
+    "description": "Админка: подпись поля номера на маршруте (пусто — вне маршрута)"
+  },
+  "adminCrudNewPoiTitle": "Новая точка в «{location}»",
+  "@adminCrudNewPoiTitle": {
+    "description": "Админка: заголовок диалога новой точки; {location} — локация",
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudCreatingPoi": "Создаю точку…",
+  "@adminCrudCreatingPoi": {
+    "description": "Админка: статус создания точки"
+  },
+  "adminCrudPoiCreated": "Точка {id} создана в ветке правок — после мержа заполни текст и фото, переозвучь аудио",
+  "@adminCrudPoiCreated": {
+    "description": "Админка: точка создана в ветке правок; {id} — id точки",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudMetaLoadError": "Не удалось загрузить метаданные: {error}",
+  "@adminCrudMetaLoadError": {
+    "description": "Админка: не удалось загрузить метаданные точки; {error}",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudPoiMetaTitle": "Свойства точки {poiId}",
+  "@adminCrudPoiMetaTitle": {
+    "description": "Админка: заголовок свойств точки; {poiId} — id точки",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudSaving": "Сохраняю свойства…",
+  "@adminCrudSaving": {
+    "description": "Админка: статус сохранения свойств точки"
+  },
+  "adminCrudMetaSaved": "Метаданные {poiId} обновлены в ветке правок",
+  "@adminCrudMetaSaved": {
+    "description": "Админка: метаданные точки обновлены в ветке правок; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeletePoiTitle": "Удалить точку «{title}»?",
+  "@adminCrudDeletePoiTitle": {
+    "description": "Админка: вопрос об удалении точки; {title} — название",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeletePoiBody": "Точка исчезнет из poi.json, вместе с ней — текст, аудио и фото. Действие нельзя отменить после мержа ветки правок.",
+  "@adminCrudDeletePoiBody": {
+    "description": "Админка: что исчезнет вместе с точкой"
+  },
+  "adminCrudDeletingPoi": "Удаляю точку…",
+  "@adminCrudDeletingPoi": {
+    "description": "Админка: статус удаления точки"
+  },
+  "adminCrudPoiDeleted": "Точка {poiId} удалена в ветке правок",
+  "@adminCrudPoiDeleted": {
+    "description": "Админка: точка удалена в ветке правок; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminLangSemantics": "Язык контента: {lang}",
+  "@adminLangSemantics": {
+    "description": "Админка: семантика переключателя языка контента; {lang}",
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "adminLangContentLabel": "Язык контента",
+  "@adminLangContentLabel": {
+    "description": "Админка: подпись переключателя языка контента"
+  },
+  "adminLangContentHint": "Переключает язык контента: названия, тексты и аудио. Интерфейс админки всегда русский.",
+  "@adminLangContentHint": {
+    "description": "Админка: подсказка — язык контента vs интерфейс админки"
+  },
+  "adminSaveSuccess": "Сохранено в базу данных",
+  "@adminSaveSuccess": {
+    "description": "Админка: правка точки сохранена в базу данных"
+  },
+  "adminDeploySaveBlockedSnack": "Версия деплоя — только просмотр. Переключитесь на «Черновик», чтобы сохранить правки",
+  "@adminDeploySaveBlockedSnack": {
+    "description": "Админка: снекбар — в деплое сохранение недоступно"
+  },
+  "adminSourceLocalDraft": "черновик этого браузера",
+  "@adminSourceLocalDraft": {
+    "description": "Админка: суффикс плашки источника — черновик этого браузера"
+  },
+  "adminOutlineDeletePoiTooltip": "Удалить точку",
+  "@adminOutlineDeletePoiTooltip": {
+    "description": "Админка: удалить точку из локации"
+  },
+  "adminAudioRowDeleted": "(предложение удалено из текста)",
+  "@adminAudioRowDeleted": {
+    "description": "Админка: строка панели аудио — предложение удалено из текста"
+  },
+  "adminCrudIdLabel": "Id (латиница, напр. novaya-buhhta)",
+  "@adminCrudIdLabel": {
+    "description": "Админка: подпись поля id новой локации"
+  },
+  "adminCrudIdHint": "Id локации: только a-z, 0-9 и дефисы",
+  "@adminCrudIdHint": {
+    "description": "Админка: подсказка формата id локации (латиница, цифры, дефисы)"
+  },
+  "adminCrudCoordNotNumber": "{label}: не число «{raw}»",
+  "@adminCrudCoordNotNumber": {
+    "description": "Админка: координата не число; {label} — поле, {raw} — ввод",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrTextNotInBundle": "Текстовый файл точки не найден в бандле",
+  "@adminErrTextNotInBundle": {
+    "description": "Админка: текстовый файл точки не найден в бандле"
+  },
+  "adminErrTextCorrupted": "Файл текста повреждён: получен JSON вместо markdown",
+  "@adminErrTextCorrupted": {
+    "description": "Админка: файл текста повреждён — получен JSON вместо markdown"
+  },
+  "adminErrManifestUnavailable": "Манифест недоступен",
+  "@adminErrManifestUnavailable": {
+    "description": "Админка: манифест локации недоступен"
+  },
+  "adminErrTokenMissing": "Токен GitHub не задан, сохранение недоступно",
+  "@adminErrTokenMissing": {
+    "description": "Админка: токен GitHub не задан — сохранение недоступно"
+  },
+  "adminErrBranchNotFound": "Ветка {branch} не найдена",
+  "@adminErrBranchNotFound": {
+    "description": "Админка: ветка не найдена; {branch} — имя ветки",
+    "placeholders": {
+      "branch": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrFileUnavailable": "Файл недоступен: {path}",
+  "@adminErrFileUnavailable": {
+    "description": "Админка: файл недоступен; {path} — путь",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrPoiNotFound": "Точка {poiId} не найдена в poi.json",
+  "@adminErrPoiNotFound": {
+    "description": "Админка: точка не найдена в poi.json; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrNumberTaken": "Номер {number} уже занят точкой {id}",
+  "@adminErrNumberTaken": {
+    "description": "Админка: номер уже занят; {number}, {id} — чей номер",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrInvalidLocationId": "Id локации: только латиница, цифры и дефисы (a-z0-9-)",
+  "@adminErrInvalidLocationId": {
+    "description": "Админка: неверный id локации — только латиница, цифры и дефисы"
+  },
+  "adminErrProxyAuth": "Не удалось авторизоваться в прокси админки",
+  "@adminErrProxyAuth": {
+    "description": "Админка: не удалось авторизоваться в прокси админки"
+  },
+  "adminErrSaveConflict": "Конфликт сохранения: {detail}. Обновите страницу и примените правки поверх новой версии",
+  "@adminErrSaveConflict": {
+    "description": "Админка: конфликт сохранения; {detail} — подробность",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrProxyStatus": "Ошибка прокси: {status}",
+  "@adminErrProxyStatus": {
+    "description": "Админка: ошибка прокси; {status} — код статуса",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrStressDbUnavailable": "БД ударений недоступна без серверного прокси",
+  "@adminErrStressDbUnavailable": {
+    "description": "Админка: БД ударений недоступна без серверного прокси"
+  },
+  "adminErrStressDbStatus": "Ошибка БД ударений: {status}",
+  "@adminErrStressDbStatus": {
+    "description": "Админка: ошибка БД ударений; {status} — код статуса",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrUnexpected": "Непредвиденная ошибка — подробности в логе",
+  "@adminErrUnexpected": {
+    "description": "Админка: непредвиденная ошибка — подробности в логе"
+  },
+  "adminErrArticleNotInDb": "Статьи точки нет в базе данных — правьте текст в БД или создайте её",
+  "@adminErrArticleNotInDb": {
+    "description": "Админка: статьи точки нет в БД — правьте текст в БД или создайте"
+  },
+  "adminErrContentDbUnavailable": "База данных контента недоступна — правки не сохраняются",
+  "@adminErrContentDbUnavailable": {
+    "description": "Админка: база данных контента недоступна — правки не сохраняются"
+  },
+  "adminMissingInDbTitle": "Статьи ещё нет в базе данных",
+  "@adminMissingInDbTitle": {
+    "description": "Админка: у точки ещё нет статьи в базе данных"
+  },
+  "adminMissingInDbBody": "Точка новая: текст создастся при сохранении. Другого источника текстов нет — правки уходят прямо в БД.",
+  "@adminMissingInDbBody": {
+    "description": "Админка: новая точка — текст создастся при сохранении, другой источник текстов отсутствует"
+  },
+  "offlineAudioTitle": "Офлайн-аудио",
+  "@offlineAudioTitle": {
+    "description": "Офлайн-аудио: offlineAudioTitle"
+  },
+  "offlineAudioDesc": "Скачайте все рассказы заранее — они будут играть без интернета. Около 250 МБ, лучше по Wi-Fi.",
+  "@offlineAudioDesc": {
+    "description": "Офлайн-аудио: offlineAudioDesc"
+  },
+  "offlineAudioChecking": "Проверяю кеш…",
+  "@offlineAudioChecking": {
+    "description": "Офлайн-аудио: offlineAudioChecking"
+  },
+  "offlineAudioCached": "В кеше: {cached} из {total} файлов",
+  "@offlineAudioCached": {
+    "description": "Офлайн-аудио: offlineAudioCached",
+    "placeholders": {
+      "cached": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioDownload": "Скачать всё",
+  "@offlineAudioDownload": {
+    "description": "Офлайн-аудио: offlineAudioDownload"
+  },
+  "offlineAudioDownloading": "Скачивание… {done} из {total}",
+  "@offlineAudioDownloading": {
+    "description": "Офлайн-аудио: offlineAudioDownloading",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioCancel": "Отменить",
+  "@offlineAudioCancel": {
+    "description": "Офлайн-аудио: offlineAudioCancel"
+  },
+  "offlineAudioDone": "Готово: скачано {count} файлов",
+  "@offlineAudioDone": {
+    "description": "Офлайн-аудио: offlineAudioDone",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioFailed": "Не удалось скачать {count} файлов. Проверьте сеть и повторите.",
+  "@offlineAudioFailed": {
+    "description": "Офлайн-аудио: offlineAudioFailed",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioCheck": "Проверить кеш",
+  "@offlineAudioCheck": {
+    "description": "Офлайн-аудио: кнопка проверки кеша"
+  },
+  "langPackStorageMessage": "{language}: не удалось сохранить языковой пакет на этом устройстве",
+  "@langPackStorageMessage": {
+    "description": "Пак скачан, но не сохранился локально (Cache API/диск); {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  }
+}

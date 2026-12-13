@@ -1,0 +1,2782 @@
+{
+  "@@locale": "tr",
+  "navHome": "Ana Sayfa",
+  "@navHome": {
+    "description": "Пункт капсули навигации «Главная» — переход на главную страницу"
+  },
+  "navMap": "Harita",
+  "@navMap": {
+    "description": "Пункт капсули навигации «Карта»"
+  },
+  "navFavorites": "Favoriler",
+  "@navFavorites": {
+    "description": "Пункт капсули навигации «Избранное»"
+  },
+  "navSearch": "Ara",
+  "@navSearch": {
+    "description": "Пункт капсули навигации «Поиск» — открывает дерево каталога с фокусом на поиске"
+  },
+  "navSettings": "Ayarlar",
+  "@navSettings": {
+    "description": "Пункт капсули навигации «Настройки» — открывает шторку настроек"
+  },
+  "back": "Geri",
+  "@back": {
+    "description": "Кнопка возврата «Назад»"
+  },
+  "close": "Kapat",
+  "@close": {
+    "description": "Кнопка «Закрыть» в шапках шторок и диалогов"
+  },
+  "retry": "Yeniden dene",
+  "@retry": {
+    "description": "Кнопка повтора после ошибки загрузки"
+  },
+  "skipSentence": "Atla",
+  "@skipSentence": {
+    "description": "Действие в снекбаре ошибки аудио — пропустить предложение"
+  },
+  "homeButton": "Ana sayfa",
+  "@homeButton": {
+    "description": "Кнопка «На главную» на страницах деталей POI и маршрута"
+  },
+  "share": "Paylaş",
+  "@share": {
+    "description": "Кнопка «Поделиться» — отправить ссылку на объект"
+  },
+  "favoriteAdd": "Favorilere ekle",
+  "@favoriteAdd": {
+    "description": "Действие звезды — добавить объект в избранное"
+  },
+  "favoriteRemove": "Favorilerden çıkar",
+  "@favoriteRemove": {
+    "description": "Действие звезды — убрать объект из избранного"
+  },
+  "expand": "Daha fazla göster",
+  "@expand": {
+    "description": "Кнопка раскрытия статьи POI"
+  },
+  "collapse": "Daha az göster",
+  "@collapse": {
+    "description": "Кнопка сворачивания раскрытой статьи POI"
+  },
+  "treeNavigation": "Projede gezinme",
+  "@treeNavigation": {
+    "description": "Кнопка дерева каталога — навигация по проекту"
+  },
+  "loadErrorTitle": "Veriler yüklenemedi",
+  "@loadErrorTitle": {
+    "description": "Заголовок ошибки загрузки данных локации"
+  },
+  "loadErrorDescription": "Konum paketini kontrol edip tekrar deneyin",
+  "@loadErrorDescription": {
+    "description": "Пояснение к ошибке загрузки данных локации"
+  },
+  "notFoundTitle": "Bulunamadı",
+  "@notFoundTitle": {
+    "description": "Заголовок состояния «объект не найден»"
+  },
+  "notFoundDescription": "Çevrimdışı paketten kaldırılmış olabilir",
+  "@notFoundDescription": {
+    "description": "Пояснение к состоянию «объект не найден»"
+  },
+  "pageNotFound": "Sayfa bulunamadı",
+  "@pageNotFound": {
+    "description": "Заголовок ошибки неизвестного маршрута (битый URL)"
+  },
+  "pageNotFoundDescription": "Bağlantının süresi dolmuş olabilir",
+  "@pageNotFoundDescription": {
+    "description": "Пояснение к ошибке неизвестного маршрута"
+  },
+  "hikingForbiddenTitle": "Yürüyüş yasaktır",
+  "@hikingForbiddenTitle": {
+    "description": "Баннер запрета пеших маршрутов — заголовок (охраняемая зона)"
+  },
+  "hikingForbiddenBody": "Ada korumalı bir tarihi alandır; gezi yalnızca denizden mümkündür.",
+  "@hikingForbiddenBody": {
+    "description": "Баннер запрета пеших маршрутов — текст из manifest.trailNotice"
+  },
+  "poiPoint": "{number}. Nokta",
+  "@poiPoint": {
+    "description": "Подпись номера точки; {number} — номер POI из poi.json",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "trailBadge": "ROTA",
+  "@trailBadge": {
+    "description": "Бейдж маршрута на карточке и странице маршрута"
+  },
+  "placesCount": "{count, plural, other{yer}}",
+  "@placesCount": {
+    "description": "Склонение числа точек маршрута; {count} — количество (plural)",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trailCardSemantics": "{title} rotası, {distance}, {places}",
+  "@trailCardSemantics": {
+    "description": "Семантика карточки маршрута для скринридера; {title}, {distance}, {places}",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "distance": {
+        "type": "String"
+      },
+      "places": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Ayarlar",
+  "@settingsTitle": {
+    "description": "Заголовок шторки настроек"
+  },
+  "languageTitle": "Dil",
+  "@languageTitle": {
+    "description": "Раздел выбора языка интерфейса в настройках"
+  },
+  "languageSemantics": "Uygulama arayüzünün dili",
+  "@languageSemantics": {
+    "description": "Семантика переключателя языка интерфейса"
+  },
+  "languageRu": "Русский",
+  "@languageRu": {
+    "description": "Пункт русского языка"
+  },
+  "languageEn": "English",
+  "@languageEn": {
+    "description": "Пункт английского языка в настройках (эндоним, не переводится)"
+  },
+  "languageTr": "Türkçe",
+  "@languageTr": {
+    "description": "Пункт турецкого языка в настройках (эндоним, не переводится)"
+  },
+  "languageDe": "Deutsch",
+  "@languageDe": {
+    "description": "Пункт немецкого языка в настройках (эндоним, не переводится)"
+  },
+  "languageModeSemantics": "Dil: {label}",
+  "@languageModeSemantics": {
+    "description": "Семантика выбранного пункта языка; {label} — подпись пункта",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackNoticeTitle": "Dil indiriliyor",
+  "@langPackNoticeTitle": {
+    "description": "Плашка загрузки языкового пака — заголовок"
+  },
+  "langPackNoticeMessage": "{language}: metin ve ses indiriliyor…",
+  "@langPackNoticeMessage": {
+    "description": "Плашка загрузки пака; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackErrorTitle": "Dil indirilemedi",
+  "@langPackErrorTitle": {
+    "description": "Плашка ошибки загрузки пака — заголовок"
+  },
+  "langPackErrorMessage": "{language}: bağlantınızı kontrol edip tekrar deneyin",
+  "@langPackErrorMessage": {
+    "description": "Ошибка загрузки пака; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackOfflineMessage": "{language}: bağlantı yok — paket bağlantı geldiğinde indirilecek",
+  "@langPackOfflineMessage": {
+    "description": "Пак не скачан: нет сети; {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "langPackStaleMessage": "{language}: paket sunucuda güncellendi — «Güncelle» düğmesine basın",
+  "@langPackStaleMessage": {
+    "description": "Пак устарел (обновлён на сервере); {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "autoGuideTitle": "Otomatik rehber",
+  "@autoGuideTitle": {
+    "description": "Раздел «Автогид» в настройках"
+  },
+  "autoGuideSemantics": "Otomatik rehber. Bir noktanın alanına girildiğinde sesli rehberi başlat",
+  "@autoGuideSemantics": {
+    "description": "Семантика переключателя автогида"
+  },
+  "autoGuideDesc": "Bir noktanın alanına girildiğinde ne yapılacağı: «Öner», elle başlatılan anlatımı kesmez, yalnızca yakındakini sessizce önerir",
+  "@autoGuideDesc": {
+    "description": "Пояснение к режимам автогида в настройках"
+  },
+  "autoGuideAlways": "Her zaman",
+  "@autoGuideAlways": {
+    "description": "Режим автогида «Всегда» — запускать рассказ сразу"
+  },
+  "autoGuideAlwaysHint": "anlatım hemen başlasın",
+  "@autoGuideAlwaysHint": {
+    "description": "Подсказка режима автогида «Всегда»"
+  },
+  "autoGuideSuggest": "Öner",
+  "@autoGuideSuggest": {
+    "description": "Режим автогида «Предлагать» — не перебивать играющий трек"
+  },
+  "autoGuideSuggestHint": "çalan parça kesilmesin",
+  "@autoGuideSuggestHint": {
+    "description": "Подсказка режима автогида «Предлагать»"
+  },
+  "autoGuideOff": "Kapalı",
+  "@autoGuideOff": {
+    "description": "Режим автогида «Выключен» — не запускать ничего"
+  },
+  "autoGuideOffHint": "hiçbir şey başlatılmasın",
+  "@autoGuideOffHint": {
+    "description": "Подсказка режима автогида «Выключен»"
+  },
+  "autoGuideModeSemantics": "Otomatik rehber: {label}",
+  "@autoGuideModeSemantics": {
+    "description": "Семантика выбранного режима автогида; {label} — подпись режима",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "themeTitle": "Tema",
+  "@themeTitle": {
+    "description": "Раздел «Тема» в настройках"
+  },
+  "themeSemantics": "Uygulamanın teması",
+  "@themeSemantics": {
+    "description": "Семантика переключателя темы оформления"
+  },
+  "themeDesc": "«Sistem» telefonun ayarını izler; «Koyu» uygulamayı koyu temaya getirir (harita her zaman açık kalır)",
+  "@themeDesc": {
+    "description": "Пояснение к темам в настройках (карта всегда светлая)"
+  },
+  "themeLight": "Açık",
+  "@themeLight": {
+    "description": "Тема «Светлая» в настройках"
+  },
+  "themeLightHint": "açık tonlu atlas",
+  "@themeLightHint": {
+    "description": "Подсказка светлой темы"
+  },
+  "themeSystem": "Sistem",
+  "@themeSystem": {
+    "description": "Тема «Системная» в настройках"
+  },
+  "themeSystemHint": "telefon ayarlarındaki gibi",
+  "@themeSystemHint": {
+    "description": "Подсказка системной темы"
+  },
+  "themeDark": "Koyu",
+  "@themeDark": {
+    "description": "Тема «Тёмная» в настройках"
+  },
+  "themeDarkHint": "gün batımı tonlu atlas",
+  "@themeDarkHint": {
+    "description": "Подсказка тёмной темы"
+  },
+  "themeModeSemantics": "Tema: {label}",
+  "@themeModeSemantics": {
+    "description": "Семантика выбранной темы; {label} — подпись темы",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "favoritesSectionTitle": "Favoriler",
+  "@favoritesSectionTitle": {
+    "description": "Заголовок секции «Избранное» на главной"
+  },
+  "clearFavorites": "Favorileri temizle",
+  "@clearFavorites": {
+    "description": "Кнопка очистки избранного в шторке настроек"
+  },
+  "clearFavoritesTitle": "Favoriler temizlensin mi?",
+  "@clearFavoritesTitle": {
+    "description": "Заголовок диалога подтверждения очистки избранного"
+  },
+  "clearFavoritesContent": "Tüm favori noktalar ve rotalar silinecek.",
+  "@clearFavoritesContent": {
+    "description": "Текст диалога подтверждения очистки избранного"
+  },
+  "cancel": "İptal",
+  "@cancel": {
+    "description": "Кнопка «Отмена» в диалогах подтверждения"
+  },
+  "clear": "Temizle",
+  "@clear": {
+    "description": "Кнопка «Очистить» в диалогах подтверждения"
+  },
+  "recentsTitle": "Son açılanlar",
+  "@recentsTitle": {
+    "description": "Заголовок блока недавних объектов в дереве каталога"
+  },
+  "recentsDesc": "Arama bölmesinde son açtığınız noktaların ve rotaların listesi",
+  "@recentsDesc": {
+    "description": "Пояснение к блоку недавних объектов"
+  },
+  "clearRecents": "Son açılanları temizle",
+  "@clearRecents": {
+    "description": "Кнопка очистки списка недавних объектов"
+  },
+  "aboutAppTitle": "Uygulama hakkında",
+  "@aboutAppTitle": {
+    "description": "Карточка «О приложении» в шторке настроек — заголовок"
+  },
+  "aboutAppDesc": "Island Guide — Türkiye'nin adaları ve kıyıları için çevrimdışı rehber.",
+  "@aboutAppDesc": {
+    "description": "Карточка «О приложении» — описание приложения"
+  },
+  "mapDataLicense": "Harita verileri © OpenStreetMap katkıda bulunanlar (ODbL lisansı).",
+  "@mapDataLicense": {
+    "description": "Строка лицензии картографических данных (OSM, ODbL)"
+  },
+  "voiceWeather": "Seslendirme — ru-RU konuşma sentezi. Hava tahmini — Open-Meteo (CC BY 4.0), internet gerekir.",
+  "@voiceWeather": {
+    "description": "Строка об озвучке и источнике прогноза погоды в «О приложении»"
+  },
+  "appVersion": "Uygulama sürümü — {version}",
+  "@appVersion": {
+    "description": "Строка версии приложения; {version} — номер из AppConstants",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "favoritesPageTitle": "Favoriler",
+  "@favoritesPageTitle": {
+    "description": "Заголовок страницы «Избранное»"
+  },
+  "favoritesEmptyTitle": "Henüz hiçbir şey eklenmedi",
+  "@favoritesEmptyTitle": {
+    "description": "Пустое избранное — заголовок"
+  },
+  "favoritesEmptyDesc": "Favorilere eklemek için bir nokta veya rota kartındaki yıldıza dokunun",
+  "@favoritesEmptyDesc": {
+    "description": "Пустое избранное — пояснение, как добавить объект"
+  },
+  "goToMap": "Haritaya git",
+  "@goToMap": {
+    "description": "Кнопка пустого избранного — переход на карту"
+  },
+  "goToTrails": "Rotalara git",
+  "@goToTrails": {
+    "description": "Кнопка пустого избранного — переход к маршрутам"
+  },
+  "favoritesHint": "Kartlarda yıldızla işaretlediğiniz her şey. Çıkarmak için aşağıdaki satırdaki yıldıza dokunun.",
+  "@favoritesHint": {
+    "description": "Пояснение под секциями избранного (как убрать объект)"
+  },
+  "favoritesPoisSection": "Gezilecek yerler",
+  "@favoritesPoisSection": {
+    "description": "Секция избранных достопримечательностей"
+  },
+  "favoritesTrailsSection": "Rotalar",
+  "@favoritesTrailsSection": {
+    "description": "Секция избранных маршрутов"
+  },
+  "favoritesLoadPoisError": "Gezilecek yerler yüklenemedi",
+  "@favoritesLoadPoisError": {
+    "description": "Ошибка загрузки избранных достопримечательностей"
+  },
+  "favoritesLoadTrailsError": "Rotalar yüklenemedi",
+  "@favoritesLoadTrailsError": {
+    "description": "Ошибка загрузки избранных маршрутов"
+  },
+  "removedFromFavorites": "Favorilerden çıkarıldı",
+  "@removedFromFavorites": {
+    "description": "Снекбар «Отменить» после удаления объекта из избранного"
+  },
+  "undo": "Geri al",
+  "@undo": {
+    "description": "Действие «Отменить» в снекбаре"
+  },
+  "offlineStatusNative": "Çevrimdışı çalışır · harita ve ses cihazda",
+  "@offlineStatusNative": {
+    "description": "Офлайн-строка главной на устройствах (web её не показывает)"
+  },
+  "trailsSection": "Rotalar",
+  "@trailsSection": {
+    "description": "Заголовок секции маршрутов на главной"
+  },
+  "offRouteSection": "Rota dışı",
+  "@offRouteSection": {
+    "description": "Заголовок секции «Вне маршрута» на главной"
+  },
+  "noFavOnTrail": "Bu rotada henüz işaretlenmiş bir yer yok",
+  "@noFavOnTrail": {
+    "description": "Пустая секция маршрута при звёзд-фильтре «только избранное»"
+  },
+  "noFavOnTrailFiltered": "Bu rotadan favori bir yer yok",
+  "@noFavOnTrailFiltered": {
+    "description": "Пустая секция: в избранном нет точек этого маршрута"
+  },
+  "noFavorites": "Favorilerde hiçbir yer yok",
+  "@noFavorites": {
+    "description": "В избранном нет достопримечательностей — пустое состояние"
+  },
+  "loadTrailsError": "Rotalar yüklenemedi",
+  "@loadTrailsError": {
+    "description": "Ошибка загрузки маршрутов локации"
+  },
+  "initErrorTitle": "Başlatma hatası",
+  "@initErrorTitle": {
+    "description": "Баннер ошибки инициализации на главной — заголовок"
+  },
+  "initErrorMessage": "İçerik veritabanı açılamadı. Boş alanı kontrol edip uygulamayı yeniden başlatın.",
+  "@initErrorMessage": {
+    "description": "Баннер ошибки инициализации — текст (база данных контента)"
+  },
+  "details": "Ayrıntılar",
+  "@details": {
+    "description": "Ссылка «Подробнее» в банере и шторках объектов"
+  },
+  "inDevelopmentTitle": "Geliştiriliyor",
+  "@inDevelopmentTitle": {
+    "description": "Плашка «В разработке» для локации-заглушки — заголовок"
+  },
+  "inDevelopmentMessage": "Ada geliştirilme aşamasında; fotoğraf / video materyali bulmamıza yardım ettiğiniz için minnettar oluruz",
+  "@inDevelopmentMessage": {
+    "description": "Плашка «В разработке» — просьба о фото и видео материалах"
+  },
+  "onWater": "Denizde",
+  "@onWater": {
+    "description": "Тип перемещения маршрута — на воде (Кекова)"
+  },
+  "onFoot": "Yürüyerek",
+  "@onFoot": {
+    "description": "Тип перемещения маршрута — пешком"
+  },
+  "listenedOf": "{listened} / {total} dinlendi",
+  "@listenedOf": {
+    "description": "Прогресс прослушивания; {listened} и {total} — числа",
+    "placeholders": {
+      "listened": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "continueLabel": "Devam",
+  "@continueLabel": {
+    "description": "Кнопка «Продолжить» карточки продолжения на главной"
+  },
+  "pause": "Duraklat",
+  "@pause": {
+    "description": "Кнопка паузы плеера"
+  },
+  "playVideo": "Videoyu oynat",
+  "@playVideo": {
+    "description": "Кнопка воспроизведения видео в галерее"
+  },
+  "pauseVideo": "Videoyu duraklat",
+  "@pauseVideo": {
+    "description": "Кнопка паузы видео в галерее"
+  },
+  "continueListening": "Dinlemeye devam et",
+  "@continueListening": {
+    "description": "Кнопка возобновления прослушивания после паузы"
+  },
+  "playError": "Ses oynatılamadı",
+  "@playError": {
+    "description": "Снекбар ошибки запуска воспроизведения"
+  },
+  "showOnlyFavorites": "Yalnızca favorileri göster",
+  "@showOnlyFavorites": {
+    "description": "Тултип звёзд-фильтра: показать только избранное"
+  },
+  "showAllPois": "Konumun tüm gezilecek yerlerini göster",
+  "@showAllPois": {
+    "description": "Тултип звёзд-фильтра: показать все точки локации"
+  },
+  "regionsUnavailableTitle": "Bölgeler kullanılamıyor",
+  "@regionsUnavailableTitle": {
+    "description": "Каталог регионов не загрузился — заголовок"
+  },
+  "regionsUnavailableDesc": "Katalog yüklenemedi — bölge değiştirme geçici olarak kullanılamıyor.",
+  "@regionsUnavailableDesc": {
+    "description": "Каталог регионов не загрузился — пояснение"
+  },
+  "locationsUnavailableTitle": "Konumlar kullanılamıyor",
+  "@locationsUnavailableTitle": {
+    "description": "Заголовок пустого состояния ленты локаций"
+  },
+  "locationsUnavailableDesc": "Katalog yüklenemedi — konum değiştirme geçici olarak kullanılamıyor.",
+  "@locationsUnavailableDesc": {
+    "description": "Описание пустого состояния ленты локаций"
+  },
+  "audioDuration": "{duration} ses",
+  "@audioDuration": {
+    "description": "Длительность аудио в подзаголовке плитки точки",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "poiCat_anchor": "Demirleme alanı",
+  "@poiCat_anchor": {
+    "description": "Категория POI «Якорная стоянка» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_aquarium": "Akvaryum",
+  "@poiCat_aquarium": {
+    "description": "Категория POI «Аквариум» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_bay": "Koy",
+  "@poiCat_bay": {
+    "description": "Категория POI «Бухта» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_beach": "Plaj",
+  "@poiCat_beach": {
+    "description": "Категория POI «Пляж» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_book": "Kütüphane",
+  "@poiCat_book": {
+    "description": "Категория POI «Библиотека» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cape": "Burun",
+  "@poiCat_cape": {
+    "description": "Категория POI «Мыс» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cathedral": "Katedral",
+  "@poiCat_cathedral": {
+    "description": "Категория POI «Собор» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cave": "Mağara",
+  "@poiCat_cave": {
+    "description": "Категория POI «Пещера» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_church": "Kilise",
+  "@poiCat_church": {
+    "description": "Категория POI «Церковь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_cistern": "Sarnıç",
+  "@poiCat_cistern": {
+    "description": "Категория POI «Цистерна» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_city": "Şehir",
+  "@poiCat_city": {
+    "description": "Категория POI «Город» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_entrance": "Giriş",
+  "@poiCat_entrance": {
+    "description": "Категория POI «Вход» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_fort": "Kale",
+  "@poiCat_fort": {
+    "description": "Категория POI «Крепость» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_gallery": "Galeri",
+  "@poiCat_gallery": {
+    "description": "Категория POI «Галерея» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_island": "Ada",
+  "@poiCat_island": {
+    "description": "Категория POI «Остров» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_lake": "Göl",
+  "@poiCat_lake": {
+    "description": "Категория POI «Озеро» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_lighthouse": "Deniz feneri",
+  "@poiCat_lighthouse": {
+    "description": "Категория POI «Маяк» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_monastery": "Manastır",
+  "@poiCat_monastery": {
+    "description": "Категория POI «Монастырь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_monument": "Anıt",
+  "@poiCat_monument": {
+    "description": "Категория POI «Памятник» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_mosque": "Cami",
+  "@poiCat_mosque": {
+    "description": "Категория POI «Мечеть» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_museum": "Müze",
+  "@poiCat_museum": {
+    "description": "Категория POI «Музей» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_necropolis": "Nekropol alanı",
+  "@poiCat_necropolis": {
+    "description": "Категория POI «Некрополь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_park": "Park",
+  "@poiCat_park": {
+    "description": "Категория POI «Парк» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_peak": "Zirve / Tepe",
+  "@poiCat_peak": {
+    "description": "Категория POI «Вершина» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_railway": "Demiryolu",
+  "@poiCat_railway": {
+    "description": "Категория POI «Железная дорога» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_ruins": "Harabeler",
+  "@poiCat_ruins": {
+    "description": "Категория POI «Руины» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_shrine": "Tapınak",
+  "@poiCat_shrine": {
+    "description": "Категория POI «Святилище» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_ski": "Kayak merkezi",
+  "@poiCat_ski": {
+    "description": "Категория POI «Горнолыжный курорт» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_square": "Meydan",
+  "@poiCat_square": {
+    "description": "Категория POI «Площадь» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_street": "Sokak",
+  "@poiCat_street": {
+    "description": "Категория POI «Улица» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_tomb": "Mezar",
+  "@poiCat_tomb": {
+    "description": "Категория POI «Гробница» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_tower": "Kule",
+  "@poiCat_tower": {
+    "description": "Категория POI «Башня» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_university": "Üniversite",
+  "@poiCat_university": {
+    "description": "Категория POI «Университет» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_valley": "Vadi",
+  "@poiCat_valley": {
+    "description": "Категория POI «Долина» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_viewpoint": "Seyir noktası",
+  "@poiCat_viewpoint": {
+    "description": "Категория POI «Смотровая» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_village": "Köy",
+  "@poiCat_village": {
+    "description": "Категория POI «Деревня» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_water": "Pınar",
+  "@poiCat_water": {
+    "description": "Категория POI «Источник» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "poiCat_default": "Yer",
+  "@poiCat_default": {
+    "description": "Категория POI «Место» — подпись точки, глиф маркера и чипы фильтра"
+  },
+  "readingMinutes": "okuma ~{minutes} dk",
+  "@readingMinutes": {
+    "description": "Время чтения статьи в мета-строке точки",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "poiNoAudio": "Bu yer için henüz ses kaydı yok",
+  "@poiNoAudio": {
+    "description": "Тихая подпись на странице точки без аудио"
+  },
+  "photosLater": "Fotoğraflar yakında eklenecek",
+  "@photosLater": {
+    "description": "Заглушка галереи, когда фото точки ещё не добавлены"
+  },
+  "poiTitleMissing": "Ad kullanılamıyor",
+  "@poiTitleMissing": {
+    "description": "Подпись вместо названия POI, когда записи content_meta.title в БД нет"
+  },
+  "catalogNameMissing": "Ad kullanılamıyor",
+  "@catalogNameMissing": {
+    "description": "Подпись вместо названия локации/маршрута без записи имени в БД"
+  },
+  "poiArticleUnavailable": "Makale kullanılamıyor",
+  "@poiArticleUnavailable": {
+    "description": "Заголовок ошибки загрузки статьи точки из БД (нет сети и кеша)"
+  },
+  "poiArticleUnavailableHint": "Bu yerin metni veritabanında tutulur. Bağlantınızı kontrol edip yeniden deneyin — makaleyi tekrar yükleyeceğiz.",
+  "@poiArticleUnavailableHint": {
+    "description": "Пояснение к ошибке статьи: текст живёт в БД — проверь соединение и повтори"
+  },
+  "poiFallbackTitle": "Gezilecek yer",
+  "@poiFallbackTitle": {
+    "description": "Запасное название POI, если названия нет в БД"
+  },
+  "trailFallbackTitle": "Rota",
+  "@trailFallbackTitle": {
+    "description": "Запасное название маршрута, если названия нет в БД"
+  },
+  "trailPointsSection": "Rota noktaları",
+  "@trailPointsSection": {
+    "description": "Заголовок секции точек маршрута на странице маршрута"
+  },
+  "allCategories": "Tümü",
+  "@allCategories": {
+    "description": "Чип фильтра категорий карты «Все»"
+  },
+  "otherCategoriesPin": "Diğer kategoriler — iğne işaretiyle gösterilir",
+  "@otherCategoriesPin": {
+    "description": "Пункт легенды для прочих категорий — образец булавки-фолбэка"
+  },
+  "listen": "Dinle",
+  "@listen": {
+    "description": "Кнопка запуска аудио точки («Слушать») в ряду действий и шторках карты"
+  },
+  "listenAgain": "Yeniden dinle",
+  "@listenAgain": {
+    "description": "Кнопка повторного запуска аудио уже прослушанной точки"
+  },
+  "weatherAtPlace": "Buradaki hava durumu",
+  "@weatherAtPlace": {
+    "description": "Заголовок шторки погоды по координатам самой точки"
+  },
+  "weather": "Hava durumu",
+  "@weather": {
+    "description": "Кнопка погоды в ряду действий POI и чип погоды на карте"
+  },
+  "qrCodePoi": "Noktanın QR kodu",
+  "@qrCodePoi": {
+    "description": "Подпись QR-кода страницы точки внутри шторки QR"
+  },
+  "qrCode": "QR kod",
+  "@qrCode": {
+    "description": "Подпись QR-кода; кнопка ряда действий POI открывает шторку с кодом страницы"
+  },
+  "audioGuide": "Sesli rehberlik",
+  "@audioGuide": {
+    "description": "Подпись аудиогида в мини-плеере и плеере страницы POI"
+  },
+  "searchHint": "Ara: yer, rota, konum…",
+  "@searchHint": {
+    "description": "Подсказка в строке поиска дерева навигации"
+  },
+  "clearSearch": "Aramayı temizle",
+  "@clearSearch": {
+    "description": "Кнопка очистки строки поиска в дереве навигации"
+  },
+  "searchNothingFound": "Sonuç bulunamadı",
+  "@searchNothingFound": {
+    "description": "Пустой результат поиска в дереве навигации"
+  },
+  "searchNothingFoundDesc": "«{query}» için eşleşme yok",
+  "@searchNothingFoundDesc": {
+    "description": "Пустой результат поиска",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchFilterPlaces": "Yerler",
+  "@searchFilterPlaces": {
+    "description": "Чип фильтра поиска «Места»"
+  },
+  "searchFilterTrails": "Rotalar",
+  "@searchFilterTrails": {
+    "description": "Чип фильтра поиска «Маршруты»"
+  },
+  "searchFilterLocations": "Konumlar",
+  "@searchFilterLocations": {
+    "description": "Чип фильтра поиска «Локации»"
+  },
+  "searchFilterSemantics": "Filtre: {label}",
+  "@searchFilterSemantics": {
+    "description": "Семантика чипа фильтра поиска",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "searchNoMatchesInSection": "Bu bölümde eşleşme yok",
+  "@searchNoMatchesInSection": {
+    "description": "Сообщение о пустой выдаче внутри выбранного фильтра поиска"
+  },
+  "geoNoPermission": "Konumu etkinleştir",
+  "@geoNoPermission": {
+    "description": "Плашка статуса геолокации «нет разрешения»; тап запрашивает доступ"
+  },
+  "geoOpenSettings": "Ayarları aç",
+  "@geoOpenSettings": {
+    "description": "Действие плашки или снекбара — открыть настройки устройства/браузера"
+  },
+  "geoEnableService": "Hizmeti etkinleştir",
+  "@geoEnableService": {
+    "description": "Действие плашки при выключенной службе геолокации — открыть настройки службы"
+  },
+  "geoReducedAccuracy": "Kesin konum kapalı",
+  "@geoReducedAccuracy": {
+    "description": "Плашка статуса «точная геолокация выключена»"
+  },
+  "geoSearching": "GPS sinyali aranıyor…",
+  "@geoSearching": {
+    "description": "Плашка статуса «Ищем сигнал GPS…» до первого фикса"
+  },
+  "geoSignalLost": "GPS sinyali kayboldu",
+  "@geoSignalLost": {
+    "description": "Плашка статуса «Сигнал GPS потерян» после 30 с без фиксов"
+  },
+  "geoLowAccuracy": "Kesin GPS sinyali bekleniyor…",
+  "@geoLowAccuracy": {
+    "description": "Плашка статуса при грубой точности GPS дольше 20 с"
+  },
+  "geoAccuracyMeters": "Doğruluk ±{meters} m",
+  "@geoAccuracyMeters": {
+    "description": "Точность GPS в плашке статуса",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
+  },
+  "geoSemNoPermission": "Konum kapalı. Erişim izni vermek için dokunun",
+  "@geoSemNoPermission": {
+    "description": "Семантика плашки noPermission для скринридера"
+  },
+  "geoSemDeniedForever": "Konum erişimi reddedildi. Ayarları açmak için dokunun",
+  "@geoSemDeniedForever": {
+    "description": "Семантика плашки deniedForever — доступ к геолокации запрещён"
+  },
+  "geoSemServiceOff": "Konum hizmeti kapalı. Ayarları açmak için dokunun",
+  "@geoSemServiceOff": {
+    "description": "Семантика плашки serviceOff — служба геолокации выключена"
+  },
+  "geoSemReducedAccuracy": "Yaklaşık konum: doğruluk bir kilometrenin civarı. Ayarları açmak için dokunun",
+  "@geoSemReducedAccuracy": {
+    "description": "Семантика плашки reducedAccuracy — приблизительная геолокация"
+  },
+  "geoSemSearching": "GPS sinyali aranıyor. Konumu yeniden belirlemek için dokunun",
+  "@geoSemSearching": {
+    "description": "Семантика плашки searchingSignal — идёт поиск сигнала GPS"
+  },
+  "geoSemSignalLost": "GPS sinyali kayboldu. Konumu yeniden belirlemek için dokunun",
+  "@geoSemSignalLost": {
+    "description": "Семантика плашки signalLost — сигнал GPS потерян"
+  },
+  "geoSemLowAccuracy": "GPS doğruluğu düşük, otomatik rehber kesin sinyal bekliyor. Ayrıntılar için dokunun",
+  "@geoSemLowAccuracy": {
+    "description": "Семантика плашки lowAccuracy — автогид ждёт точного сигнала"
+  },
+  "geoSemAccuracyMeters": "Doğruluk artı eksi {meters} metre — otomatik rehber kesin sinyal bekliyor. Ayrıntılar için dokunun",
+  "@geoSemAccuracyMeters": {
+    "description": "Семантика точности GPS",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
+  },
+  "allPhotos": "Tüm fotoğraflar",
+  "@allPhotos": {
+    "description": "Плитка «Все фото» в карусели галереи — открывает сетку кадров"
+  },
+  "allPhotosSemantics": "{count, plural, other{Tüm fotoğraflar ({count} kare)}}",
+  "@allPhotosSemantics": {
+    "description": "Семантика плитки «Все фото» со склонением числа кадров"
+  },
+  "allPhotosTitle": "Tüm fotoğraflar ({count})",
+  "@allPhotosTitle": {
+    "description": "Заголовок сетки всех фото точки"
+  },
+  "ascentM": "yükseliş +{ascent} m",
+  "@ascentM": {
+    "description": "Подъём маршрута в метрах в шторке и на странице маршрута"
+  },
+  "audioGuideAppName": "Island Guide sesli rehberi",
+  "@audioGuideAppName": {
+    "description": "Название приложения в уведомлении фонового плеера"
+  },
+  "audioLoading": "Ses yükleniyor…",
+  "@audioLoading": {
+    "description": "Статус загрузки аудио в плеере"
+  },
+  "audioPlaybackNotification": "Tur oynatılıyor",
+  "@audioPlaybackNotification": {
+    "description": "Подпись трека в уведомлении и на заблокированном экране"
+  },
+  "autoguideHelpAccuracy": "Otomatik rehber, GPS doğruluğu 100 metrenin altına düştüğünde anlatıyı başlatır — böylece gerçekten noktada olduğunuzdan emin olur. Şu anda ±{meters} m.",
+  "@autoguideHelpAccuracy": {
+    "description": "Абзац шторки «Почему молчит автогид» про точность GPS; {meters} — фактическая точность"
+  },
+  "autoguideHelpCircle": "Haritada «Buradasınız» noktasının etrafındaki daire belirsizlik alanıdır: ne kadar küçükse sinyal o kadar doğrudur. Konum verisi bayatlayınca nokta soluklaşır",
+  "@autoguideHelpCircle": {
+    "description": "Абзац шторки автогида про круг точности вокруг маркера «Вы здесь»"
+  },
+  "autoguideHelpGpsRough": "Otomatik rehber, GPS doğruluğu 100 metrenin altına düştüğünde anlatıyı başlatır — böylece gerçekten noktada olduğunuzdan emin olur. Şu anda sinyal zayıf.",
+  "@autoguideHelpGpsRough": {
+    "description": "Абзац шторки автогида — сигнал грубый, порог точности не достигнут"
+  },
+  "autoguideHelpManual": "Anlatıları her zaman elle dinleyebilirsiniz: haritada bir noktaya dokunun veya ana sayfadan açın.",
+  "@autoguideHelpManual": {
+    "description": "Абзац шторки автогида — рассказы можно включить вручную в любой момент"
+  },
+  "autoguideHelpOutdoors": "Açık gökyüzünün altına çıkın — iç mekânda ve yüksek kayaların yakınında sinyal yansımalardan bozulur",
+  "@autoguideHelpOutdoors": {
+    "description": "Совет шторки автогида — выйти под открытое небо для лучшего сигнала"
+  },
+  "autoguideHelpTitle": "Otomatik rehber neden sessiz",
+  "@autoguideHelpTitle": {
+    "description": "Заголовок шторки «Почему молчит автогид»"
+  },
+  "autoguideHelpWait": "Yerinizde birkaç dakika durmak telefonun uydulara kilitlemesine yardımcı olur — çevrede koşup durmayın",
+  "@autoguideHelpWait": {
+    "description": "Совет шторки автогида — постоять на месте для поимки спутников"
+  },
+  "cameraDenied": "Kamera erişimi yok. Cihaz ayarlarından izni verin ve tarayıcıyı yeniden açın.",
+  "@cameraDenied": {
+    "description": "Ошибка сканера QR — нет доступа к камере"
+  },
+  "cameraUnavailable": "Bu cihazda kamera kullanılamıyor.",
+  "@cameraUnavailable": {
+    "description": "Ошибка сканера QR — камеры нет на устройстве"
+  },
+  "catalogLoadFailed": "Katalog yüklenemedi",
+  "@catalogLoadFailed": {
+    "description": "Пустое состояние ленты регионов — каталог не загрузился"
+  },
+  "closeViewer": "Görüntüleyiciyi kapat",
+  "@closeViewer": {
+    "description": "Кнопка закрытия полноэкранного просмотра фото"
+  },
+  "contentNotAdded": "İçerik henüz eklenmedi",
+  "@contentNotAdded": {
+    "description": "Пустое состояние галереи — контент ещё не добавлен"
+  },
+  "coordsCopied": "Koordinatlar kopyalandı",
+  "@coordsCopied": {
+    "description": "Снекбар после копирования координат точки"
+  },
+  "coordsTitle": "Nokta koordinatları",
+  "@coordsTitle": {
+    "description": "Подпись координат в карточке «Подробнее» на странице POI"
+  },
+  "copy": "Kopyala",
+  "@copy": {
+    "description": "Кнопка копирования координат точки"
+  },
+  "countryFallback": "TÜRKİYE",
+  "@countryFallback": {
+    "description": "Страна по умолчанию, если манифест региона её не назвал"
+  },
+  "countryRussia": "RUSYA",
+  "@countryRussia": {
+    "description": "N18 аудита #3: страна из манифеста контента (значение «Россия»), локализованное имя"
+  },
+  "countryTurkey": "TÜRKİYE",
+  "@countryTurkey": {
+    "description": "N18 аудита #3: страна из манифеста контента (значение «Турция»), локализованное имя"
+  },
+  "cpE": "D",
+  "@cpE": {
+    "description": "Румб компаса «восток» (сокращение) на кнопке поворота карты"
+  },
+  "cpN": "K",
+  "@cpN": {
+    "description": "Румб компаса «север» (сокращение)"
+  },
+  "cpNE": "KD",
+  "@cpNE": {
+    "description": "Румб компаса «северо-восток» (сокращение)"
+  },
+  "cpNW": "KB",
+  "@cpNW": {
+    "description": "Румб компаса «северо-запад» (сокращение)"
+  },
+  "cpS": "G",
+  "@cpS": {
+    "description": "Румб компаса «юг» (сокращение)"
+  },
+  "cpSE": "GD",
+  "@cpSE": {
+    "description": "Румб компаса «юго-восток» (сокращение)"
+  },
+  "cpSW": "GB",
+  "@cpSW": {
+    "description": "Румб компаса «юго-запад» (сокращение)"
+  },
+  "cpW": "B",
+  "@cpW": {
+    "description": "Румб компаса «запад» (сокращение)"
+  },
+  "difficultyEasy": "kolay",
+  "@difficultyEasy": {
+    "description": "Бейдж сложности маршрута «лёгкий»"
+  },
+  "difficultyHard": "hazırlık gerektirir",
+  "@difficultyHard": {
+    "description": "Бейдж сложности маршрута «требует подготовки»"
+  },
+  "difficultyMedium": "orta",
+  "@difficultyMedium": {
+    "description": "Бейдж сложности маршрута «средний»"
+  },
+  "distanceUnknown": "Uzunluk bilinmiyor",
+  "@distanceUnknown": {
+    "description": "Подпись длины маршрута, когда трек не посчитан"
+  },
+  "elevationFinish": "Bitiş · {ele} m",
+  "@elevationFinish": {
+    "description": "Метка финиша на профиле высоты; {ele} — высота в метрах"
+  },
+  "elevationProfile": "Yükseklik profili",
+  "@elevationProfile": {
+    "description": "Заголовок карточки профиля высоты маршрута"
+  },
+  "elevationRange": "{min}–{max} m · yükseliş +{ascent} m · iniş −{descent} m",
+  "@elevationRange": {
+    "description": "Сводка профиля: мин–макс, подъём и спуск в метрах"
+  },
+  "elevationStart": "Başlangıç · {ele} m",
+  "@elevationStart": {
+    "description": "Метка старта на профиле высоты; {ele} — высота в метрах"
+  },
+  "elevationSummary": "Yükseklik profili: {min} ile {max} metre arası, yükseliş {ascent} metre, iniş {descent} metre, rota {difficulty}",
+  "@elevationSummary": {
+    "description": "Семантика карточки профиля высоты для скринридера"
+  },
+  "forecastPrecipSuffix": ", yağış %{prob}",
+  "@forecastPrecipSuffix": {
+    "description": "Хвост строки прогноза — вероятность осадков в процентах"
+  },
+  "forecastSemantics": "{label}: {condition}, {min} ile {max} derece arası, rüzgâr saniyede {wind} metreye kadar",
+  "@forecastSemantics": {
+    "description": "Семантика строки прогноза погоды для скринридера"
+  },
+  "forecastSemanticsGusts": ", ani rüzgârlar en fazla {gusts}",
+  "@forecastSemanticsGusts": {
+    "description": "Дополнение семантики прогноза — порывы ветра"
+  },
+  "forecastSemanticsSunrise": ", gün doğumu {time}",
+  "@forecastSemanticsSunrise": {
+    "description": "Дополнение семантики прогноза — время восхода"
+  },
+  "forecastSemanticsSunset": ", gün batımı {time}",
+  "@forecastSemanticsSunset": {
+    "description": "Дополнение семантики прогноза — время заката"
+  },
+  "framesCount": "{count, plural, other{{count} fotoğraf}}",
+  "@framesCount": {
+    "description": "Склонение числа кадров в галереях и шторках фото"
+  },
+  "geoCheckFailed": "Konum izni kontrol edilemedi",
+  "@geoCheckFailed": {
+    "description": "Плашка/снекбар — не удалось проверить разрешение на геолокацию"
+  },
+  "geoDeniedForeverBody": "Uygulamanın konum erişimi reddedildi (bu ayrı bir izindir — telefonun GPS'u bu işin içinde değildir). Ayarlardan izin verin, sonra uygulamaya geri dönün",
+  "@geoDeniedForeverBody": {
+    "description": "Пояснение плашки deniedForever: доступ запрещён в настройках, GPS телефона ни при чём"
+  },
+  "geoNoAccess": "Konum erişimi yok",
+  "@geoNoAccess": {
+    "description": "Короткая плашка «нет доступа к геолокации»"
+  },
+  "geoReducedAccuracyBody": "Yalnızca yaklaşık konum verildi (birkaç kilometrelik doğruluk): otomatik rehber bununla çalışmaz. Uygulama ayarlarından «Tam konum»u açın",
+  "@geoReducedAccuracyBody": {
+    "description": "Пояснение плашки reducedAccuracy: выдана только приблизительная геолокация"
+  },
+  "geoServiceOffBody": "Bu cihazda konum servisi kapalı",
+  "@geoServiceOffBody": {
+    "description": "Пояснение плашки serviceOff: служба геолокации отключена на устройстве"
+  },
+  "geoSignalFound": "GPS sinyali bulundu",
+  "@geoSignalFound": {
+    "description": "Анонс скринридеру — сигнал GPS найден"
+  },
+  "goToPoint": "Noktaya git",
+  "@goToPoint": {
+    "description": "Кнопка «Перейти к точке» из шторки «Сейчас играет»"
+  },
+  "gpsCourseUpTooltip": "Harita sizin yönünüze çevrildi (dokunun — kuzeye dönüş)",
+  "@gpsCourseUpTooltip": {
+    "description": "Подсказка кнопки GPS в режиме «карта повёрнута по курсу»"
+  },
+  "gpsFollowingAccuracy": "Konumunuz takip ediliyor (doğruluk ±{meters} m)",
+  "@gpsFollowingAccuracy": {
+    "description": "Подсказка кнопки GPS в режиме слежения; {meters} — точность"
+  },
+  "gpsFollowingTooltip": "Konumunuz takip ediliyor (dokunun — yönünüze çevirme)",
+  "@gpsFollowingTooltip": {
+    "description": "Подсказка кнопки GPS в режиме «следую за мной»"
+  },
+  "gpsLocatingTooltip": "Konum aranıyor (dokunun — iptal)",
+  "@gpsLocatingTooltip": {
+    "description": "Подсказка кнопки GPS во время поиска позиции"
+  },
+  "gpsMyLocation": "Konumum",
+  "@gpsMyLocation": {
+    "description": "Пункт легенды — маркер пользователя «Вы здесь»"
+  },
+  "gpsSlow": "GPS çok geç yanıt veriyor — iç mekânda olabilirsiniz. Açık gökyüzünün altında deneyin",
+  "@gpsSlow": {
+    "description": "Снекбар — GPS отвечает слишком долго"
+  },
+  "hide": "Gizle",
+  "@hide": {
+    "description": "Кнопка «Скрыть» — свернуть панель или подсказку"
+  },
+  "hideCategories": "Kategorileri gizle",
+  "@hideCategories": {
+    "description": "Кнопка сворачивания ленты чипов категорий на карте"
+  },
+  "hideCoords": "Koordinatları gizle",
+  "@hideCoords": {
+    "description": "Кнопка сворачивания блока координат на странице POI"
+  },
+  "hideSuggestion": "Öneriyi gizle",
+  "@hideSuggestion": {
+    "description": "Кнопка закрытия пилюли «Рядом: … Слушать?»"
+  },
+  "kilometers": "{value} km",
+  "@kilometers": {
+    "description": "Формат дистанции в километрах с неразрывным пробелом"
+  },
+  "legend": "Harita lejantı",
+  "@legend": {
+    "description": "Кнопка легенды карты (нижний левый угол)"
+  },
+  "legendCategories": "Nokta kategorileri:",
+  "@legendCategories": {
+    "description": "Пункт легенды — заголовок блока категорий точек"
+  },
+  "legendCluster": "Nokta kümesi (sayısıyla)",
+  "@legendCluster": {
+    "description": "Пункт легенды — кластер точек с числом"
+  },
+  "legendFavorite": "Favoriler / vurgu",
+  "@legendFavorite": {
+    "description": "Пункт легенды — избранное и выделение на карте"
+  },
+  "legendListened": "Dinlenen nokta (soluk)",
+  "@legendListened": {
+    "description": "Пункт легенды — прослушанная точка приглушена"
+  },
+  "legendPoi": "Gezilecek yer",
+  "@legendPoi": {
+    "description": "Пункт легенды — обычная достопримечательность"
+  },
+  "legendPulse": "Vurgulanan nokta (nabız)",
+  "@legendPulse": {
+    "description": "Пункт легенды — выделенная точка с пульсом"
+  },
+  "legendSignalLost": "Sinyal kayboldu (30+ sn) — haritada plaka, nokta yerinde kalır",
+  "@legendSignalLost": {
+    "description": "Пункт легенды — маркер при потерянном сигнале GPS"
+  },
+  "legendTrail": "Rota",
+  "@legendTrail": {
+    "description": "Пункт легенды — активный маршрут"
+  },
+  "legendTrailMuted": "Etkin olmayan rota",
+  "@legendTrailMuted": {
+    "description": "Пункт легенды — неактивный (приглушённый) маршрут"
+  },
+  "legendYouFresh": "Buradasınız — güncel konum (daire = GPS doğruluğu)",
+  "@legendYouFresh": {
+    "description": "Пункт легенды — свежий фикс «Вы здесь», круг точности"
+  },
+  "legendYouStale": "Konum verisi bayatladı (20+ sn) — nokta soluklaşır",
+  "@legendYouStale": {
+    "description": "Пункт легенды — устаревший фикс, точка тускнеет"
+  },
+  "listenQuestion": "Dinle?",
+  "@listenQuestion": {
+    "description": "Пилюля автогида «Рядом: … Слушать?» — вопрос"
+  },
+  "listenTitle": "Dinle: {title}",
+  "@listenTitle": {
+    "description": "Заголовок пилюли автогида с названием точки; {title} — название из БД"
+  },
+  "listenedSuffix": "dinlendi",
+  "@listenedSuffix": {
+    "description": "Суффикс «прослушано» в чипе аудио на странице POI"
+  },
+  "locateFailed": "Geçerli konum belirlenemedi. GPS sinyalini kontrol edin",
+  "@locateFailed": {
+    "description": "Снекбар — не удалось определить текущую позицию"
+  },
+  "locationContentLoadFailed": "Lokasyon içeriği yüklenemedi",
+  "@locationContentLoadFailed": {
+    "description": "Пустое состояние — контент локации не загрузился"
+  },
+  "mapBackToNorth": "Haritayı kuzeye çevir",
+  "@mapBackToNorth": {
+    "description": "Действие возврата карты к северу"
+  },
+  "mapCourseUp": "Harita sizin yönünüze çevrildi",
+  "@mapCourseUp": {
+    "description": "Статус — карта повёрнута по курсу пользователя"
+  },
+  "mapLegendTitle": "Harita lejantı",
+  "@mapLegendTitle": {
+    "description": "Заголовок шторки легенды карты"
+  },
+  "mapLoadFailed": "Harita yüklenemedi",
+  "@mapLoadFailed": {
+    "description": "Пустое состояние карты — не удалось загрузить"
+  },
+  "mapLoading": "Harita yükleniyor…",
+  "@mapLoading": {
+    "description": "Статус загрузки карты"
+  },
+  "mapNorthUp": "Harita kuzeye çevrildi",
+  "@mapNorthUp": {
+    "description": "Анонс скринридеру — карта возвращена к северу"
+  },
+  "mapNorthUpTooltip": "Kuzey yukarıda",
+  "@mapNorthUpTooltip": {
+    "description": "Подсказка компаса карты «Север вверху»"
+  },
+  "mapStyleBuildFailed": "Stil oluşturulurken bir şeyler ters gitti",
+  "@mapStyleBuildFailed": {
+    "description": "Ошибка сборки стиля карты"
+  },
+  "mapStyleTimeout": "Yeni bölgenin stili zamanında yüklenmedi",
+  "@mapStyleTimeout": {
+    "description": "Ошибка — стиль нового региона не загрузился вовремя"
+  },
+  "meters": "{value} m",
+  "@meters": {
+    "description": "Формат дистанции в метрах с неразрывным пробелом"
+  },
+  "nearby": "Yakında",
+  "@nearby": {
+    "description": "Пилюля автогида «Рядом» над картой"
+  },
+  "nearbySemantics": "Yakında: {title}. Dinlemek için dokunun",
+  "@nearbySemantics": {
+    "description": "Семантика пилюли автогида для скринридера; {title} — название точки"
+  },
+  "nextPhoto": "Sonraki fotoğraf",
+  "@nextPhoto": {
+    "description": "Кнопка «Следующее фото» в полноэкранном просмотре"
+  },
+  "noMapDesc": "Lokasyon harita olmadan da çalışır: noktalar, rotalar ve ses erişilebilir",
+  "@noMapDesc": {
+    "description": "Пояснение заглушки — локация работает и без векторной карты"
+  },
+  "noMapTitle": "Çevrimdışı harita henüz yüklenmedi",
+  "@noMapTitle": {
+    "description": "Заголовок заглушки локации без офлайн-карты"
+  },
+  "nowPlaying": "Şimdi çalıyor",
+  "@nowPlaying": {
+    "description": "Заголовок шторки «Сейчас играет»"
+  },
+  "onWaterBadge": "DENİZDE",
+  "@onWaterBadge": {
+    "description": "Бейдж маршрута «ПО ВОДЕ» (transport: boat в манифесте)"
+  },
+  "onboardingAllow": "İzin ver",
+  "@onboardingAllow": {
+    "description": "Кнопка онбординга «Разрешить» — запрос геолокации"
+  },
+  "onboardingBody0": "Sesli rehber, bir noktaya yaklaştığınızda kendiliğinden başlar. Kulaklığı takın — elleriniz serbest kalsın. Her şey çevrimdışı çalışır: harita ve ses cihazınızda.",
+  "@onboardingBody0": {
+    "description": "Текст первого экрана онбординга — автогид и офлайн"
+  },
+  "onboardingBody1": "Sizi izlemiyoruz: GPS yalnızca harita açıkken çalışır ve nerede olduğunuzu, yakınında ne olduğunu göstermeye yardım eder. İzni şimdi verebilirsiniz — ya da sonra, doğrudan haritadan.",
+  "@onboardingBody1": {
+    "description": "Текст второго экрана онбординга — зачем геолокация"
+  },
+  "onboardingDone": "Tamam",
+  "@onboardingDone": {
+    "description": "Кнопка завершения онбординга «Готово»"
+  },
+  "onboardingNext": "İleri",
+  "@onboardingNext": {
+    "description": "Кнопка «Далее» на экранах онбординга"
+  },
+  "onboardingNotNow": "Şimdi değil",
+  "@onboardingNotNow": {
+    "description": "Кнопка «Не сейчас» — отказ от геолокации на онбординге"
+  },
+  "onboardingSkip": "Atla",
+  "@onboardingSkip": {
+    "description": "Кнопка «Пропустить» онбординга"
+  },
+  "onboardingTitle0": "Yolda hikâyeleri dinleyin",
+  "@onboardingTitle0": {
+    "description": "Заголовок первого экрана онбординга"
+  },
+  "onboardingTitle1": "Konum yalnızca haritada gerekli",
+  "@onboardingTitle1": {
+    "description": "Заголовок второго экрана онбординга"
+  },
+  "open": "Aç",
+  "@open": {
+    "description": "Действие «Открыть» в результатах поиска и оглавлении админки"
+  },
+  "openLocation": "{name} lokasyonunu aç",
+  "@openLocation": {
+    "description": "Семантика перехода к локации; {name} — название локации"
+  },
+  "openTrail": "«{name}» rotasını aç",
+  "@openTrail": {
+    "description": "Семантика перехода к маршруту; {name} — название маршрута"
+  },
+  "osmAttribution": "© OpenStreetMap katkıda bulunanlar",
+  "@osmAttribution": {
+    "description": "Атрибуция © OpenStreetMap на карте (требование лицензии)"
+  },
+  "photoCounter": "Fotoğraf {index}/{total}",
+  "@photoCounter": {
+    "description": "Счётчик «Фото N из M» в карусели и полноэкранном просмотре"
+  },
+  "photoFailed": "Fotoğraf kullanılamıyor",
+  "@photoFailed": {
+    "description": "Заглушка кадра — фотография недоступна"
+  },
+  "photoUnavailable": "Fotoğraf geçici olarak kullanılamıyor",
+  "@photoUnavailable": {
+    "description": "Заглушка кадра — фото временно недоступно"
+  },
+  "photosNotAdded": "Henüz fotoğraf eklenmedi",
+  "@photosNotAdded": {
+    "description": "Пустое состояние галереи — фото пока не добавлены"
+  },
+  "playbackSpeedSemantics": "Oynatma hızı: {speed}",
+  "@playbackSpeedSemantics": {
+    "description": "Семантика чипа скорости плеера; {speed} — текущая скорость"
+  },
+  "poiCategories": "Nokta kategorileri",
+  "@poiCategories": {
+    "description": "Заголовок блока категорий в легенде и фильтре карты"
+  },
+  "positionOf": "{position} / {duration}",
+  "@positionOf": {
+    "description": "Позиция и длительность трека в плеере: «{position} из {duration}»"
+  },
+  "preparing": "Hazırlanıyor…",
+  "@preparing": {
+    "description": "Статус подготовки аудио к воспроизведению"
+  },
+  "prevPhoto": "Önceki fotoğraf",
+  "@prevPhoto": {
+    "description": "Кнопка «Предыдущее фото» в полноэкранном просмотре"
+  },
+  "qrCodeSemantics": "{title} noktasının QR kodu",
+  "@qrCodeSemantics": {
+    "description": "Семантика QR-кода точки; {title} — название точки"
+  },
+  "qrHint": "Bu kodu başka bir telefona gösterin — noktanın sayfası açılır, tıpkı taradıktan sonra olduğu gibi",
+  "@qrHint": {
+    "description": "Пояснение в шторке QR — показать код другому телефону"
+  },
+  "qrShareFailed": "QR kodu paylaşılamadı",
+  "@qrShareFailed": {
+    "description": "Снекбар — не удалось переслать QR-код"
+  },
+  "quizCorrect": "Doğru!",
+  "@quizCorrect": {
+    "description": "Реакция квиза на верный ответ"
+  },
+  "quizRetry": "Yeniden cevapla",
+  "@quizRetry": {
+    "description": "Кнопка «Ответить снова» в карточке квиза"
+  },
+  "quizTitle": "Kendinizi sınayın",
+  "@quizTitle": {
+    "description": "Заголовок карточки квиза в конце статьи"
+  },
+  "quizWrong": "Tam değil",
+  "@quizWrong": {
+    "description": "Реакция квиза на неверный ответ"
+  },
+  "refresh": "Yenile",
+  "@refresh": {
+    "description": "Кнопка «Обновить» в шторке погоды и ошибках загрузки"
+  },
+  "regionCaria": "Karya",
+  "@regionCaria": {
+    "description": "Название региона «Кария» в ленте регионов и дереве"
+  },
+  "regionFethiye": "Fethiye Körfezi",
+  "@regionFethiye": {
+    "description": "Название региона «Залив Фетхие»"
+  },
+  "regionKilikia": "Kilikya",
+  "@regionKilikia": {
+    "description": "Название региона «Киликия»"
+  },
+  "regionLykia": "Likya",
+  "@regionLykia": {
+    "description": "Название региона «Ликия»"
+  },
+  "regionPamphylia": "Pamphylia",
+  "@regionPamphylia": {
+    "description": "Название региона «Памфилия»"
+  },
+  "scanHint": "Kamerayı noktanın etiketindeki QR koduna tutun — sayfası açılır",
+  "@scanHint": {
+    "description": "Подсказка на экране сканера QR"
+  },
+  "scanQrTitle": "Noktanın QR kodunu tara",
+  "@scanQrTitle": {
+    "description": "Заголовок экрана сканера QR"
+  },
+  "scanQrTooltip": "Noktanın QR kodunu tara",
+  "@scanQrTooltip": {
+    "description": "Подсказка кнопки сканера QR на карте"
+  },
+  "scannerBroken": "Tarayıcı çalışmıyor",
+  "@scannerBroken": {
+    "description": "Ошибка — сканер QR не работает"
+  },
+  "seaMediterranean": "Akdeniz",
+  "@seaMediterranean": {
+    "description": "Море региона в eyebrow-строке над картой на главной"
+  },
+  "seekFailed": "Ses istenen konuma taşınamadı",
+  "@seekFailed": {
+    "description": "Снекбар — не удалось перемотать аудио"
+  },
+  "shareQrCode": "Kodu paylaş",
+  "@shareQrCode": {
+    "description": "Кнопка «Поделиться кодом» в шторке QR"
+  },
+  "skipBack": "10 saniye geri",
+  "@skipBack": {
+    "description": "Кнопка плеера «Назад 10 секунд»"
+  },
+  "skipForward": "10 saniye ileri",
+  "@skipForward": {
+    "description": "Кнопка плеера «Вперёд 10 секунд»"
+  },
+  "splashTagline": "Kıyı için çevrimdışı rehber",
+  "@splashTagline": {
+    "description": "Слоган на сплэше под названием приложения"
+  },
+  "stop": "Durdur",
+  "@stop": {
+    "description": "Кнопка «Остановить» в шторке «Сейчас играет»"
+  },
+  "stopAudioGuide": "Sesli rehberi durdur",
+  "@stopAudioGuide": {
+    "description": "Кнопка остановки аудиогида в настройках и плеере"
+  },
+  "timeHours": "{hours} sa",
+  "@timeHours": {
+    "description": "Длительность в часах: «{hours} ч»"
+  },
+  "timeHoursMinutes": "{hours} sa {rest} dk",
+  "@timeHoursMinutes": {
+    "description": "Длительность в часах и минутах: «{hours} ч {rest} мин»"
+  },
+  "timeMinutes": "{minutes} dk",
+  "@timeMinutes": {
+    "description": "Длительность в минутах: «{minutes} мин»"
+  },
+  "toDescription": "Açıklamaya git",
+  "@toDescription": {
+    "description": "Пилюля «К описанию» при подсветке точки на карте"
+  },
+  "today": "bugün",
+  "@today": {
+    "description": "Ссылка на сегодняшний день в прогнозе погоды («сегодня»)"
+  },
+  "tomorrow": "yarın",
+  "@tomorrow": {
+    "description": "Ссылка на завтрашний день в прогнозе погоды («завтра»)"
+  },
+  "trackSemantics": "Sesli rehber parçası",
+  "@trackSemantics": {
+    "description": "Семантика дорожки прогресса плеера"
+  },
+  "trackingOff": "Takip kapalı",
+  "@trackingOff": {
+    "description": "Анонс скринридеру — слежение за местоположением выключено"
+  },
+  "trackingOn": "Takip açık",
+  "@trackingOn": {
+    "description": "Анонс скринридеру — слежение за местоположением включено"
+  },
+  "trailNotFound": "Rota bulunamadı",
+  "@trailNotFound": {
+    "description": "Пустое состояние — маршрут не найден"
+  },
+  "trailPhotosLater": "Rota fotoğrafları sonra eklenecek",
+  "@trailPhotosLater": {
+    "description": "Заглушка галереи маршрута — фото появятся позже"
+  },
+  "uvExtreme": "aşırı",
+  "@uvExtreme": {
+    "description": "Уровень УФ-индекса «экстремальный» в прогнозе"
+  },
+  "uvHigh": "yüksek",
+  "@uvHigh": {
+    "description": "Уровень УФ-индекса «высокий»"
+  },
+  "uvLow": "düşük",
+  "@uvLow": {
+    "description": "Уровень УФ-индекса «низкий»"
+  },
+  "uvModerate": "orta",
+  "@uvModerate": {
+    "description": "Уровень УФ-индекса «умеренный»"
+  },
+  "uvVeryHigh": "çok yüksek",
+  "@uvVeryHigh": {
+    "description": "Уровень УФ-индекса «очень высокий»"
+  },
+  "videoUnavailable": "Video geçici olarak kullanılamıyor",
+  "@videoUnavailable": {
+    "description": "Заглушка видео-слайда в галерее"
+  },
+  "weatherClear": "açık",
+  "@weatherClear": {
+    "description": "Условие погоды «ясно» (код WMO) в прогнозе и чипе"
+  },
+  "weatherCloudCover": "Bulutluluk",
+  "@weatherCloudCover": {
+    "description": "Подпись облачности в процентах в шторке погоды"
+  },
+  "weatherCloudy": "bulutlu",
+  "@weatherCloudy": {
+    "description": "Условие погоды «облачно»"
+  },
+  "weatherCoastTitle": "Sahil hava durumu",
+  "@weatherCoastTitle": {
+    "description": "Заголовок морской секции шторки погоды"
+  },
+  "weatherFeelsLike": "heissedilen {temp}°",
+  "@weatherFeelsLike": {
+    "description": "Ощущаемая температура в подзаголовке шторки погоды"
+  },
+  "weatherFewClouds": "az bulutlu",
+  "@weatherFewClouds": {
+    "description": "Условие погоды «малооблачно»"
+  },
+  "weatherFog": "sisli",
+  "@weatherFog": {
+    "description": "Условие погоды «туман»"
+  },
+  "weatherGusts": "Ani rüzgârlar",
+  "@weatherGusts": {
+    "description": "Подпись порывов ветра в строке прогноза"
+  },
+  "weatherHpa": "{value} hPa",
+  "@weatherHpa": {
+    "description": "Единица давления — гектопаскали"
+  },
+  "weatherHumidity": "nem %{humidity}",
+  "@weatherHumidity": {
+    "description": "Влажность воздуха в подзаголовке шторки погоды"
+  },
+  "weatherLoading": "Hava durumu yükleniyor…",
+  "@weatherLoading": {
+    "description": "Статус загрузки прогноза погоды"
+  },
+  "weatherM": "{value} m",
+  "@weatherM": {
+    "description": "Единица высоты волны — метры"
+  },
+  "weatherMm": "{value} mm",
+  "@weatherMm": {
+    "description": "Единица осадков — миллиметры"
+  },
+  "weatherMs": "{speed} m/s",
+  "@weatherMs": {
+    "description": "Единица скорости ветра — метры в секунду"
+  },
+  "weatherOvercast": "kapalı",
+  "@weatherOvercast": {
+    "description": "Условие погоды «пасмурно»"
+  },
+  "weatherPartlyCloudy": "parçalı bulutlu",
+  "@weatherPartlyCloudy": {
+    "description": "Условие погоды «переменная облачность»"
+  },
+  "weatherPrecipitation": "Yağış",
+  "@weatherPrecipitation": {
+    "description": "Подпись осадков в шторке погоды"
+  },
+  "weatherPressure": "Basınç",
+  "@weatherPressure": {
+    "description": "Подпись атмосферного давления в шторке погоды"
+  },
+  "weatherRain": "yağmurlu",
+  "@weatherRain": {
+    "description": "Условие погоды «дождь»"
+  },
+  "weatherSea": "DENİZ",
+  "@weatherSea": {
+    "description": "Заголовок секции моря в шторке погоды"
+  },
+  "weatherSec": "{value} sn",
+  "@weatherSec": {
+    "description": "Единица периода волны — секунды"
+  },
+  "weatherSnow": "karlı",
+  "@weatherSnow": {
+    "description": "Условие погоды «снег»"
+  },
+  "weatherSource": "Veriler Open-Meteo'dan gelir, internet gerekir; bağlantı olmadan tahmin gösterilmez.",
+  "@weatherSource": {
+    "description": "Сноска об источнике данных погоды (Open-Meteo, нужен интернет)"
+  },
+  "weatherStorm": "gök gürültülü sağanak",
+  "@weatherStorm": {
+    "description": "Условие погоды «гроза»"
+  },
+  "weatherSummary": "Hava: {temp} derece, rüzgâr saniyede {wind} metre",
+  "@weatherSummary": {
+    "description": "Семантика чипа погоды на карте для скринридера"
+  },
+  "weatherSummaryWave": ", dalga {wave} metre",
+  "@weatherSummaryWave": {
+    "description": "Дополнение семантики чипа погоды — высота волны"
+  },
+  "weatherSwell": "Uzun dalga",
+  "@weatherSwell": {
+    "description": "Подпись зыби в морской секции шторки погоды"
+  },
+  "weatherUnavailable": "Hava durumu kullanılamıyor",
+  "@weatherUnavailable": {
+    "description": "Пустое состояние шторки погоды — данные недоступны"
+  },
+  "weatherUnavailableDesc": "İnternet gerekiyor — veriler Open-Meteo servisinden geliyor.",
+  "@weatherUnavailableDesc": {
+    "description": "Пояснение к недоступной погоде — нужен интернет"
+  },
+  "weatherUvIndex": "UV indeksi",
+  "@weatherUvIndex": {
+    "description": "Подпись УФ-индекса в прогнозе"
+  },
+  "weatherWater": "Su sıcaklığı",
+  "@weatherWater": {
+    "description": "Подпись температуры воды в морской секции"
+  },
+  "weatherWave": "Dalga",
+  "@weatherWave": {
+    "description": "Подпись высоты волны в морской секции"
+  },
+  "weatherWavePeriod": "Dalga periyodu",
+  "@weatherWavePeriod": {
+    "description": "Подпись периода волны в морской секции"
+  },
+  "weatherWind": "Rüzgâr",
+  "@weatherWind": {
+    "description": "Подпись ветра в строке прогноза и чипе погоды"
+  },
+  "weatherWindValue": "{speed} m/s · {dir}",
+  "@weatherWindValue": {
+    "description": "Скорость и румб ветра в строке прогноза: «{speed} м/с · {dir}»"
+  },
+  "weatherWindWave": "Rüzgâr dalgası",
+  "@weatherWindWave": {
+    "description": "Подпись ветровой волны в морской секции"
+  },
+  "webHelpAsk": "İzin iste",
+  "@webHelpAsk": {
+    "description": "Кнопка веб-шторки геолокации — спросить разрешение у браузера"
+  },
+  "webHelpChrome": "Android'de Chrome: adresin solundaki kilit simgesine dokunun → «İzinler» → «Konum» → «İzin ver» (iki kez reddettikten sonra Chrome kendi başına bir daha sormaz)",
+  "@webHelpChrome": {
+    "description": "Шаги веб-шторки: как выдать геолокацию в Chrome на Android"
+  },
+  "webHelpDenied": "Telefonun GPS'i açık olabilir — bu ayrı bir şey. Tarayıcı yalnızca bu site için konum erişimini engelledi ve bir daha sormayacak: izin yalnızca elle değiştirilebilir:",
+  "@webHelpDenied": {
+    "description": "Абзац веб-шторки: браузер запретил доступ к сайту, GPS телефона ни при чём"
+  },
+  "webHelpInsecure": "Sayfa düz http üzerinden açıldı (IP adresi, localhost değil). Tarayıcılar konumu yalnızca https üzerinden verir — iznin bu işin içinde yok: siteyi https adresiyle açın.",
+  "@webHelpInsecure": {
+    "description": "Абзац веб-шторки: страница по http — браузер не отдаёт геолокацию"
+  },
+  "webHelpPromptPending": "Tarayıcı henüz izin vermedi — istek yanlışlıkla kapatılmış olabilir. «İzin iste» düğmesine dokunun ve tarayıcının isteğini onaylayın (ekranın altında görünür):",
+  "@webHelpPromptPending": {
+    "description": "Абзац веб-шторки: запрос разрешения мог проскочить мимо"
+  },
+  "webHelpRecheck": "Yeniden kontrol et",
+  "@webHelpRecheck": {
+    "description": "Кнопка веб-шторки «Проверить снова» после правки разрешения"
+  },
+  "webHelpReload": "Değiştirdikten sonra tarayıcının yeniden sormasına izin verin — sayfayı yenilemeniz gerekir",
+  "@webHelpReload": {
+    "description": "Абзац веб-шторки: после изменения разрешения страницу надо обновить"
+  },
+  "webHelpSafari": "iPhone'da Safari: adres çubuğundaki «aA» düğmesi → «Web sitesi ayarları» → «Konum» → «İzin ver»",
+  "@webHelpSafari": {
+    "description": "Шаги веб-шторки: как выдать геолокацию в Safari на iPhone"
+  },
+  "webHelpServiceOff": "Konum servisi telefonun kendisinde kapalıysa — hızlı ayarlar panelinden veya sistem ayarlarından açın.",
+  "@webHelpServiceOff": {
+    "description": "Абзац веб-шторки: включить службу геолокации на телефоне"
+  },
+  "webHelpTitle": "Konum nasıl etkinleştirilir",
+  "@webHelpTitle": {
+    "description": "Заголовок веб-шторки помощи по геолокации"
+  },
+  "weekdayFri": "Cum",
+  "@weekdayFri": {
+    "description": "Сокращение дня недели «пятница» в прогнозе погоды"
+  },
+  "weekdayMon": "Pzt",
+  "@weekdayMon": {
+    "description": "Сокращение дня недели «понедельник»"
+  },
+  "weekdaySat": "Cmt",
+  "@weekdaySat": {
+    "description": "Сокращение дня недели «суббота»"
+  },
+  "weekdaySun": "Paz",
+  "@weekdaySun": {
+    "description": "Сокращение дня недели «воскресенье»"
+  },
+  "weekdayThu": "Per",
+  "@weekdayThu": {
+    "description": "Сокращение дня недели «четверг»"
+  },
+  "weekdayTue": "Sal",
+  "@weekdayTue": {
+    "description": "Сокращение дня недели «вторник»"
+  },
+  "weekdayWed": "Çar",
+  "@weekdayWed": {
+    "description": "Сокращение дня недели «среда» в прогнозе погоды"
+  },
+  "windE": "doğu",
+  "@windE": {
+    "description": "Румб ветра «восточный» в прогнозе погоды"
+  },
+  "windN": "kuzey",
+  "@windN": {
+    "description": "Румб ветра «северный»"
+  },
+  "windNE": "kuzeydoğu",
+  "@windNE": {
+    "description": "Румб ветра «северо-восточный»"
+  },
+  "windNW": "kuzeybatı",
+  "@windNW": {
+    "description": "Румб ветра «северо-западный»"
+  },
+  "windS": "güney",
+  "@windS": {
+    "description": "Румб ветра «южный»"
+  },
+  "windSE": "güneydoğu",
+  "@windSE": {
+    "description": "Румб ветра «юго-восточный»"
+  },
+  "windSW": "güneybatı",
+  "@windSW": {
+    "description": "Румб ветра «юго-западный»"
+  },
+  "windW": "batı",
+  "@windW": {
+    "description": "Румб ветра «западный»"
+  },
+  "zoomIn": "Yakınlaştır",
+  "@zoomIn": {
+    "description": "Кнопка зум-пилюли карты «Приблизить»"
+  },
+  "zoomOut": "Uzaklaştır",
+  "@zoomOut": {
+    "description": "Кнопка зум-пилюли карты «Отдалить»"
+  },
+  "placesCountLabel": "{count, plural, other{{count} yer}}",
+  "@placesCountLabel": {
+    "description": "Склонение числа мест с числом; используется в итогах плана дня и подборок"
+  },
+  "audioGuideLower": "sesli rehber",
+  "@audioGuideLower": {
+    "description": "Слово «аудиогид» в нижнем регистре для подписей внутри предложений"
+  },
+  "adminLoginTitle": "Yönetim paneli",
+  "@adminLoginTitle": {
+    "description": "Админка: заголовок экрана входа по паролю"
+  },
+  "adminLoginHint": "Yönetici parolasını girin",
+  "@adminLoginHint": {
+    "description": "Админка: подсказка в поле пароля на экране входа"
+  },
+  "adminLoginPasswordLabel": "Parola",
+  "@adminLoginPasswordLabel": {
+    "description": "Админка: подпись поля пароля"
+  },
+  "adminLoginSubmit": "Giriş yap",
+  "@adminLoginSubmit": {
+    "description": "Админка: кнопка входа на экране пароля"
+  },
+  "adminLoginWrongPassword": "Yanlış parola",
+  "adminLoginUnavailable": "Sunucu kullanılamıyor. Daha sonra tekrar deneyin.",
+  "@adminLoginUnavailable": {
+    "description": "Админка: ошибка недоступности сервера при входе"
+  },
+  "@adminLoginWrongPassword": {
+    "description": "Админка: ошибка неверного пароля"
+  },
+  "adminIndexLoadError": "İndeks yüklenemedi",
+  "@adminIndexLoadError": {
+    "description": "Админка: ошибка загрузки индекса точек"
+  },
+  "adminIndexEmpty": "İndekste nokta yok",
+  "@adminIndexEmpty": {
+    "description": "Админка: в индексе нет ни одной точки"
+  },
+  "adminOpenNavTooltip": "Gezinme menüsünü aç",
+  "@adminOpenNavTooltip": {
+    "description": "Админка: кнопка открытия меню навигации (оглавления)"
+  },
+  "adminPoiPropertiesTooltip": "Nokta özellikleri",
+  "@adminPoiPropertiesTooltip": {
+    "description": "Админка: кнопка свойств точки в оглавлении"
+  },
+  "adminReloadButton": "Sunucudan yenile",
+  "@adminReloadButton": {
+    "description": "Админка: кнопка «Обновить с сервера» в шапке редактора"
+  },
+  "adminModeText": "Metin",
+  "@adminModeText": {
+    "description": "Админка: режим редактора «Текст» — правит только статью"
+  },
+  "adminModeQuiz": "Sınama",
+  "@adminModeQuiz": {
+    "description": "Админка: режим редактора «Квиз» — правит только квиз"
+  },
+  "adminModePreview": "Önizleme",
+  "@adminModePreview": {
+    "description": "Админка: режим редактора «Просмотр» — итоговая страница читателя"
+  },
+  "adminModeDiff": "Karşılaştırma",
+  "@adminModeDiff": {
+    "description": "Админка: режим редактора «Дифф» — было/стало по абзацам"
+  },
+  "adminSourceDraft": "Taslak",
+  "@adminSourceDraft": {
+    "description": "Админка: источник «Черновик» (ветка правок content-edits)"
+  },
+  "adminSourceDeploy": "Yayın",
+  "@adminSourceDeploy": {
+    "description": "Админка: источник «Деплой» (ветка main, только просмотр)"
+  },
+  "adminSourceDb": "veritabanı",
+  "@adminSourceDb": {
+    "description": "Админ-панель: источник текста точки"
+  },
+  "adminSourceLabelPrefix": "Kaynak: {label}",
+  "@adminSourceLabelPrefix": {
+    "description": "Админка: плашка источника текста точки; {label} — черновик/деплой/бандл",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "adminPendingQueueTooltip": "Bekleyen değişiklikler",
+  "@adminPendingQueueTooltip": {
+    "description": "Админка: кнопка очереди правок с бейджем-счётчиком"
+  },
+  "adminChangesTitle": "Değişiklikler",
+  "@adminChangesTitle": {
+    "description": "Админка: заголовок шторки очереди правок"
+  },
+  "adminQueueEmpty": "Kuyruk boş. Taslakta bir bölge veya lokasyonu yeniden adlandırın — düzenleme buraya düşer ve «Kaydet» düğmesiyle yayınlanır.",
+  "@adminQueueEmpty": {
+    "description": "Админка: пустая очередь правок — как попасть в очередь"
+  },
+  "adminRemoveFromQueueTooltip": "Kuyruktan çıkar",
+  "@adminRemoveFromQueueTooltip": {
+    "description": "Админка: убрать правку из очереди"
+  },
+  "adminDeployBannerTitle": "Yayın sürümü · salt okunur",
+  "@adminDeployBannerTitle": {
+    "description": "Админка: баннер режима «Деплой» — только просмотр"
+  },
+  "adminDeployBannerBody": "main dalının yayınlanmış metni gösteriliyor. Düzenleme ve kaydetme kullanılamıyor — «Taslak»a geçin.",
+  "@adminDeployBannerBody": {
+    "description": "Админка: пояснение баннера деплоя — правки недоступны"
+  },
+  "adminSaveBlockedTooltip": "Yayın sürümü — salt okunur",
+  "@adminSaveBlockedTooltip": {
+    "description": "Админка: подсказка заблокированного сохранения в режиме деплоя"
+  },
+  "adminSaveBlockedButton": "Kaydetme kullanılamıyor",
+  "@adminSaveBlockedButton": {
+    "description": "Админка: неактивная кнопка «Сохранение недоступно» в деплое"
+  },
+  "adminSaveButton": "Kaydet",
+  "@adminSaveButton": {
+    "description": "Админка: кнопка сохранения правки точки"
+  },
+  "adminLoadErrorTitle": "Yükleme hatası",
+  "@adminLoadErrorTitle": {
+    "description": "Админка: заголовок ошибки загрузки текста точки"
+  },
+  "adminSaveError": "Kaydedilemedi: {error}",
+  "@adminSaveError": {
+    "description": "Админка: ошибка сохранения; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminReloadError": "Metin yenilenemedi: {error}",
+  "@adminReloadError": {
+    "description": "Админка: ошибка обновления текста с сервера; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminReloadSuccess": "Metin sunucudan yenilendi",
+  "@adminReloadSuccess": {
+    "description": "Админка: текст успешно обновлён с сервера"
+  },
+  "adminReloadDiscarded": "Noktanın yerel taslağı atıldı, sunucu sürümü gösteriliyor",
+  "@adminReloadDiscarded": {
+    "description": "Админка: черновик браузера отброшен, показана версия сервера"
+  },
+  "adminDraftRestored": "Bu noktanın kaydedilmemiş taslağı geri yüklendi",
+  "@adminDraftRestored": {
+    "description": "Админка: восстановлен несохранённый черновик точки"
+  },
+  "adminStyleRed": "Kırmızı",
+  "@adminStyleRed": {
+    "description": "Админка: кнопка красного выделения ударной гласной"
+  },
+  "adminStyleBlue": "Mavi",
+  "@adminStyleBlue": {
+    "description": "Админка: кнопка синего выделения ударной гласной"
+  },
+  "adminStyleReset": "Sıfırla",
+  "@adminStyleReset": {
+    "description": "Админка: кнопка сброса оформления выделения"
+  },
+  "adminStyleRedTooltip": "Kırmızı metin",
+  "@adminStyleRedTooltip": {
+    "description": "Админка: подсказка кнопки красного выделения"
+  },
+  "adminStyleBlueTooltip": "Mavi",
+  "@adminStyleBlueTooltip": {
+    "description": "Админка: подсказка кнопки синего выделения"
+  },
+  "adminStyleResetTooltip": "Biçimlendirmeyi temizle",
+  "@adminStyleResetTooltip": {
+    "description": "Админка: подсказка кнопки сброса оформления"
+  },
+  "adminUndoTooltip": "Geri al (Ctrl+Z)",
+  "@adminUndoTooltip": {
+    "description": "Админка: кнопка отмены действия (Ctrl+Z)"
+  },
+  "adminRedoTooltip": "Yinele (Ctrl+Shift+Z)",
+  "@adminRedoTooltip": {
+    "description": "Админка: кнопка возврата действия (Ctrl+Shift+Z)"
+  },
+  "adminAudioTooltip": "Cümle sesleri",
+  "@adminAudioTooltip": {
+    "description": "Админка: кнопка панели аудио предложений"
+  },
+  "adminExclusionsTooltip": "Seçili cümleleri Türkçeden hariç tut",
+  "@adminExclusionsTooltip": {
+    "description": "Админка: кнопка исключения предложений из tr-TR"
+  },
+  "adminExclusionsAdded": "TR’den hariç tutuldu: {count}",
+  "@adminExclusionsAdded": {
+    "description": "Админка: сколько предложений исключено из tr-TR",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminExclusionsRemoved": "TR’ye geri alındı: {count}",
+  "@adminExclusionsRemoved": {
+    "description": "Админка: сколько предложений возвращено в tr-TR",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminExclusionsSelectFirst": "Hariç tutulacak cümleleri seçin",
+  "@adminExclusionsSelectFirst": {
+    "description": "Админка: подсказка при пустом выделении"
+  },
+  "adminExclusionsUnavailable": "Hariç tutma veritabanı kullanılamıyor",
+  "@adminExclusionsUnavailable": {
+    "description": "Админка: прокси не настроен"
+  },
+  "adminExclusionsFailed": "Hariç tutma kaydedilemedi",
+  "@adminExclusionsFailed": {
+    "description": "Админка: ошибка записи исключения"
+  },
+  "adminExclusionsCount": "TR’den hariç: {count}",
+  "@adminExclusionsCount": {
+    "description": "Админка: счётчик исключённых предложений",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressRedError": "Vurgu — yalnızca bir ünlü harf",
+  "@adminStressRedError": {
+    "description": "Админка: отказ — красным только одна русская гласная"
+  },
+  "adminStressBlueError": "Mavi — yalnızca bir ünlü harf",
+  "@adminStressBlueError": {
+    "description": "Админка: отказ — синим только одна русская гласная"
+  },
+  "adminStressUnmatchedTitle": "Vurgu metinde bulunamadı",
+  "@adminStressUnmatchedTitle": {
+    "description": "Админка: заголовок диалога несопоставленных мест выделений"
+  },
+  "adminStressUnmatchedBody": "{count, plural, other{Bazı vurgular metinle eşleştirilemedi}}",
+  "@adminStressUnmatchedBody": {
+    "description": "Админка: пояснение диалога несопоставленных мест; {count} — число мест",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressUnmatchedItem": "«{word}» — {sentence}. cümle",
+  "@adminStressUnmatchedItem": {
+    "description": "Админка: строка списка места; {word} — слово, {sentence} — номер предложения",
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "sentence": {
+        "type": "int"
+      }
+    }
+  },
+  "adminStressUnmatchedKeep": "Vurgular kalsın",
+  "@adminStressUnmatchedKeep": {
+    "description": "Админка: действие «Оставить ударения» в диалоге несопоставленных"
+  },
+  "adminStressUnmatchedDelete": "Sil",
+  "@adminStressUnmatchedDelete": {
+    "description": "Админка: действие «Удалить» несопоставленные места"
+  },
+  "adminStressUnmatchedCancel": "İptal",
+  "@adminStressUnmatchedCancel": {
+    "description": "Админка: действие «Отмена» — сохранение не происходит"
+  },
+  "adminDiscardTitle": "Kaydedilmemiş değişiklikler",
+  "@adminDiscardTitle": {
+    "description": "Админка: заголовок диалога несохранённых изменений"
+  },
+  "adminDiscardBody": "Metin düzenlendi ama kaydedilmedi. Çıkmadan önce kaydedilsin mi?",
+  "@adminDiscardBody": {
+    "description": "Админка: вопрос диалога — сохранить правку перед уходом"
+  },
+  "adminDiscardButton": "At",
+  "@adminDiscardButton": {
+    "description": "Админка: действие «Отбросить» несохранённые изменения"
+  },
+  "adminStayButton": "Kal",
+  "@adminStayButton": {
+    "description": "Админка: действие «Остаться» в редакторе"
+  },
+  "adminTitleFieldLabel": "Nokta adı",
+  "@adminTitleFieldLabel": {
+    "description": "Админка: подпись поля названия точки"
+  },
+  "adminTextFieldHint": "Nokta metni (markdown)",
+  "@adminTextFieldHint": {
+    "description": "Админка: подсказка поля текста статьи (markdown)"
+  },
+  "adminAudioSheetTitle": "Cümle sesleri",
+  "@adminAudioSheetTitle": {
+    "description": "Админка: заголовок шторки аудио предложений"
+  },
+  "adminQuizCorrect": "Doğru yanıt",
+  "@adminQuizCorrect": {
+    "description": "Админка: отметка верного варианта в редакторе квиза"
+  },
+  "adminQuizOptionLabel": "{n}. seçenek",
+  "@adminQuizOptionLabel": {
+    "description": "Админка: подпись варианта ответа; {n} — номер варианта",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adminQuizRemoveOptionTooltip": "Seçeneği kaldır",
+  "@adminQuizRemoveOptionTooltip": {
+    "description": "Админка: удалить вариант ответа квиза"
+  },
+  "adminQuizQuestionLabel": "Soru",
+  "@adminQuizQuestionLabel": {
+    "description": "Админка: подпись поля вопроса квиза"
+  },
+  "adminQuizOptionsHeader": "Yanıt seçenekleri (doğru olanı işaretleyin)",
+  "@adminQuizOptionsHeader": {
+    "description": "Админка: заголовок списка вариантов квиза"
+  },
+  "adminQuizAddOption": "Seçenek ekle",
+  "@adminQuizAddOption": {
+    "description": "Админка: добавить вариант ответа квиза"
+  },
+  "adminQuizExplanationLabel": "Yanıttan sonra açıklama",
+  "@adminQuizExplanationLabel": {
+    "description": "Админка: подпись поля пояснения после ответа"
+  },
+  "adminQuizHint": "Sınama, okuyucuya maddenin sonunda «Kendinizi sınayın» kartı olarak gösterilir. Boş soru veya doldurulmuş iki seçenekten az — sınama kaydedilmez.",
+  "@adminQuizHint": {
+    "description": "Админка: подсказка редактора квиза — когда квиз сохранится"
+  },
+  "adminDiffOldNotLoaded": "Eski sürüm henüz yüklenmedi",
+  "@adminDiffOldNotLoaded": {
+    "description": "Админка: режим «Дифф» — старая версия ещё не загружена"
+  },
+  "adminDiffNoChanges": "Değişiklik yok",
+  "@adminDiffNoChanges": {
+    "description": "Админка: режим «Дифф» — изменений нет"
+  },
+  "adminOutlineSearchHint": "Tüm metinlerde ara",
+  "@adminOutlineSearchHint": {
+    "description": "Админка: подсказка поиска в оглавлении"
+  },
+  "adminOutlineIndexError": "İndeks yüklenemedi: {error}",
+  "@adminOutlineIndexError": {
+    "description": "Админка: ошибка загрузки индекса оглавления; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminOutlineNothingFound": "Hiçbir şey bulunamadı",
+  "@adminOutlineNothingFound": {
+    "description": "Админка: пустой результат поиска по оглавлению"
+  },
+  "adminOutlineMethods": "Seslendirme yöntemleri",
+  "@adminOutlineMethods": {
+    "description": "Админка: пункт оглавления «Методы озвучки»"
+  },
+  "adminOutlineAddLocationTooltip": "Lokasyon ekle",
+  "@adminOutlineAddLocationTooltip": {
+    "description": "Админка: добавить локацию в регион"
+  },
+  "adminOutlineAddPoiTooltip": "Nokta ekle",
+  "@adminOutlineAddPoiTooltip": {
+    "description": "Админка: добавить точку в локацию"
+  },
+  "adminOutlineDeleteLocationTooltip": "Lokasyonu sil",
+  "@adminOutlineDeleteLocationTooltip": {
+    "description": "Админка: удалить локацию"
+  },
+  "adminOutlineRenameTooltip": "Yeniden adlandır",
+  "@adminOutlineRenameTooltip": {
+    "description": "Админка: переименовать локацию или регион"
+  },
+  "adminOutlineQueueTooltip": "Kaydetme kuyruğuna",
+  "@adminOutlineQueueTooltip": {
+    "description": "Админка: поставить переименование в очередь на сохранение"
+  },
+  "adminOutlineCancelTooltip": "İptal",
+  "@adminOutlineCancelTooltip": {
+    "description": "Админка: отмена редактирования названия в оглавлении"
+  },
+  "adminOutlineQueuedSnack": "Ad kuyruğa alındı — «Kaydet» düğmesiyle yayınlayın",
+  "@adminOutlineQueuedSnack": {
+    "description": "Админка: правка встала в очередь — сохранить кнопкой «Сохранить»"
+  },
+  "adminOutlineQueueError": "Düzenleme hazırlanamadı: {error}",
+  "@adminOutlineQueueError": {
+    "description": "Админка: не удалось подготовить правку; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminOutlineQueueError2": "Düzenleme kuyruğa alınamadı: {error}",
+  "@adminOutlineQueueError2": {
+    "description": "Админка: не удалось поставить правку в очередь; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminMethodsTitle": "Cümle seslendirme yöntemleri",
+  "@adminMethodsTitle": {
+    "description": "Админка: заголовок страницы методов озвучки предложений"
+  },
+  "adminMethodsBackTooltip": "Editöre geri dön",
+  "@adminMethodsBackTooltip": {
+    "description": "Админка: возврат из методов озвучки в редактор"
+  },
+  "adminMethodsDbError": "Veritabanı kullanılamıyor",
+  "@adminMethodsDbError": {
+    "description": "Админка: на странице методов озвучки БД недоступна"
+  },
+  "adminMethodsLocationFilter": "Lokasyon",
+  "@adminMethodsLocationFilter": {
+    "description": "Админка: фильтр по локации на странице методов озвучки"
+  },
+  "adminMethodsMethodFilter": "Yöntem",
+  "@adminMethodsMethodFilter": {
+    "description": "Админка: фильтр по методу озвучки"
+  },
+  "adminMethodsAll": "Tümü",
+  "@adminMethodsAll": {
+    "description": "Админка: значение фильтра «Все» на странице методов озвучки"
+  },
+  "adminMethodsCount": "{total} içinden {shown} gösteriliyor",
+  "@adminMethodsCount": {
+    "description": "Админка: счётчик показанных предложений; {shown}, {total}",
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "adminHighlightedHint": "Bir kelime seçip «Kırmızı» veya «Mavi»ye basın — burada görünür ve commit'e gider",
+  "@adminHighlightedHint": {
+    "description": "Админка: подсказка панели выделенных слов"
+  },
+  "adminHighlightedRed": "KIRMIZI",
+  "@adminHighlightedRed": {
+    "description": "Админка: заголовок строки красных выделений в панели"
+  },
+  "adminHighlightedBlue": "MAVİ",
+  "@adminHighlightedBlue": {
+    "description": "Админка: заголовок строки синих выделений в панели"
+  },
+  "adminAudioError": "{file}.mp3 oynatılamadı",
+  "@adminAudioError": {
+    "description": "Админка: не удалось воспроизвести файл; {file} — номер предложения",
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioHeader": "SES",
+  "@adminAudioHeader": {
+    "description": "Админка: заголовок блока аудио в редакторе"
+  },
+  "adminAudioHeaderCount": "SES · {count} {files}",
+  "@adminAudioHeaderCount": {
+    "description": "Админка: заголовок блока аудио со счётчиком; {count}, {files}",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "files": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioFiles": "{count, plural, other{dosya}}",
+  "@adminAudioFiles": {
+    "description": "Админка: склонение числа файлов озвучки",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminAudioEmpty": "Bu nokta için henüz bölümlere ayrılmış ses yok — dinlenecek bir şey yok. Cümle dosyaları ses üretildikten sonra görünür.",
+  "@adminAudioEmpty": {
+    "description": "Админка: у точки нет посегментной озвучки"
+  },
+  "adminAudioPause": "Duraklat",
+  "@adminAudioPause": {
+    "description": "Админка: кнопка паузы в панели аудио предложений"
+  },
+  "adminAudioListen": "{n}. cümleyi dinle",
+  "@adminAudioListen": {
+    "description": "Админка: прослушать предложение; {n} — номер предложения",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioStubRow": "{stub} — {n}. cümle",
+  "@adminAudioStubRow": {
+    "description": "Админка: строка сверки аудио с текстом; {stub} — вердикт, {n} — номер",
+    "placeholders": {
+      "stub": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "adminAudioStubNone": "Ses yok",
+  "@adminAudioStubNone": {
+    "description": "Админка: вердикт сверки — озвучки нет"
+  },
+  "adminAudioStubMismatch": "Ses metinle uyuşmuyor",
+  "@adminAudioStubMismatch": {
+    "description": "Админка: вердикт сверки — озвучка не соответствует тексту"
+  },
+  "adminAudioStubNumbersMismatch": "Uyum doğrulanmadı: dosya numaraları metinden ayrılıyor",
+  "@adminAudioStubNumbersMismatch": {
+    "description": "Админка: вердикт сверки — номера файлов расходятся с текстом"
+  },
+  "adminAudioStubUnchecked": "Uyum doğrulanmadı",
+  "@adminAudioStubUnchecked": {
+    "description": "Админка: вердикт сверки — соответствие не проверено"
+  },
+  "adminCrudError": "Hata: {error}",
+  "@adminCrudError": {
+    "description": "Админка: общая ошибка диалога CRUD; {error} — причина",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudNewLocationTitle": "«{region}» içinde yeni lokasyon",
+  "@adminCrudNewLocationTitle": {
+    "description": "Админка: заголовок диалога новой локации; {region} — регион",
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudNameLabel": "Ad",
+  "@adminCrudNameLabel": {
+    "description": "Админка: подпись поля названия в диалогах CRUD"
+  },
+  "adminCrudCancel": "İptal",
+  "@adminCrudCancel": {
+    "description": "Админка: кнопка «Отмена» в диалогах CRUD"
+  },
+  "adminCrudCreate": "Oluştur",
+  "@adminCrudCreate": {
+    "description": "Админка: кнопка «Создать» в диалогах CRUD"
+  },
+  "adminCrudNameRequired": "Ad verilmedi",
+  "@adminCrudNameRequired": {
+    "description": "Админка: название не задано в диалоге CRUD"
+  },
+  "adminCrudCreatingLocation": "Lokasyon oluşturuluyor…",
+  "@adminCrudCreatingLocation": {
+    "description": "Админка: статус создания локации"
+  },
+  "adminCrudLocationCreated": "{locationId} lokasyonu düzenleme dalında oluşturuldu. main ile birleştirdikten sonra paket varlıklarını pubspec.yaml'a ekleyin ve uygulamayı yeniden yayınlayın",
+  "@adminCrudLocationCreated": {
+    "description": "Админка: локация создана в ветке правок; {locationId}",
+    "placeholders": {
+      "locationId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeleteLocationTitle": "«{name}» lokasyonu silinsin mi?",
+  "@adminCrudDeleteLocationTitle": {
+    "description": "Админка: вопрос об удалении локации; {name} — название",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeleteLocationBody": "content/{region}/{location}/ paketinin tamamı (metinler, ses, fotoğraflar) ve katalog kaydı silinecek. Düzenleme dalı birleştirildikten sonra geri alınamaz.",
+  "@adminCrudDeleteLocationBody": {
+    "description": "Админка: что удалится вместе с локацией",
+    "placeholders": {
+      "region": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDelete": "Sil",
+  "@adminCrudDelete": {
+    "description": "Админка: кнопка «Удалить» в диалогах CRUD"
+  },
+  "adminCrudDeletingLocation": "Lokasyon siliniyor…",
+  "@adminCrudDeletingLocation": {
+    "description": "Админка: статус удаления локации"
+  },
+  "adminCrudLocationDeleted": "{locationId} lokasyonu düzenleme dalında silindi — birleştirme ve yeniden yayımlamadan sonra uygulamada görünecek",
+  "@adminCrudLocationDeleted": {
+    "description": "Админка: локация удалена в ветке правок; {locationId}",
+    "placeholders": {
+      "locationId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudCategoryLabel": "Kategori",
+  "@adminCrudCategoryLabel": {
+    "description": "Админка: подпись поля категории точки"
+  },
+  "adminCrudLatLabel": "Enlem",
+  "@adminCrudLatLabel": {
+    "description": "Админка: подпись поля широты точки"
+  },
+  "adminCrudLngLabel": "Boylam",
+  "@adminCrudLngLabel": {
+    "description": "Админка: подпись поля долготы точки"
+  },
+  "adminCrudRadiusLabel": "Yarıçap, m (boş — 100)",
+  "@adminCrudRadiusLabel": {
+    "description": "Админка: подпись поля радиуса точки (пусто — 100 м)"
+  },
+  "adminCrudNumberLabel": "Rota numarası (boş — yok)",
+  "@adminCrudNumberLabel": {
+    "description": "Админка: подпись поля номера на маршруте (пусто — вне маршрута)"
+  },
+  "adminCrudNewPoiTitle": "«{location}» içinde yeni nokta",
+  "@adminCrudNewPoiTitle": {
+    "description": "Админка: заголовок диалога новой точки; {location} — локация",
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudCreatingPoi": "Nokta oluşturuluyor…",
+  "@adminCrudCreatingPoi": {
+    "description": "Админка: статус создания точки"
+  },
+  "adminCrudPoiCreated": "{id} noktası düzenleme dalında oluşturuldu — birleştirmeden sonra metni ve fotoğrafları doldurun, sesi yeniden kaydedin",
+  "@adminCrudPoiCreated": {
+    "description": "Админка: точка создана в ветке правок; {id} — id точки",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudMetaLoadError": "Meta verileri yüklenemedi: {error}",
+  "@adminCrudMetaLoadError": {
+    "description": "Админка: не удалось загрузить метаданные точки; {error}",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudPoiMetaTitle": "{poiId} noktasının özellikleri",
+  "@adminCrudPoiMetaTitle": {
+    "description": "Админка: заголовок свойств точки; {poiId} — id точки",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudSaving": "Özellikler kaydediliyor…",
+  "@adminCrudSaving": {
+    "description": "Админка: статус сохранения свойств точки"
+  },
+  "adminCrudMetaSaved": "{poiId} meta verileri düzenleme dalında güncellendi",
+  "@adminCrudMetaSaved": {
+    "description": "Админка: метаданные точки обновлены в ветке правок; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeletePoiTitle": "«{title}» noktası silinsin mi?",
+  "@adminCrudDeletePoiTitle": {
+    "description": "Админка: вопрос об удалении точки; {title} — название",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "adminCrudDeletePoiBody": "Nokta poi.json'dan çıkarılacak; metni, sesi ve fotoğrafları da gidecek. Düzenleme dalı birleştirildikten sonra geri alınamaz.",
+  "@adminCrudDeletePoiBody": {
+    "description": "Админка: что исчезнет вместе с точкой"
+  },
+  "adminCrudDeletingPoi": "Nokta siliniyor…",
+  "@adminCrudDeletingPoi": {
+    "description": "Админка: статус удаления точки"
+  },
+  "adminCrudPoiDeleted": "{poiId} noktası düzenleme dalında silindi",
+  "@adminCrudPoiDeleted": {
+    "description": "Админка: точка удалена в ветке правок; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminLangSemantics": "İçerik dili: {lang}",
+  "@adminLangSemantics": {
+    "description": "Админка: семантика переключателя языка контента; {lang}",
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "adminLangContentLabel": "İçerik dili",
+  "@adminLangContentLabel": {
+    "description": "Админка: подпись переключателя языка контента"
+  },
+  "adminLangContentHint": "İçerik dilini değiştirir: adlar, metinler ve ses. Yönetim arayüzü her zaman Rusçadır.",
+  "@adminLangContentHint": {
+    "description": "Админка: подсказка — язык контента vs интерфейс админки"
+  },
+  "adminSaveSuccess": "Veritabanına kaydedildi",
+  "@adminSaveSuccess": {
+    "description": "Админка: правка точки сохранена в базу данных"
+  },
+  "adminDeploySaveBlockedSnack": "Yayın sürümü — salt okunur. Düzenlemeleri kaydetmek için «Taslak»a geçin.",
+  "@adminDeploySaveBlockedSnack": {
+    "description": "Админка: снекбар — в деплое сохранение недоступно"
+  },
+  "adminSourceLocalDraft": "bu tarayıcının taslağı",
+  "@adminSourceLocalDraft": {
+    "description": "Админка: суффикс плашки источника — черновик этого браузера"
+  },
+  "adminOutlineDeletePoiTooltip": "Noktayı sil",
+  "@adminOutlineDeletePoiTooltip": {
+    "description": "Админка: удалить точку из локации"
+  },
+  "adminAudioRowDeleted": "(cümle metinden kaldırıldı)",
+  "@adminAudioRowDeleted": {
+    "description": "Админка: строка панели аудио — предложение удалено из текста"
+  },
+  "adminCrudIdLabel": "Kimlik (latince, örn. novaya-buhhta)",
+  "@adminCrudIdLabel": {
+    "description": "Админка: подпись поля id новой локации"
+  },
+  "adminCrudIdHint": "Lokasyon kimliği: yalnızca a-z, 0-9 ve tire",
+  "@adminCrudIdHint": {
+    "description": "Админка: подсказка формата id локации (латиница, цифры, дефисы)"
+  },
+  "adminCrudCoordNotNumber": "{label}: «{raw}» sayı değil",
+  "@adminCrudCoordNotNumber": {
+    "description": "Админка: координата не число; {label} — поле, {raw} — ввод",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrTextNotInBundle": "Noktanın metin dosyası pakette bulunamadı",
+  "@adminErrTextNotInBundle": {
+    "description": "Админка: текстовый файл точки не найден в бандле"
+  },
+  "adminErrTextCorrupted": "Metin dosyası bozuk: markdown yerine JSON geldi",
+  "@adminErrTextCorrupted": {
+    "description": "Админка: файл текста повреждён — получен JSON вместо markdown"
+  },
+  "adminErrManifestUnavailable": "Manifest kullanılamıyor",
+  "@adminErrManifestUnavailable": {
+    "description": "Админка: манифест локации недоступен"
+  },
+  "adminErrTokenMissing": "GitHub belirteci ayarlanmadığı için kaydetme kullanılamıyor",
+  "@adminErrTokenMissing": {
+    "description": "Админка: токен GitHub не задан — сохранение недоступно"
+  },
+  "adminErrBranchNotFound": "{branch} dalı bulunamadı",
+  "@adminErrBranchNotFound": {
+    "description": "Админка: ветка не найдена; {branch} — имя ветки",
+    "placeholders": {
+      "branch": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrFileUnavailable": "Dosya kullanılamıyor: {path}",
+  "@adminErrFileUnavailable": {
+    "description": "Админка: файл недоступен; {path} — путь",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrPoiNotFound": "{poiId} noktası poi.json içinde bulunamadı",
+  "@adminErrPoiNotFound": {
+    "description": "Админка: точка не найдена в poi.json; {poiId}",
+    "placeholders": {
+      "poiId": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrNumberTaken": "{number} numarasını zaten {id} almış",
+  "@adminErrNumberTaken": {
+    "description": "Админка: номер уже занят; {number}, {id} — чей номер",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrInvalidLocationId": "Lokasyon kimliği: yalnızca latince küçük harfler, rakamlar ve tire (a-z0-9-)",
+  "@adminErrInvalidLocationId": {
+    "description": "Админка: неверный id локации — только латиница, цифры и дефисы"
+  },
+  "adminErrProxyAuth": "Yönetim vekiline kimlik doğrulanamadı",
+  "@adminErrProxyAuth": {
+    "description": "Админка: не удалось авторизоваться в прокси админки"
+  },
+  "adminErrSaveConflict": "Kaydetme çakışması: {detail}. Sayfayı yenileyin ve düzenlemelerinizi yeni sürümün üzerine uygulayın",
+  "@adminErrSaveConflict": {
+    "description": "Админка: конфликт сохранения; {detail} — подробность",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrProxyStatus": "Vekil hatası: {status}",
+  "@adminErrProxyStatus": {
+    "description": "Админка: ошибка прокси; {status} — код статуса",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrStressDbUnavailable": "Vurgu sözlüğü veritabanı sunucu vekili olmadan kullanılamıyor",
+  "@adminErrStressDbUnavailable": {
+    "description": "Админка: БД ударений недоступна без серверного прокси"
+  },
+  "adminErrStressDbStatus": "Vurgu veritabanı hatası: {status}",
+  "@adminErrStressDbStatus": {
+    "description": "Админка: ошибка БД ударений; {status} — код статуса",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "adminErrUnexpected": "Beklenmeyen hata — ayrıntılar günlükte",
+  "@adminErrUnexpected": {
+    "description": "Админка: непредвиденная ошибка — подробности в логе"
+  },
+  "adminErrArticleNotInDb": "Bu yerin veritabanında maddesi yok — metni veritabanında düzenleyin veya oluşturun",
+  "@adminErrArticleNotInDb": {
+    "description": "Админка: статьи точки нет в БД — правьте текст в БД или создайте"
+  },
+  "adminErrContentDbUnavailable": "İçerik veritabanı kullanılamıyor — düzenlemeler kaydedilmiyor",
+  "@adminErrContentDbUnavailable": {
+    "description": "Админка: база данных контента недоступна — правки не сохраняются"
+  },
+  "adminMissingInDbTitle": "Veritabanında henüz madde yok",
+  "@adminMissingInDbTitle": {
+    "description": "Админка: у точки ещё нет статьи в базе данных"
+  },
+  "adminMissingInDbBody": "Yeni yer: metin kaydedildiğinde oluşturulacak. Başka metin kaynağı yok — düzenlemeler doğrudan veritabanına gider.",
+  "@adminMissingInDbBody": {
+    "description": "Админка: новая точка — текст создастся при сохранении, другой источник текстов отсутствует"
+  },
+  "offlineAudioTitle": "Çevrimdışı ses",
+  "@offlineAudioTitle": {
+    "description": "Офлайн-аудио: offlineAudioTitle"
+  },
+  "offlineAudioDesc": "Tüm anlatımları önceden indirin — internetsiz çalarlar. Yaklaşık 250 MB, Wi-Fi önerilir.",
+  "@offlineAudioDesc": {
+    "description": "Офлайн-аудио: offlineAudioDesc"
+  },
+  "offlineAudioChecking": "Önbellek kontrol ediliyor…",
+  "@offlineAudioChecking": {
+    "description": "Офлайн-аудио: offlineAudioChecking"
+  },
+  "offlineAudioCached": "Önbellekte: {total} dosyadan {cached} tanesi",
+  "@offlineAudioCached": {
+    "description": "Офлайн-аудио: offlineAudioCached",
+    "placeholders": {
+      "cached": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioDownload": "Tümünü indir",
+  "@offlineAudioDownload": {
+    "description": "Офлайн-аудио: offlineAudioDownload"
+  },
+  "offlineAudioDownloading": "İndiriliyor… {total} dosyadan {done} tanesi",
+  "@offlineAudioDownloading": {
+    "description": "Офлайн-аудио: offlineAudioDownloading",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioCancel": "İptal",
+  "@offlineAudioCancel": {
+    "description": "Офлайн-аудио: offlineAudioCancel"
+  },
+  "offlineAudioDone": "Bitti: {count} dosya indirildi",
+  "@offlineAudioDone": {
+    "description": "Офлайн-аудио: offlineAudioDone",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioFailed": "{count} dosya indirilemedi. Bağlantınızı kontrol edip tekrar deneyin.",
+  "@offlineAudioFailed": {
+    "description": "Офлайн-аудио: offlineAudioFailed",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineAudioCheck": "Önbelleği kontrol et",
+  "@offlineAudioCheck": {
+    "description": "Офлайн-аудио: кнопка проверки кеша"
+  },
+  "langPackStorageMessage": "{language}: dil paketi bu cihaza kaydedilemedi",
+  "@langPackStorageMessage": {
+    "description": "Пак скачан, но не сохранился локально (Cache API/диск); {language} — название языка",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  }
+}
